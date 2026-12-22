@@ -1,0 +1,42 @@
+{
+  "name": "Orbit Afrika",
+  "file": "../../Orbit-Afrika.html",
+  "offset": 0,
+  "frames": 240,
+  "mode": "page",
+  "poster": 90,
+  "id": "S01",
+  "count": 240,
+  "start": 0,
+  "layout": [
+    1920,
+    1080,
+    1920,
+    1080
+  ],
+  "key": "bf6d786e5b15dc50bfb42bc67add613e5bfc19209793bc300effaf5f5a9db3a1",
+  "fallback": 0,
+  "before": {
+    "rss": 77066240,
+    "heap": 17603840
+  },
+  "refs": {
+    "0": "bc6d274542c43d87f32a274e6de059be094b57a4f1d143b337f8228edc9a6c84",
+    "90": "5e987cdf81a59d8a8112d97e34adc27d33d56cb37d9e21e0a0967ef39c6a08e7",
+    "239": "f2f8a4a6df54051d656002950e5850ed12102bcd3f390809d923bec9bccde924"
+  },
+  "captureMs": 16172.677000000001,
+  "after": {
+    "rss": 115077120,
+    "heap": 17525304
+  },
+  "unique": 240,
+  "release": {
+    "rss": 115077120,
+    "heap": 641080
+  },
+  "encodeMs": 7458.2925,
+  "video": "cf24e07db3af2dc609ea431c2e2d22240b1be445042dcc4a11a5df335b88c932",
+  "pass": true,
+  "totalMs": 32607.0713
+}

@@ -1,0 +1,50 @@
+{
+  "name": "Turkana Purba",
+  "file": "../../Turkana-Purba.html",
+  "offset": 1,
+  "frames": 270,
+  "mode": "page",
+  "poster": 90,
+  "id": "S02",
+  "count": 270,
+  "start": 240,
+  "layout": [
+    1920,
+    1080,
+    1920,
+    1080
+  ],
+  "key": "80113fd0357fc9082c2c7d1c4bc37ac936df9257a397190e573a4092166d0938",
+  "fallback": 1,
+  "before": {
+    "rss": 61927424,
+    "heap": 14569372
+  },
+  "sameSeek": true,
+  "refs": {
+    "0": "1c25eadae60f835d1035db35aca7123d5658f4364070d30c4ca781bdec269315",
+    "90": "3b1a9a7b72b690879851c904d943b71aaba4a825884b65df30221ed0b464272d",
+    "269": "d43597f5fb93a061214833450bd3994d673a2b54604400308f4f35674e60f5c6"
+  },
+  "compare": [
+    {
+      "i": 0,
+      "mae": 0.000055459104938271606,
+      "peak": 2
+    }
+  ],
+  "captureMs": 22517.231200000002,
+  "after": {
+    "rss": 103559168,
+    "heap": 14228476
+  },
+  "unique": 270,
+  "release": {
+    "rss": 103575552,
+    "heap": 656360
+  },
+  "encodeMs": 8987.214800000002,
+  "video": "9b41f158cfc69c09050da512d344cc23e65c62ea41670a4cdac5b855f8b8f7fc",
+  "pass": true,
+  "totalMs": 41741.685000000005
+}

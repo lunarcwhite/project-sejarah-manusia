@@ -1,0 +1,151 @@
+[
+  {
+    "id": "orbit",
+    "from": "globe",
+    "to": "terrain",
+    "common": "Turkana",
+    "v": 0.59,
+    "tail": 36,
+    "head": 36,
+    "direction": [
+      0,
+      1
+    ],
+    "luma": [
+      0.41,
+      0.43
+    ],
+    "at": 8.5,
+    "kind": "geo",
+    "frames": 42,
+    "first": 129,
+    "stop": 171,
+    "titleOut": [
+      60,
+      99
+    ],
+    "titleIn": [
+      204,
+      235
+    ],
+    "axis": [
+      0,
+      1
+    ],
+    "correction": 0.005600000000000005,
+    "style": {
+      "ink": "#09141c",
+      "gold": "#efbf7a",
+      "cream": "#f8edda"
+    },
+    "fps": 30
+  },
+  {
+    "id": "tanda",
+    "from": "artifact",
+    "to": "atlas",
+    "symbol": "ring",
+    "tail": 25,
+    "head": 26,
+    "direction": [
+      0,
+      -1
+    ],
+    "luma": [
+      0.24,
+      0.34
+    ],
+    "at": 24.5,
+    "kind": "match",
+    "frames": 24,
+    "first": 138,
+    "stop": 162,
+    "titleOut": [
+      60,
+      99
+    ],
+    "titleIn": [
+      204,
+      235
+    ],
+    "axis": [
+      0,
+      -1
+    ],
+    "correction": 0.02800000000000001,
+    "style": {
+      "ink": "#09141c",
+      "gold": "#efbf7a",
+      "cream": "#f8edda"
+    },
+    "fps": 30,
+    "grade": {
+      "x": 44.77707142857143,
+      "y": 111.6894,
+      "low": 21.937166666666666,
+      "high": 26.77,
+      "fall": 0.39550804909817966,
+      "rise": 0.9334139970810879,
+      "fogIn": 1,
+      "fogOut": 1
+    },
+    "gradeHandles": [
+      108,
+      204
+    ]
+  },
+  {
+    "id": "kabut",
+    "from": "atlas",
+    "to": "city",
+    "separate": true,
+    "tail": 18,
+    "head": 18,
+    "direction": [
+      -1,
+      0
+    ],
+    "luma": [
+      0.22,
+      0.58
+    ],
+    "at": 60.6,
+    "kind": "haze",
+    "frames": 36,
+    "first": 132,
+    "stop": 168,
+    "titleOut": [
+      60,
+      99
+    ],
+    "titleIn": [
+      204,
+      235
+    ],
+    "axis": [
+      -1,
+      0
+    ],
+    "correction": 0.09,
+    "style": {
+      "ink": "#09141c",
+      "gold": "#efbf7a",
+      "cream": "#f8edda"
+    },
+    "fps": 30,
+    "grade": {
+      "x": 34.69428571428572,
+      "y": 109.61659999999999,
+      "low": 145.48100000000002,
+      "high": 145.0512857142857,
+      "fall": 0.2,
+      "rise": 0.8097585413130465,
+      "fogIn": 0.3632803766943515,
+      "fogOut": 0.7970739413350352
+    },
+    "gradeHandles": [
+      99,
+      201
+    ]
+  }
+]

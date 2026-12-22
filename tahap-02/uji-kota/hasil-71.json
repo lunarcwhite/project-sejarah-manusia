@@ -1,0 +1,27 @@
+{
+  "periods": [],
+  "windows": [
+    {
+      "video": 3,
+      "seconds": 30.701780040000006,
+      "privateMiB": 1018.1953125
+    },
+    {
+      "video": 6,
+      "seconds": 33.176728713333326,
+      "privateMiB": 1030.8968290441176
+    },
+    {
+      "video": 9,
+      "seconds": 32.46383312666664,
+      "privateMiB": 1020.718505859375
+    },
+    {
+      "video": 12,
+      "seconds": 31.966206233333285,
+      "privateMiB": 1054.863525390625
+    }
+  ],
+  "completed": 71,
+  "baseline": "613019c3ab2ec9da65ef11d2dba8448f7d5c4a7f1e34f983e50ac77138cd4310"
+}

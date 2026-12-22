@@ -1,0 +1,1336 @@
+{
+ "terekam-sejarah-studio/cloud_check.py": [
+  "PIL",
+  "argparse",
+  "cv2",
+  "json",
+  "numpy",
+  "pathlib",
+  "pipeline.delivery",
+  "pipeline.tracking",
+  "pipeline.visual",
+  "pipeline.world",
+  "subprocess",
+  "sys"
+ ],
+ "terekam-sejarah-studio/editorial_demo.py": [
+  "argparse",
+  "json",
+  "pathlib",
+  "pipeline.director",
+  "pipeline.visual",
+  "subprocess"
+ ],
+ "terekam-sejarah-studio/hq_demo.py": [
+  "argparse",
+  "cv2",
+  "json",
+  "pathlib",
+  "pipeline.director",
+  "pipeline.hq",
+  "pipeline.package",
+  "pipeline.sound",
+  "pipeline.tracking",
+  "pipeline.visual",
+  "subprocess"
+ ],
+ "terekam-sejarah-studio/ledger_helper.py": [
+  "PIL",
+  "argparse",
+  "cv2",
+  "json",
+  "pathlib"
+ ],
+ "terekam-sejarah-studio/narration.py": [
+  "argparse",
+  "difflib",
+  "faster_whisper",
+  "hashlib",
+  "json",
+  "math",
+  "numpy",
+  "os",
+  "pathlib",
+  "pipeline.director",
+  "pipeline.forced_voice",
+  "pipeline.sound",
+  "pipeline.voice_trim",
+  "re",
+  "scipy.signal",
+  "soundfile",
+  "subprocess",
+  "tempfile"
+ ],
+ "terekam-sejarah-studio/studio.py": [
+  "argparse",
+  "concurrent.futures",
+  "cv2",
+  "importlib.util",
+  "json",
+  "narration",
+  "pathlib",
+  "pipeline.board_film",
+  "pipeline.cache",
+  "pipeline.checks",
+  "pipeline.delivery",
+  "pipeline.director",
+  "pipeline.episodes",
+  "pipeline.hq",
+  "pipeline.media",
+  "pipeline.package",
+  "pipeline.research",
+  "pipeline.script_engine",
+  "pipeline.sound",
+  "pipeline.tracking",
+  "re",
+  "shutil",
+  "subprocess",
+  "sys",
+  "time",
+  "traceback"
+ ],
+ "youtube-documentary-studio-v3.1/scripts/anchor_math.py": [
+  "PIL",
+  "math",
+  "numpy",
+  "scipy.ndimage"
+ ],
+ "youtube-documentary-studio-v3.1/scripts/audio_engine.py": [
+  "librosa",
+  "math",
+  "numpy",
+  "os",
+  "scipy.signal",
+  "soundfile",
+  "subprocess",
+  "tempfile",
+  "urllib.request",
+  "wave"
+ ],
+ "youtube-documentary-studio-v3.1/scripts/finish.py": [
+  "argparse",
+  "json",
+  "shlex",
+  "subprocess",
+  "sys"
+ ],
+ "youtube-documentary-studio-v3.1/scripts/flash_check.py": [
+  "argparse",
+  "json",
+  "numpy",
+  "subprocess",
+  "sys"
+ ],
+ "youtube-documentary-studio-v3.1/scripts/map_engine.py": [
+  "PIL",
+  "cv2",
+  "geopandas",
+  "math",
+  "numpy",
+  "os",
+  "scipy.interpolate"
+ ],
+ "youtube-documentary-studio-v3.1/scripts/render_env3d.py": [
+  "argparse",
+  "base64",
+  "json",
+  "os",
+  "shutil",
+  "subprocess",
+  "sys",
+  "time",
+  "urllib.request",
+  "websocket"
+ ],
+ "youtube-documentary-studio-v3.1/scripts/silent_film.py": [
+  "PIL",
+  "cv2",
+  "json",
+  "math",
+  "numpy",
+  "os",
+  "subprocess",
+  "sys"
+ ],
+ "youtube-documentary-studio-v3.1/scripts/verify_master.py": [
+  "PIL",
+  "argparse",
+  "json",
+  "librosa",
+  "math",
+  "numpy",
+  "os",
+  "re",
+  "subprocess",
+  "sys"
+ ],
+ "youtube-documentary-studio-v3/scripts/anchor_math.py": [
+  "PIL",
+  "math",
+  "numpy",
+  "scipy.ndimage"
+ ],
+ "youtube-documentary-studio-v3/scripts/audio_engine.py": [
+  "librosa",
+  "math",
+  "numpy",
+  "os",
+  "scipy.signal",
+  "soundfile",
+  "subprocess",
+  "tempfile",
+  "urllib.request",
+  "wave"
+ ],
+ "youtube-documentary-studio-v3/scripts/finish.py": [
+  "argparse",
+  "json",
+  "shlex",
+  "subprocess",
+  "sys"
+ ],
+ "youtube-documentary-studio-v3/scripts/flash_check.py": [
+  "argparse",
+  "json",
+  "numpy",
+  "subprocess",
+  "sys"
+ ],
+ "youtube-documentary-studio-v3/scripts/map_engine.py": [
+  "PIL",
+  "cv2",
+  "geopandas",
+  "math",
+  "numpy",
+  "os",
+  "scipy.interpolate"
+ ],
+ "youtube-documentary-studio-v3/scripts/render_env3d.py": [
+  "argparse",
+  "base64",
+  "json",
+  "os",
+  "shutil",
+  "subprocess",
+  "sys",
+  "time",
+  "urllib.request",
+  "websocket"
+ ],
+ "youtube-documentary-studio-v3/scripts/silent_film.py": [
+  "PIL",
+  "cv2",
+  "json",
+  "math",
+  "numpy",
+  "os",
+  "subprocess",
+  "sys"
+ ],
+ "youtube-documentary-studio-v3/scripts/verify_master.py": [
+  "PIL",
+  "argparse",
+  "json",
+  "librosa",
+  "math",
+  "numpy",
+  "os",
+  "re",
+  "subprocess",
+  "sys"
+ ],
+ "youtube-documentary-studio-v2/scripts/anchor_math.py": [
+  "PIL",
+  "math",
+  "numpy",
+  "scipy.ndimage"
+ ],
+ "youtube-documentary-studio-v2/scripts/audio_engine.py": [
+  "librosa",
+  "math",
+  "numpy",
+  "os",
+  "scipy.signal",
+  "soundfile",
+  "subprocess",
+  "tempfile",
+  "urllib.request",
+  "wave"
+ ],
+ "youtube-documentary-studio-v2/scripts/finish.py": [
+  "argparse",
+  "json",
+  "shlex",
+  "subprocess",
+  "sys"
+ ],
+ "youtube-documentary-studio-v2/scripts/flash_check.py": [
+  "argparse",
+  "json",
+  "numpy",
+  "subprocess",
+  "sys"
+ ],
+ "youtube-documentary-studio-v2/scripts/map_engine.py": [
+  "PIL",
+  "cv2",
+  "geopandas",
+  "math",
+  "numpy",
+  "os",
+  "scipy.interpolate"
+ ],
+ "youtube-documentary-studio-v2/scripts/render_env3d.py": [
+  "argparse",
+  "base64",
+  "json",
+  "os",
+  "shutil",
+  "subprocess",
+  "sys",
+  "time",
+  "urllib.request",
+  "websocket"
+ ],
+ "youtube-documentary-studio-v2/scripts/silent_film.py": [
+  "PIL",
+  "cv2",
+  "json",
+  "math",
+  "numpy",
+  "os",
+  "subprocess",
+  "sys"
+ ],
+ "youtube-documentary-studio-v2/scripts/verify_master.py": [
+  "PIL",
+  "argparse",
+  "json",
+  "librosa",
+  "math",
+  "numpy",
+  "os",
+  "re",
+  "subprocess",
+  "sys"
+ ],
+ "youtube-documentary-studio/scripts/audio_engine.py": [
+  "librosa",
+  "math",
+  "numpy",
+  "os",
+  "scipy.signal",
+  "subprocess",
+  "tempfile",
+  "urllib.request",
+  "wave"
+ ],
+ "youtube-documentary-studio/scripts/finish.py": [
+  "argparse",
+  "json",
+  "shlex",
+  "subprocess",
+  "sys"
+ ],
+ "youtube-documentary-studio/scripts/flash_check.py": [
+  "argparse",
+  "json",
+  "numpy",
+  "subprocess",
+  "sys"
+ ],
+ "youtube-documentary-studio/scripts/map_engine.py": [
+  "PIL",
+  "cv2",
+  "geopandas",
+  "math",
+  "numpy",
+  "os",
+  "scipy.interpolate"
+ ],
+ "VintageDossier-Pack/00-setup/tools/contact_sheets.py": [
+  "PIL",
+  "argparse",
+  "glob",
+  "os",
+  "subprocess",
+  "tempfile"
+ ],
+ "VintageDossier-Pack/00-setup/tools/make_map.py": [
+  "argparse",
+  "json",
+  "math"
+ ],
+ "VintageDossier-Pack/00-setup/tools/make_sfx_dossier.py": [
+  "numpy",
+  "os",
+  "sys",
+  "wave"
+ ],
+ "VintageDossier-Pack/00-setup/tools/make_textures.py": [
+  "PIL",
+  "argparse",
+  "numpy",
+  "os",
+  "sys"
+ ],
+ "VintageDossier-Pack/00-setup/tools/mix.py": [
+  "json",
+  "numpy",
+  "subprocess",
+  "sys",
+  "wave"
+ ],
+ "VintageDossier-Pack/00-setup/tools/prep_prints.py": [
+  "PIL",
+  "argparse",
+  "numpy"
+ ],
+ "VintageDossier-Pack/00-setup/tools/voice/align.py": [
+  "json",
+  "os",
+  "pocketsphinx",
+  "re",
+  "subprocess",
+  "sys",
+  "wave"
+ ],
+ "VintageDossier-Pack/00-setup/tools/voice/trim.py": [
+  "json",
+  "os",
+  "re",
+  "subprocess",
+  "sys"
+ ],
+ "terekam-sejarah-studio/engine/__init__.py": [],
+ "terekam-sejarah-studio/geo/build_plate.py": [
+  "argparse",
+  "cv2",
+  "geo.hq",
+  "io",
+  "json",
+  "math",
+  "numpy",
+  "os",
+  "proj",
+  "scipy.ndimage",
+  "sys",
+  "urllib.request"
+ ],
+ "terekam-sejarah-studio/geo/hq.py": [
+  "concurrent.futures",
+  "cv2",
+  "geo.build_plate",
+  "hashlib",
+  "json",
+  "math",
+  "numpy",
+  "os",
+  "pathlib",
+  "requests",
+  "scipy.ndimage",
+  "tempfile",
+  "threading",
+  "time",
+  "urllib.request"
+ ],
+ "terekam-sejarah-studio/geo/proj.py": [
+  "math"
+ ],
+ "terekam-sejarah-studio/geo/snap.py": [
+  "PIL",
+  "math",
+  "numpy",
+  "proj",
+  "scipy.ndimage"
+ ],
+ "terekam-sejarah-studio/geo/__init__.py": [],
+ "terekam-sejarah-studio/pipeline/actors.py": [
+  "camera",
+  "cv2",
+  "math",
+  "numpy",
+  "world"
+ ],
+ "terekam-sejarah-studio/pipeline/archive_audio.py": [
+  "finishing",
+  "functools",
+  "numpy",
+  "scipy.signal",
+  "world"
+ ],
+ "terekam-sejarah-studio/pipeline/atlas.py": [
+  "PIL",
+  "actors",
+  "camera",
+  "cv2",
+  "director",
+  "hashlib",
+  "json",
+  "labels",
+  "math",
+  "numpy",
+  "os",
+  "pathlib",
+  "rasterio",
+  "rasterio._env",
+  "rasterio.warp",
+  "stage",
+  "world"
+ ],
+ "terekam-sejarah-studio/pipeline/board_effects.py": [
+  ".",
+  "PIL",
+  "camera",
+  "editorial",
+  "functools",
+  "itertools",
+  "math",
+  "re",
+  "world"
+ ],
+ "terekam-sejarah-studio/pipeline/board_film.py": [
+  "PIL",
+  "camera",
+  "chapter_board",
+  "cv2",
+  "functools",
+  "math",
+  "numpy",
+  "world"
+ ],
+ "terekam-sejarah-studio/pipeline/board_map.py": [
+  ".",
+  "PIL",
+  "atlas",
+  "camera",
+  "geo.proj",
+  "geo.snap",
+  "json",
+  "math",
+  "shapely",
+  "shapely.geometry",
+  "world"
+ ],
+ "terekam-sejarah-studio/pipeline/board_map_motion.py": [
+  ".",
+  "PIL",
+  "bisect",
+  "camera",
+  "itertools",
+  "math",
+  "world"
+ ],
+ "terekam-sejarah-studio/pipeline/board_sfx.py": [
+  ".",
+  "board_effects",
+  "camera",
+  "editorial",
+  "functools",
+  "math",
+  "numpy"
+ ],
+ "terekam-sejarah-studio/pipeline/board_svg.py": [
+  "fontTools.pens.basePen",
+  "fontTools.svgLib.path",
+  "functools",
+  "math",
+  "re"
+ ],
+ "terekam-sejarah-studio/pipeline/cache.py": [
+  "hashlib",
+  "json",
+  "pathlib",
+  "re"
+ ],
+ "terekam-sejarah-studio/pipeline/camera.py": [
+  "cv2",
+  "director",
+  "math",
+  "numpy"
+ ],
+ "terekam-sejarah-studio/pipeline/chapter_board.py": [
+  "camera",
+  "itertools"
+ ],
+ "terekam-sejarah-studio/pipeline/checks.py": [
+  "cv2",
+  "director",
+  "json",
+  "numpy",
+  "re",
+  "tracking"
+ ],
+ "terekam-sejarah-studio/pipeline/delivery.py": [
+  "PIL",
+  "archive_audio",
+  "cache",
+  "datetime",
+  "editorial",
+  "inserts",
+  "json",
+  "pathlib",
+  "re",
+  "tempfile",
+  "world",
+  "zipfile"
+ ],
+ "terekam-sejarah-studio/pipeline/director.py": [
+  ".",
+  "archive_audio",
+  "board_map",
+  "camera",
+  "editorial",
+  "finishing",
+  "inserts",
+  "json",
+  "media",
+  "music_transitions",
+  "pathlib",
+  "re",
+  "urllib.parse",
+  "world"
+ ],
+ "terekam-sejarah-studio/pipeline/editorial.py": [
+  ".",
+  "PIL",
+  "board_map",
+  "board_map_motion",
+  "camera",
+  "functools",
+  "math",
+  "textwrap",
+  "visual",
+  "world"
+ ],
+ "terekam-sejarah-studio/pipeline/episodes.py": [
+  "argparse",
+  "contextlib",
+  "json",
+  "pathlib",
+  "re",
+  "sqlite3",
+  "unicodedata"
+ ],
+ "terekam-sejarah-studio/pipeline/evidence_board.py": [
+  ".",
+  "PIL",
+  "bisect",
+  "board_effects",
+  "camera",
+  "cv2",
+  "math",
+  "numpy",
+  "re",
+  "world"
+ ],
+ "terekam-sejarah-studio/pipeline/finishing.py": [
+  "PIL",
+  "camera",
+  "functools",
+  "math",
+  "numpy",
+  "world"
+ ],
+ "terekam-sejarah-studio/pipeline/forced_voice.py": [
+  "json",
+  "numpy",
+  "pocketsphinx",
+  "re"
+ ],
+ "terekam-sejarah-studio/pipeline/hq.py": [
+  "cv2",
+  "geo.build_plate",
+  "geo.hq",
+  "hashlib",
+  "json",
+  "numpy",
+  "pathlib",
+  "types",
+  "warnings",
+  "world"
+ ],
+ "terekam-sejarah-studio/pipeline/hq_render.py": [
+  "copy",
+  "cv2",
+  "director",
+  "engine.geostory",
+  "numpy"
+ ],
+ "terekam-sejarah-studio/pipeline/inserts.py": [
+  ".",
+  "PIL",
+  "cv2",
+  "numpy"
+ ],
+ "terekam-sejarah-studio/pipeline/labels.py": [
+  "PIL",
+  "camera",
+  "cv2",
+  "math",
+  "numpy"
+ ],
+ "terekam-sejarah-studio/pipeline/media.py": [
+  "PIL",
+  "cv2",
+  "director",
+  "math",
+  "pathlib"
+ ],
+ "terekam-sejarah-studio/pipeline/music_transitions.py": [
+  "bisect",
+  "itertools",
+  "math",
+  "numpy"
+ ],
+ "terekam-sejarah-studio/pipeline/package.py": [
+  ".",
+  "PIL",
+  "archive_audio",
+  "cache",
+  "csv",
+  "director",
+  "editorial",
+  "inserts",
+  "json",
+  "pathlib",
+  "sound",
+  "subprocess",
+  "textwrap",
+  "visual"
+ ],
+ "terekam-sejarah-studio/pipeline/paper_document.py": [
+  "PIL",
+  "board_effects",
+  "camera",
+  "math",
+  "world"
+ ],
+ "terekam-sejarah-studio/pipeline/research.py": [
+  "re"
+ ],
+ "terekam-sejarah-studio/pipeline/script_engine.py": [
+  "director"
+ ],
+ "terekam-sejarah-studio/pipeline/sound.py": [
+  ".",
+  "director",
+  "engine.geostory",
+  "hashlib",
+  "json",
+  "num2words",
+  "numpy",
+  "re",
+  "scipy.signal",
+  "scripts.audio_engine",
+  "scripts.score",
+  "soundfile",
+  "subprocess",
+  "world"
+ ],
+ "terekam-sejarah-studio/pipeline/stage.py": [
+  "camera",
+  "cv2",
+  "engine.geostory",
+  "hq_render",
+  "json",
+  "math",
+  "numpy",
+  "pathlib",
+  "types",
+  "world"
+ ],
+ "terekam-sejarah-studio/pipeline/tracking.py": [
+  "cv2",
+  "director",
+  "json",
+  "numpy",
+  "subprocess",
+  "world"
+ ],
+ "terekam-sejarah-studio/pipeline/visual.py": [
+  ".",
+  "PIL",
+  "atlas",
+  "board_effects",
+  "cv2",
+  "director",
+  "editorial",
+  "finishing",
+  "hashlib",
+  "hq",
+  "json",
+  "media",
+  "numpy",
+  "os",
+  "pathlib",
+  "sound",
+  "stage",
+  "subprocess",
+  "textwrap"
+ ],
+ "terekam-sejarah-studio/pipeline/voice_trim.py": [
+  "numpy",
+  "re",
+  "soundfile",
+  "subprocess"
+ ],
+ "terekam-sejarah-studio/pipeline/world.py": [
+  "PIL",
+  "actors",
+  "camera",
+  "cv2",
+  "functools",
+  "geopandas",
+  "json",
+  "labels",
+  "math",
+  "numpy",
+  "pathlib",
+  "stage"
+ ],
+ "terekam-sejarah-studio/pipeline/__init__.py": [],
+ "terekam-sejarah-studio/scripts/audio_engine.py": [
+  "librosa",
+  "numpy",
+  "scipy.signal"
+ ],
+ "terekam-sejarah-studio/scripts/bench_render.py": [
+  "argparse",
+  "cv2",
+  "json",
+  "math",
+  "narration",
+  "pathlib",
+  "pipeline.camera",
+  "pipeline.director",
+  "pipeline.media",
+  "pipeline.sound",
+  "pipeline.visual",
+  "subprocess",
+  "time"
+ ],
+ "terekam-sejarah-studio/scripts/contact_sheets.py": [
+  "PIL",
+  "argparse",
+  "json",
+  "math",
+  "pathlib",
+  "re",
+  "subprocess",
+  "tempfile"
+ ],
+ "terekam-sejarah-studio/scripts/export_boundaries_svg.py": [
+  "PIL",
+  "argparse",
+  "pathlib",
+  "pipeline",
+  "scripts.fetch_historical_map",
+  "shapely",
+  "xml.etree"
+ ],
+ "terekam-sejarah-studio/scripts/extract_sprite.py": [
+  "PIL",
+  "argparse",
+  "cv2",
+  "math",
+  "numpy",
+  "pathlib",
+  "tempfile"
+ ],
+ "terekam-sejarah-studio/scripts/fetch_historical_map.py": [
+  "argparse",
+  "json",
+  "pathlib",
+  "pipeline.board_map",
+  "shapely",
+  "shapely.errors",
+  "shapely.geometry",
+  "tempfile",
+  "urllib.request"
+ ],
+ "terekam-sejarah-studio/scripts/geo_snap.py": [
+  "argparse",
+  "geo.snap",
+  "json",
+  "pathlib",
+  "pipeline.board_map"
+ ],
+ "terekam-sejarah-studio/scripts/import_map_detail.py": [
+  "argparse",
+  "json",
+  "pathlib",
+  "pipeline.board_map",
+  "re",
+  "scripts.fetch_historical_map",
+  "shapely",
+  "shapely.errors",
+  "shapely.geometry",
+  "tempfile",
+  "urllib.parse",
+  "urllib.request"
+ ],
+ "terekam-sejarah-studio/scripts/make_sfx_dossier.py": [
+  "argparse",
+  "numpy",
+  "pathlib",
+  "pipeline.board_sfx",
+  "wave"
+ ],
+ "terekam-sejarah-studio/scripts/make_textures.py": [
+  "PIL",
+  "argparse",
+  "numpy",
+  "pathlib",
+  "tempfile"
+ ],
+ "terekam-sejarah-studio/scripts/mix_dossier.py": [
+  "argparse",
+  "json",
+  "math",
+  "numpy",
+  "pathlib",
+  "pipeline.board_sfx",
+  "pipeline.camera",
+  "pipeline.sound",
+  "soundfile"
+ ],
+ "terekam-sejarah-studio/scripts/prep_prints.py": [
+  "PIL",
+  "argparse",
+  "os",
+  "pathlib",
+  "tempfile"
+ ],
+ "terekam-sejarah-studio/scripts/score.py": [
+  "numpy"
+ ],
+ "terekam-sejarah-studio/scripts/verify_master.py": [
+  "PIL",
+  "argparse",
+  "collections",
+  "io",
+  "json",
+  "librosa",
+  "math",
+  "numpy",
+  "os",
+  "re",
+  "subprocess",
+  "sys",
+  "tempfile"
+ ],
+ "terekam-sejarah-studio/tests/test_regression.py": [
+  "PIL",
+  "json",
+  "numpy",
+  "pathlib",
+  "pipeline",
+  "pipeline.delivery",
+  "pipeline.music_transitions",
+  "scripts.import_map_detail",
+  "shutil",
+  "soundfile",
+  "subprocess",
+  "sys",
+  "tempfile",
+  "unittest",
+  "zipfile"
+ ],
+ "terekam-sejarah-studio/engine/geo/proj.py": [
+  "math"
+ ],
+ "terekam-sejarah-studio/engine/geostory/audio.py": [
+  "numpy",
+  "scipy.signal",
+  "soundfile"
+ ],
+ "terekam-sejarah-studio/engine/geostory/build.py": [
+  ".",
+  "argparse",
+  "cv2",
+  "geo.hq",
+  "hashlib",
+  "importlib",
+  "json",
+  "math",
+  "multiprocessing",
+  "numpy",
+  "os",
+  "pathlib",
+  "shutil",
+  "soundfile",
+  "subprocess",
+  "sys",
+  "time"
+ ],
+ "terekam-sejarah-studio/engine/geostory/clouds.py": [
+  ".",
+  "cv2",
+  "math",
+  "numpy",
+  "os"
+ ],
+ "terekam-sejarah-studio/engine/geostory/core.py": [
+  "PIL",
+  "cv2",
+  "json",
+  "math",
+  "numpy",
+  "os"
+ ],
+ "terekam-sejarah-studio/engine/geostory/helpers.py": [
+  "cv2",
+  "json",
+  "math",
+  "numpy",
+  "os",
+  "proj",
+  "scipy.ndimage",
+  "sys"
+ ],
+ "terekam-sejarah-studio/engine/geostory/mapfx.py": [
+  ".",
+  "core",
+  "cv2",
+  "math",
+  "numpy",
+  "os"
+ ],
+ "terekam-sejarah-studio/engine/geostory/scene.py": [
+  ".",
+  "core",
+  "cv2",
+  "json",
+  "math",
+  "numpy",
+  "os",
+  "pathlib",
+  "proj",
+  "sys"
+ ],
+ "terekam-sejarah-studio/engine/geostory/__init__.py": [],
+ "sejarah-manusia/engine/data.py": [
+  "style"
+ ],
+ "sejarah-manusia/engine/deep_time.py": [
+  "PIL",
+  "argparse",
+  "hud",
+  "json",
+  "pathlib",
+  "style",
+  "subprocess"
+ ],
+ "sejarah-manusia/engine/hud.py": [
+  "PIL",
+  "math",
+  "style"
+ ],
+ "sejarah-manusia/engine/sites.py": [
+  "PIL",
+  "argparse",
+  "hud",
+  "json",
+  "math",
+  "pathlib",
+  "style",
+  "subprocess"
+ ],
+ "sejarah-manusia/engine/style.py": [
+  "PIL"
+ ],
+ "sejarah-manusia/engine/__init__.py": [
+  "data",
+  "style"
+ ],
+ "sejarah-manusia/scripts/linimasa.py": [
+  "PIL",
+  "argparse",
+  "json",
+  "math",
+  "pathlib",
+  "subprocess"
+ ],
+ "sejarah-manusia/tests/test_engine.py": [
+  "PIL",
+  "engine.data",
+  "engine.deep_time",
+  "engine.hud",
+  "engine.sites",
+  "engine.style",
+  "json",
+  "pathlib",
+  "sys",
+  "unittest"
+ ],
+ "nalarka-documentary-style/scripts/align_timing.py": [
+  "json",
+  "math",
+  "re",
+  "subprocess",
+  "sys"
+ ],
+ "nalarka-documentary-style/scripts/board_engine.py": [
+  "PIL",
+  "cv2",
+  "math",
+  "numpy",
+  "os",
+  "subprocess",
+  "sys"
+ ],
+ "nalarka-documentary-style/scripts/silent_film.py": [
+  "PIL",
+  "cv2",
+  "json",
+  "math",
+  "numpy",
+  "os",
+  "subprocess",
+  "sys"
+ ],
+ "nalarka-documentary-style/scripts/sound_bed.py": [
+  "json",
+  "numpy",
+  "sys",
+  "wave"
+ ],
+ "nalarka-documentary-style/scripts/vintage_engine.py": [
+  "PIL",
+  "cv2",
+  "math",
+  "numpy",
+  "os",
+  "subprocess",
+  "sys"
+ ],
+ "historical-map-animation/scripts/engine_25d.py": [
+  "PIL",
+  "cv2",
+  "math",
+  "numpy"
+ ],
+ "historical-map-animation/scripts/foley_mixer.py": [
+  "numpy",
+  "scipy.signal"
+ ],
+ "geo-story/GeoStory-Pack/setup/setup.py": [
+  "json",
+  "os",
+  "platform",
+  "pocketsphinx",
+  "resource",
+  "shutil",
+  "subprocess",
+  "sys",
+  "time",
+  "urllib.request"
+ ],
+ "geo-story/GeoStory-Pack/examples/falklands-war/make_scenes.py": [
+  "geostory.helpers",
+  "os",
+  "sys"
+ ],
+ "geo-story/GeoStory-Pack/examples/poland/geo_hist.py": [],
+ "geo-story/GeoStory-Pack/examples/poland/make_scenes.py": [
+  "geo_hist",
+  "geostory.helpers",
+  "json",
+  "math",
+  "sys"
+ ],
+ "geo-story/GeoStory-Pack/examples/rockall/make_rockc.py": [
+  "cv2",
+  "json",
+  "math",
+  "numpy",
+  "os",
+  "proj",
+  "scipy.ndimage",
+  "sys"
+ ],
+ "geo-story/GeoStory-Pack/examples/rockall/make_scenes.py": [
+  "geostory.helpers",
+  "json",
+  "math",
+  "sys"
+ ],
+ "geo-story/GeoStory-Pack/engine/geo/build_plate.py": [
+  "argparse",
+  "cv2",
+  "io",
+  "json",
+  "math",
+  "numpy",
+  "os",
+  "proj",
+  "scipy.ndimage",
+  "sys",
+  "urllib.request"
+ ],
+ "geo-story/GeoStory-Pack/engine/geo/find_region.py": [
+  "argparse",
+  "json",
+  "os",
+  "sys"
+ ],
+ "geo-story/GeoStory-Pack/engine/geo/make_closeup_plate.py": [
+  "cv2",
+  "json",
+  "math",
+  "numpy",
+  "os",
+  "proj",
+  "scipy.ndimage",
+  "sys"
+ ],
+ "geo-story/GeoStory-Pack/engine/geo/postproc_plate.py": [
+  "cv2",
+  "json",
+  "numpy",
+  "os",
+  "proj",
+  "shutil",
+  "sys"
+ ],
+ "geo-story/GeoStory-Pack/engine/geo/proj.py": [
+  "math"
+ ],
+ "geo-story/GeoStory-Pack/engine/geostory/audio.py": [
+  "numpy",
+  "scipy.signal",
+  "soundfile"
+ ],
+ "geo-story/GeoStory-Pack/engine/geostory/build.py": [
+  ".",
+  "argparse",
+  "cv2",
+  "importlib",
+  "json",
+  "math",
+  "multiprocessing",
+  "numpy",
+  "os",
+  "soundfile",
+  "subprocess",
+  "sys",
+  "time"
+ ],
+ "geo-story/GeoStory-Pack/engine/geostory/clouds.py": [
+  ".",
+  "cv2",
+  "math",
+  "numpy",
+  "os"
+ ],
+ "geo-story/GeoStory-Pack/engine/geostory/core.py": [
+  "PIL",
+  "cv2",
+  "json",
+  "math",
+  "numpy",
+  "os"
+ ],
+ "geo-story/GeoStory-Pack/engine/geostory/helpers.py": [
+  "cv2",
+  "json",
+  "math",
+  "numpy",
+  "os",
+  "proj",
+  "scipy.ndimage",
+  "sys"
+ ],
+ "geo-story/GeoStory-Pack/engine/geostory/mapfx.py": [
+  ".",
+  "core",
+  "cv2",
+  "math",
+  "numpy",
+  "os"
+ ],
+ "geo-story/GeoStory-Pack/engine/geostory/scene.py": [
+  ".",
+  "core",
+  "cv2",
+  "json",
+  "math",
+  "numpy",
+  "os",
+  "proj",
+  "sys"
+ ],
+ "geo-story/GeoStory-Pack/engine/geostory/__init__.py": [],
+ "geo-story/GeoStory-Pack/engine/tools/align_words.py": [
+  "json",
+  "math",
+  "numpy",
+  "os",
+  "pocketsphinx",
+  "re",
+  "subprocess",
+  "sys",
+  "wave"
+ ],
+ "geo-story/GeoStory-Pack/engine/tools/check_frames.py": [
+  "cv2",
+  "geostory",
+  "json",
+  "numpy",
+  "os",
+  "sys"
+ ],
+ "geo-story/GeoStory-Pack/engine/tools/env_grid.py": [
+  "cv2",
+  "geostory.scene",
+  "json",
+  "math",
+  "numpy",
+  "os",
+  "sys"
+ ],
+ "geo-story/GeoStory-Pack/engine/tools/qa.py": [
+  "cv2",
+  "glob",
+  "json",
+  "numpy",
+  "os",
+  "re",
+  "subprocess",
+  "sys"
+ ],
+ "geo-story/GeoStory-Pack/engine/tools/quick_frames.py": [
+  "cv2",
+  "geostory",
+  "json",
+  "numpy",
+  "sys"
+ ],
+ "geo-story/GeoStory-Pack/engine/tools/selftest.py": [
+  "json",
+  "os",
+  "shutil",
+  "subprocess",
+  "sys",
+  "time"
+ ],
+ "geo-story/GeoStory-Pack/engine/tools/thumbnail.py": [
+  "cv2",
+  "geostory",
+  "geostory.core",
+  "json",
+  "math",
+  "numpy",
+  "os",
+  "sys"
+ ],
+ "geo-story/GeoStory-Pack/engine/tools/time_frame.py": [
+  "cv2",
+  "geostory",
+  "json",
+  "numpy",
+  "sys",
+  "time"
+ ]
+}

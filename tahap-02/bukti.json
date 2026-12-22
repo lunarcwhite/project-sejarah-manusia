@@ -1,0 +1,37 @@
+{
+  "comparisons": [
+    2.894,
+    3.059
+  ],
+  "points": [
+    {
+      "X": 487,
+      "Y": 772,
+      "coverage": 1
+    },
+    {
+      "X": 639,
+      "Y": 705,
+      "coverage": 1
+    },
+    {
+      "X": 826,
+      "Y": 652,
+      "coverage": 1
+    },
+    {
+      "X": 1048,
+      "Y": 571,
+      "coverage": 1
+    },
+    {
+      "X": 1302,
+      "Y": 493,
+      "coverage": 1
+    }
+  ],
+  "repeatAcrossSessions": true,
+  "checked": "300",
+  "reused": 35,
+  "corruption": true
+}

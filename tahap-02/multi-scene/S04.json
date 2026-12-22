@@ -1,0 +1,43 @@
+{
+  "name": "Melampaui Afrika",
+  "file": "../../Melampaui-Afrika.html",
+  "offset": 29,
+  "frames": 330,
+  "mode": "page",
+  "poster": 297,
+  "id": "S04",
+  "count": 330,
+  "start": 750,
+  "layout": [
+    1920,
+    1080,
+    1920,
+    1080
+  ],
+  "key": "81f35bfee668e58972c71dfbf0f88529c37c59c674178318c3970df623836428",
+  "fallback": 0,
+  "before": {
+    "rss": 74211328,
+    "heap": 28045400
+  },
+  "sameSeek": true,
+  "refs": {
+    "0": "9b8daf318948fdb58db562ccb697a7c6f621639941c3452f9a200f6d795057d8",
+    "297": "174c2b3948bd02efd872e6842264be4c201ce968839edb27d9e6daecab493429",
+    "329": "33bb7a138ce39bc33c76feaaeb223ae8f28b3dcdd92ab0215b3db440cfbe4467"
+  },
+  "captureMs": 25906.766699999993,
+  "after": {
+    "rss": 87891968,
+    "heap": 16293296
+  },
+  "unique": 330,
+  "release": {
+    "rss": 87916544,
+    "heap": 657428
+  },
+  "encodeMs": 10097.915999999997,
+  "video": "f082c063337835a3c87b8ee784b969a61d61b096f384b6503a031e17bb8a1972",
+  "pass": true,
+  "totalMs": 45507.99859999999
+}

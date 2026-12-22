@@ -1,0 +1,621 @@
+{
+  "gerabah": {
+    "parts": {
+      "wadah": {
+        "verts": 3074,
+        "edges": 6240,
+        "faces": 3168,
+        "tris": 6144,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 0.0028874487427544547,
+        "volume": 0.0028874487427544547,
+        "surface_area": 0.4609977375702094,
+        "bbox_min": [
+          -0.138,
+          -0.138,
+          0
+        ],
+        "bbox_max": [
+          0.138,
+          0.138,
+          0.296
+        ],
+        "size": [
+          0.276,
+          0.276,
+          0.296
+        ],
+        "tags": {
+          "cap": 192,
+          "profile": 2976
+        }
+      }
+    },
+    "warnings": [],
+    "approx": false,
+    "bytes": 132628,
+    "contacts": [],
+    "times": [
+      65.3,
+      35.61,
+      31.28,
+      30.03
+    ],
+    "identik": true,
+    "sha256": "c460da8cf09ee1248910e042edf32710bb27d0afe2417f348daf7c44595aa382"
+  },
+  "rumah": {
+    "parts": {
+      "atap": {
+        "verts": 8,
+        "edges": 12,
+        "faces": 6,
+        "tris": 12,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 2.915639999999996,
+        "volume": 2.915639999999996,
+        "surface_area": 35.308400000000006,
+        "bbox_min": [
+          -2.225,
+          -1.82,
+          2.6
+        ],
+        "bbox_max": [
+          2.225,
+          1.82,
+          2.78
+        ],
+        "size": [
+          4.45,
+          3.64,
+          0.17999999999999972
+        ],
+        "tags": {
+          "back": 1,
+          "bottom": 1,
+          "front": 1,
+          "left": 1,
+          "right": 1,
+          "top": 1
+        }
+      },
+      "dinding": {
+        "verts": 40,
+        "edges": 114,
+        "faces": 76,
+        "tris": 76,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 36.54879267524715,
+        "volume": 36.54879267524715,
+        "surface_area": 69.30413729019583,
+        "bbox_min": [
+          -2.1,
+          -1.7,
+          0
+        ],
+        "bbox_max": [
+          2.1,
+          1.7,
+          2.6
+        ],
+        "size": [
+          4.2,
+          3.4,
+          2.6
+        ],
+        "tags": {
+          "back": 4,
+          "bevel": 58,
+          "bottom": 16,
+          "left": 4,
+          "right": 4,
+          "side": 34,
+          "top": 14
+        }
+      }
+    },
+    "warnings": [],
+    "approx": false,
+    "bytes": 5608,
+    "contacts": [
+      {
+        "a": "atap",
+        "b": "dinding",
+        "kind": "FlushContact",
+        "min_distance": 0
+      }
+    ],
+    "times": [
+      15.91,
+      2.24,
+      2.12,
+      2.28
+    ],
+    "identik": true,
+    "sha256": "250487977a48282ec7d2bcf61714eb34ccdfe918c21f060bd54a26d018c35700"
+  },
+  "ziggurat": {
+    "parts": {
+      "puncak": {
+        "verts": 24,
+        "edges": 40,
+        "faces": 18,
+        "tris": 44,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 113.59500000000001,
+        "volume": 113.59500000000001,
+        "surface_area": 154.405,
+        "bbox_min": [
+          -3,
+          -2.5,
+          12
+        ],
+        "bbox_max": [
+          3,
+          2.5,
+          16
+        ],
+        "size": [
+          6,
+          5,
+          4
+        ],
+        "tags": {
+          "back": 2,
+          "bottom": 5,
+          "front": 5,
+          "left": 2,
+          "right": 2,
+          "top": 2
+        }
+      },
+      "tingkat0": {
+        "verts": 16,
+        "edges": 24,
+        "faces": 10,
+        "tris": 28,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 1439.9135999999999,
+        "volume": 1439.9135999999999,
+        "surface_area": 1223.0988675298172,
+        "bbox_min": [
+          -12,
+          -10,
+          0
+        ],
+        "bbox_max": [
+          12,
+          10,
+          3
+        ],
+        "size": [
+          24,
+          20,
+          3
+        ],
+        "tags": {
+          "bevel": 10,
+          "bottom": 1,
+          "side": 8,
+          "top": 1
+        }
+      },
+      "tingkat1": {
+        "verts": 16,
+        "edges": 24,
+        "faces": 10,
+        "tris": 28,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 911.9135999999999,
+        "volume": 911.9135999999999,
+        "surface_area": 817.0988675298172,
+        "bbox_min": [
+          -9.5,
+          -8,
+          3
+        ],
+        "bbox_max": [
+          9.5,
+          8,
+          6
+        ],
+        "size": [
+          19,
+          16,
+          3
+        ],
+        "tags": {
+          "bevel": 10,
+          "bottom": 1,
+          "side": 8,
+          "top": 1
+        }
+      },
+      "tingkat2": {
+        "verts": 16,
+        "edges": 24,
+        "faces": 10,
+        "tris": 28,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 503.91360000000003,
+        "volume": 503.91360000000003,
+        "surface_area": 491.0988675298172,
+        "bbox_min": [
+          -7,
+          -6,
+          6
+        ],
+        "bbox_max": [
+          7,
+          6,
+          9
+        ],
+        "size": [
+          14,
+          12,
+          3
+        ],
+        "tags": {
+          "bevel": 10,
+          "bottom": 1,
+          "side": 8,
+          "top": 1
+        }
+      },
+      "tingkat3": {
+        "verts": 16,
+        "edges": 24,
+        "faces": 10,
+        "tris": 28,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 215.9136,
+        "volume": 215.9136,
+        "surface_area": 245.09886752981728,
+        "bbox_min": [
+          -4.5,
+          -4,
+          9
+        ],
+        "bbox_max": [
+          4.5,
+          4,
+          12
+        ],
+        "size": [
+          9,
+          8,
+          3
+        ],
+        "tags": {
+          "bevel": 10,
+          "bottom": 1,
+          "side": 8,
+          "top": 1
+        }
+      }
+    },
+    "warnings": [],
+    "approx": false,
+    "bytes": 10752,
+    "contacts": [
+      {
+        "a": "puncak",
+        "b": "tingkat3",
+        "kind": "FlushContact",
+        "min_distance": 0
+      },
+      {
+        "a": "tingkat0",
+        "b": "tingkat1",
+        "kind": "FlushContact",
+        "min_distance": 0
+      },
+      {
+        "a": "tingkat1",
+        "b": "tingkat2",
+        "kind": "FlushContact",
+        "min_distance": 0
+      },
+      {
+        "a": "tingkat2",
+        "b": "tingkat3",
+        "kind": "FlushContact",
+        "min_distance": 0
+      }
+    ],
+    "times": [
+      3.18,
+      1.79,
+      2.4,
+      1.62
+    ],
+    "identik": true,
+    "sha256": "c634a00130ecb37d436f347074a5f785588b04237731ea2e6dfcdf6f9d440cc9"
+  },
+  "batu": {
+    "parts": {
+      "batu": {
+        "verts": 42,
+        "edges": 120,
+        "faces": 80,
+        "tris": 80,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 0.0048803261144456074,
+        "volume": 0.0048803261144456074,
+        "surface_area": 0.14379629353585696,
+        "bbox_min": [
+          -0.12318942993795685,
+          -0.10050315986229313,
+          0.0036481491894495427
+        ],
+        "bbox_max": [
+          0.12318942993795685,
+          0.10050315986229313,
+          0.20635185081055046
+        ],
+        "size": [
+          0.2463788598759137,
+          0.20100631972458627,
+          0.2027037016211009
+        ],
+        "tags": {
+          "surface": 80
+        }
+      }
+    },
+    "warnings": [],
+    "approx": false,
+    "bytes": 6368,
+    "contacts": [],
+    "times": [
+      1.86,
+      0.89,
+      0.74,
+      0.92
+    ],
+    "identik": true,
+    "sha256": "c0976a5c8ad827c862663877c0e1906e55eacc80251a52d8a9030354171e8d4a"
+  },
+  "inti": {
+    "parts": {
+      "inti": {
+        "verts": 52,
+        "edges": 150,
+        "faces": 100,
+        "tris": 100,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 0.004513197490491779,
+        "volume": 0.004513197490491779,
+        "surface_area": 0.1386183895483954,
+        "bbox_min": [
+          -0.12318942993795685,
+          -0.10050315986229313,
+          0.0036481491894495427
+        ],
+        "bbox_max": [
+          0.10774977532880368,
+          0.10050315986229313,
+          0.20635185081055046
+        ],
+        "size": [
+          0.23093920526676054,
+          0.20100631972458627,
+          0.2027037016211009
+        ],
+        "tags": {
+          "left": 15,
+          "surface": 85
+        }
+      }
+    },
+    "warnings": [],
+    "approx": false,
+    "bytes": 6396,
+    "contacts": [],
+    "times": [
+      2.28,
+      2.28,
+      2.35,
+      2.57
+    ],
+    "identik": true,
+    "sha256": "fe065b7362d09decb295fa20d2fda9e91bbb9403055d2e750dde319f4ca1b1ef"
+  },
+  "serpih": {
+    "parts": {
+      "serpih": {
+        "verts": 24,
+        "edges": 66,
+        "faces": 44,
+        "tris": 44,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 0.0003671286239538258,
+        "volume": 0.0003671286239538258,
+        "surface_area": 0.04032075367552635,
+        "bbox_min": [
+          0.0486149631659506,
+          -0.06499600971697439,
+          0.04406539980379696
+        ],
+        "bbox_max": [
+          0.12318942993795685,
+          0.08458318697767853,
+          0.19042919596731667
+        ],
+        "size": [
+          0.07457446677200626,
+          0.14957919669465292,
+          0.14636379616351972
+        ],
+        "tags": {
+          "left": 15,
+          "surface": 29
+        }
+      }
+    },
+    "warnings": [],
+    "approx": false,
+    "bytes": 3032,
+    "contacts": [],
+    "times": [
+      1.35,
+      1.43,
+      1.04,
+      1.02
+    ],
+    "identik": true,
+    "sha256": "5ba0c0c0282ff6abed3ed33e7de089cbfe8e53253b7e15f7a7cf9d381117293f"
+  },
+  "pukul": {
+    "parts": {
+      "pukul": {
+        "verts": 162,
+        "edges": 480,
+        "faces": 320,
+        "tris": 320,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 0.0016453246922978311,
+        "volume": 0.0016453246922978311,
+        "surface_area": 0.0680118001792507,
+        "bbox_min": [
+          -0.07526,
+          -0.06674,
+          -0.08093999999999998
+        ],
+        "bbox_max": [
+          0.07526,
+          0.06674,
+          0.08093999999999998
+        ],
+        "size": [
+          0.15052,
+          0.13348,
+          0.16187999999999997
+        ],
+        "tags": {
+          "surface": 320
+        }
+      }
+    },
+    "warnings": [],
+    "approx": false,
+    "bytes": 6876,
+    "contacts": [],
+    "times": [
+      2.37,
+      2.92,
+      2.78,
+      3.13
+    ],
+    "identik": true,
+    "sha256": "1286c0ec612daa99ab508efc6c1d011c4588c69fb8c4ec2e04b236216a36a3ea"
+  }
+}

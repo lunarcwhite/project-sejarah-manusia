@@ -1,0 +1,8 @@
+{
+  "mode": "Sinyal sintetis mono. Tanpa Charon.",
+  "rate": 48000,
+  "samples": 480000,
+  "dropDb": -15.021390533973085,
+  "recoveryDb": 0,
+  "samplePeakDb": -7.602021700039401
+}

@@ -1,0 +1,35 @@
+# 06 · Kesiapan episode panjang
+
+**Keputusan saat ini — siap untuk persiapan integrasi terbatas.** Belum ada uji ujung ke ujung 15–30 menit dengan gambar web, master Charon dan revisi bagian tertentu.
+
+## Bukti yang benar-benar diukur
+
+- [11 tes](tests.txt) lewat unittest Python 3.13 dengan bytecode dinonaktifkan. Meliputi kalender, validasi parent, normalisasi fitur sintetis, snapshot, HUD serta gambar situs. Tidak membaca rilis penuh repositori.
+- [Uji gambar](bench.json) memakai input contoh, Pillow, urutan 2–4–2 detik. Hash RGB posisi 2 identik dalam keempat kombinasi. Situs 1080p 17,53–20,61 ms, 4K 27,34–31,69 ms. Linimasa 1080p 52,22–53,42 ms, 4K 62,84–64,27 ms. Tiga sampel lokal per ukuran, tanpa encode, upload GPU, audio dan I/O video. Hasil tidak memprediksi throughput episode.
+- [ffprobe](probe.json) untuk 44 MP4, 28 WAV dan 1 MP3 yang berdiri sendiri. Demo root H.264 1920 × 1080, 30 fps, 540 frame, 18 dtk tanpa track audio. Dua insert 960 × 540 pada 24 fps, 14 dan 12 dtk. Kabel V3 H.264 1080p60 1.464 frame, AAC 48 kHz, 24,4 dtk. Keberadaan file membuktikan format, tidak memastikan kode sekarang dapat mereproduksinya.
+- [QA ep7 lama](../hasil/ep7/03_Audio_Peta_dan_QA/quality_report.json) mencatat FAIL terkait kestabilan kamera atau timing yang belum terverifikasi pada 742,32 dtk. [EP11](../hasil/EP11_Publikasi_dan_QA_TerekamSejarah/04_Aset_dan_Peta/quality_report.json) mencatat 773,39 dtk. Master kedua episode tidak tersedia untuk uji ulang. [Kabel V3](../hasil/Contoh_Kabel_Atlantik_V3/preview/quality_report.json) berstatus PREVIEW. Jangan menganggapnya kelulusan master.
+- [Uji browser](05-evaluasi-kualitas-visual.md) mencakup seek dan ulang, bukan pemutaran penuh. Tidak ada instalasi. Python aktif memiliki Pillow, tidak menemukan NumPy, SciPy, OpenCV dan SoundFile. Node workspace tidak menemukan Playwright. Pengujian penuh Terekam, GeoStory, YDS, Nalarka, Historical dan Remotion tidak dilakukan. Skrip setup, aksi pengemasan serta peluncur yang mengganggu proses lain tidak dijalankan.
+
+## Jalur teknis dan gerbang produksi
+
+|Kebutuhan|Bukti kode|Risiko dan uji berikutnya|
+|---|---|---|
+|24/25/30/60 fps|sites dan deep_time mengizinkan nilai positif. Artefak 24/30/60 ditemukan. 25 belum diuji.|Perbaiki jam GeoStory dan Stage dahulu. Uji 10 dtk masing-masing menghasilkan 240/250/300/600 frame. Catat PTS dan waktu cue terakhir.|
+|1080p dan 4K|Dua renderer Python terbukti pada gambar tunggal 3840 × 2160. GeoStory core.FMT mendefinisikan 1080p dua orientasi. build._job mengecilkan SSAA.|SSAA tidak menjadikan keluaran 4K. Orbit membatasi width 1920 dan sejumlah shader menurunkan tekstur ketika MAX_TEXTURE_SIZE terlampaui. Uji teks, buffer dan detail sumber secara terpisah.|
+|Jam per frame|visual.py:599–601 mengambil t=i/fps. director.plan membulatkan durasi lokal. JavaScript memakai currentTime dan requestAnimationFrame.|Kuantisasi batas absolut dari sampel audio. Selisih pembulatan per adegan dapat terakumulasi. Jalankan urutan acak dan berurutan, bandingkan lossless sebelum encoding.|
+|Render per adegan dan pulih|visual.render:463 membangun key dari konfigurasi, aset, waktu modifikasi dan hash gambar sebelumnya saat ada transisi. :582 memeriksa chunk, byte, count dan PNG akhir.|Cache akhir :532 dapat lolos hanya karena file ada. Chunk rusak berukuran sama bisa terlewat. Simpan hash isi, decode akhir, versi font, driver dan renderer. Uji interupsi serta perubahan VO.|
+|Penyambungan dan revisi|package.assemble:83 merender berurutan, meneruskan gambar akhir lalu concat. GeoStory menyimpan JPG. Dossier melewati bagian nonkosong.|Revisi berpotensi mengubah transisi berikutnya. Hitung dependensi tetangga dan music bed. Uji tanpa perubahan hash bingkai lain. Jangan pakai ulang JPG berdasarkan nama saja.|
+|Charon dan alignment|config/channel.json:85 memilih profil. narration.py register, trim_master, whisper_words, align dan attach memproses master tersedia. forced_voice.py menyebut bahasa Inggris. stage.timings menerima cue string.|Belum terbukti sintesis Charon otomatis. Gunakan satu master Indonesia terkunci. Simpan waktu kalimat, kata, koreksi pengucapan dan kualitas alignment. Periksa Homo, Ledi-Geraru dan bilangan.|
+|SRT|package.subtitles:22 kelompok 10 kata, timing kata jika bahasa primer dan jumlah cocok. Jika tidak, pembagian perkiraan.|Tandai fallback, uji panjang baris, jeda baca, overlap, glyph dan zona aman. SRT pendamping dan burn-in perlu keputusan terpisah.|
+|Musik, ambience dan SFX|sound.py:179 envelope attack 0,12 s dan release 0,45 s. music_transitions equal power. archive_audio bekerja lintas potongan. package.normalize:55 mengukur loudnorm I −14, TP −1,8, LRA 11.|Itu target kode. Belum mengukur atau mendengar hasil Charon. Simpan stem VO, musik, ambience dan FX, uji pumping, clipping, mono dan loudness setelah AAC.|
+|Aset, sumber dan kredit|research.audit memeriksa kutipan lokal dan claims. delivery.sources dan publication serta write_audio_credits YDS mendukung sumber.|Kutipan cocok belum membuktikan klaim. Wajib simpan izin, tanggal, versi, transformasi, bagian karya dan peninjau. Blok klaim tanpa bukti atau aset tanpa persetujuan.|
+|Memori dan throughput|frame_source menutup sumber. sound.mix memakai array per trek dan adegan. 30 menit stereo float32 48 kHz sekitar 659 MiB per trek. Satu RGBA 4K 31,6 MiB.|30 menit 60 fps = 108.000 frame. Jangan simpan mentah semuanya. Batasi pekerja dan cache. Ukur RSS, VRAM, disk puncak dan waktu ulang chunk pada uji 15 lalu 30 menit.|
+|Kontrol otomatis|studio.py:55 verify, checks.audit_maps dan tracking.check_motion/check_clock. YDS verify_master memeriksa aliran dan luminans.|Tambahkan OCR atau kotak layout, deteksi layar kosong, duplikasi frame dan cek sumber. Preflight harus menggagalkan ekspor dengan data wajib hilang.|
+
+## Menghindari gambar yang hilang
+
+[Uji isolasi aktual](lapisan.jpg) di detik 29 Ledi-Geraru menunjukkan judul hilang tanpa DOM dan kelima penanda hilang tanpa air. Komposisi penuh menjadi referensi ekspor.
+
+1. Untuk Jejak, ambil komposisi Canvas setelah scene dievaluasi. Pada 02/03/04/05/07, kanvas kedua air membawa bagian gambar. Pada 01 dan beberapa demo teks juga hidup di HTML. 08 punya kanvas preview yang tidak selalu termasuk film. Daftarkan lapisan per adegan. Pengambilan satu canvas dapat menghilangkan label dan anotasi. Screenshot seluruh halaman ikut merekam tombol.
+2. Tetapkan viewport film, DPR, buffer internal, font dan ukuran tujuan. Tunggu decode gambar, font siap, shader tersambung dan gambar selesai. Cek kehilangan konteks WebGL, pembacaan framebuffer setelah presentasi, CORS aset luar, CSS transform dan opacity. Hentikan jam CSS, timer serta transisi antarmuka. Evaluasi berdasarkan nomor frame. Bedakan UI interaktif dari judul dan sumber.
+3. Bandingkan hasil komposit tanpa kompresi dengan preview pada 01 detik 2, 03 detik 29, 05 detik 34 dan 07 detik 52. Cek piksel anchor, warna relief, subtitle dan tidak adanya kontrol. Ekspor audio dari stem terpisah. Bandingkan durasi dan offset sesudah mux. Pengujian ekspor komposit ini masih PROPOSED.

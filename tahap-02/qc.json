@@ -1,0 +1,376 @@
+{
+  "env": {
+    "version": "Chrome/159.0.8154.108",
+    "node": "v22.22.0",
+    "ffmpeg": "ffmpeg version 8.1.2-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers\r",
+    "fonts": {
+      "georgia": "38dffcaf1fac89492f7c56c600a14daf36ae42f7c21985cd4134ae113124a58f",
+      "georgiai": "d3e4bad27651d120ac8f2cea42cf4b4f077264fb243f66b3caffcfd35465f49b",
+      "georgiab": "72a6cd94fab6c179392075d3fb361e269cdddfad41bb7ab385fa22a37e49a900",
+      "georgiaz": "3f9e512f82eaf6f1b7869b82013fb79f6eaf1a41e75a0e7b96f31f35b1022ae4",
+      "arial": "edfbd22a3d088fc2f5d7c79b8c9c732df6dc878a60f0a80be0f92a3c7a634404",
+      "arialbd": "4d59199834e7439c67ea4949407639961060b21b173833f566eb60ac6fd8f5af"
+    },
+    "renderer": "20a63b4d5c8491797a6524a1e8e1ac02308ba49ce52a9f16f59ba8646a047282"
+  },
+  "tests": [
+    {
+      "hz": 24,
+      "frames": 240,
+      "error": 891,
+      "shots": [
+        {
+          "id": "S010",
+          "file": "Orbit-Afrika.html",
+          "start": 0,
+          "stop": 240000,
+          "offset": 48000,
+          "limit": 34,
+          "testFrame": 60,
+          "cues": [
+            {
+              "sample": 73109,
+              "frame": 37,
+              "delta": 891
+            },
+            {
+              "sample": 191870,
+              "frame": 96,
+              "delta": 130
+            }
+          ],
+          "first": 0,
+          "count": 120
+        },
+        {
+          "id": "S020",
+          "file": "Ledi-Geraru.html",
+          "start": 240000,
+          "stop": 480000,
+          "offset": 1224000,
+          "limit": 46,
+          "testFrame": 120,
+          "cues": [
+            {
+              "sample": 298811,
+              "frame": 149,
+              "delta": -811
+            },
+            {
+              "sample": 400320,
+              "frame": 200,
+              "delta": -320
+            }
+          ],
+          "first": 120,
+          "count": 120
+        }
+      ]
+    },
+    {
+      "hz": 25,
+      "frames": 250,
+      "error": 960,
+      "shots": [
+        {
+          "id": "S010",
+          "file": "Orbit-Afrika.html",
+          "start": 0,
+          "stop": 240000,
+          "offset": 48000,
+          "limit": 34,
+          "testFrame": 60,
+          "cues": [
+            {
+              "sample": 73109,
+              "frame": 38,
+              "delta": -149
+            },
+            {
+              "sample": 191870,
+              "frame": 100,
+              "delta": 130
+            }
+          ],
+          "first": 0,
+          "count": 125
+        },
+        {
+          "id": "S020",
+          "file": "Ledi-Geraru.html",
+          "start": 240000,
+          "stop": 480000,
+          "offset": 1224000,
+          "limit": 46,
+          "testFrame": 120,
+          "cues": [
+            {
+              "sample": 298811,
+              "frame": 156,
+              "delta": 709
+            },
+            {
+              "sample": 400320,
+              "frame": 209,
+              "delta": 960
+            }
+          ],
+          "first": 125,
+          "count": 125
+        }
+      ]
+    },
+    {
+      "hz": 30,
+      "frames": 300,
+      "error": 491,
+      "shots": [
+        {
+          "id": "S010",
+          "file": "Orbit-Afrika.html",
+          "start": 0,
+          "stop": 240000,
+          "offset": 48000,
+          "limit": 34,
+          "testFrame": 60,
+          "cues": [
+            {
+              "sample": 73109,
+              "frame": 46,
+              "delta": 491
+            },
+            {
+              "sample": 191870,
+              "frame": 120,
+              "delta": 130
+            }
+          ],
+          "first": 0,
+          "count": 150
+        },
+        {
+          "id": "S020",
+          "file": "Ledi-Geraru.html",
+          "start": 240000,
+          "stop": 480000,
+          "offset": 1224000,
+          "limit": 46,
+          "testFrame": 120,
+          "cues": [
+            {
+              "sample": 298811,
+              "frame": 187,
+              "delta": 389
+            },
+            {
+              "sample": 400320,
+              "frame": 250,
+              "delta": -320
+            }
+          ],
+          "first": 150,
+          "count": 150
+        }
+      ]
+    },
+    {
+      "hz": 60,
+      "frames": 600,
+      "error": 389,
+      "shots": [
+        {
+          "id": "S010",
+          "file": "Orbit-Afrika.html",
+          "start": 0,
+          "stop": 240000,
+          "offset": 48000,
+          "limit": 34,
+          "testFrame": 60,
+          "cues": [
+            {
+              "sample": 73109,
+              "frame": 91,
+              "delta": -309
+            },
+            {
+              "sample": 191870,
+              "frame": 240,
+              "delta": 130
+            }
+          ],
+          "first": 0,
+          "count": 300
+        },
+        {
+          "id": "S020",
+          "file": "Ledi-Geraru.html",
+          "start": 240000,
+          "stop": 480000,
+          "offset": 1224000,
+          "limit": 46,
+          "testFrame": 120,
+          "cues": [
+            {
+              "sample": 298811,
+              "frame": 374,
+              "delta": 389
+            },
+            {
+              "sample": 400320,
+              "frame": 500,
+              "delta": -320
+            }
+          ],
+          "first": 300,
+          "count": 300
+        }
+      ]
+    }
+  ],
+  "shots": [
+    {
+      "id": "S010",
+      "props": {
+        "w": 1920,
+        "h": 1080,
+        "gpu": "ANGLE (AMD, AMD Radeon(TM) Graphics (0x00001638) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "credit": "Catatan visualGaris pantai, warna permukaan dan relief memakai geografi masa kini sebagai orientasi. Awan, pencahayaan dan perjalanan kamera merupakan interpretasi sinematik. Relief diperkuat untuk memperlihatkan bentang alam.Tekstur Bumi dan awan dari Solar System Scope (CC BY 4.0), diolah ulang untuk warna, proyeksi dan cahaya.Elevasi dari Mapzen Terrain Tiles · atribusi data. Musik instrumental dari demo Jejak Pertama.Spasi untuk putar atau jeda, ← → untuk geser dua detik, F untuk layar penuh.Tutup ×",
+        "ui": false
+      },
+      "key": "e5b84176782011c83f72e5ae107af425f0e831038dfc299995567d4880908e8a",
+      "source": "df1c1ef7b4b7b0aebf54339c0ca56f5d1c0323978057500436f7d997dc5bbeb5",
+      "reused": 35,
+      "made": 115,
+      "checks": [
+        [
+          60,
+          "e02c98fee1eb5c243ebf767c9363e864f6ab60057cc5a6699e7845af6997e850"
+        ],
+        [
+          7,
+          "37b83d4b55d091a863e94a2f4493812bd747c4b432c02efab28c275541fb3ce0"
+        ],
+        [
+          149,
+          "97b8893a15aac0e0f83a7eb87626ef47c5a0f1c0cdad526cbfbdf1bb4749416a"
+        ],
+        [
+          75,
+          "1737e23c3e861479209942b92980783fdf721c51ed4fb2f13d2666ec28908ef0"
+        ],
+        [
+          60,
+          "e02c98fee1eb5c243ebf767c9363e864f6ab60057cc5a6699e7845af6997e850"
+        ]
+      ]
+    },
+    {
+      "id": "S020",
+      "props": {
+        "w": 1920,
+        "h": 1080,
+        "gpu": "ANGLE (AMD, AMD Radeon(TM) Graphics (0x00001638) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "credit": "Catatan visualPembukaan memakai kembali ilustrasi sabana buatan AI dari Prototipe 02. Adegan lapisan tanah merupakan visualisasi artistik penemuan, bukan dokumentasi posisi asli fosil.Foto fosil asli dari Brian Villmoare, LD 350-1 mandible, CC BY 4.0. Foto dipotong, diberi pencahayaan, perubahan warna dan anotasi. Kisah penemuan dari ASU dan ciri rahang dan gigi.Fosil rahang LD 350-1 berasal dari Ledi-Geraru, Etiopia, sekitar 2,80–2,75 juta tahun lalu. Usia fosil tidak menetapkan kapan atau di mana genus Homo pertama kali muncul. Lihat Villmoare dkk. dan DiMaggio dkk.Musik instrumental dari demo Jejak Pertama.Spasi untuk putar atau jeda, ← → untuk geser dua detik, F untuk layar penuh.Tutup ×",
+        "ui": false
+      },
+      "key": "a5946af640225ff778425799a917931746756ba18449a98b44cd26f5462345ea",
+      "source": "49f151847cef9db83f1bd3ef5f00d2b5033965c50fbefa7b266f8e67410f1e36",
+      "reused": 0,
+      "made": 150,
+      "checks": [
+        [
+          120,
+          "7596b476ba101588efddc3ccce04cb27affb76d473878d6f50758b4f4a2b4ce0"
+        ],
+        [
+          7,
+          "9968d7788f880431096a3da9909eae08d9f00b027cccfedac8c51995bb34a4ba"
+        ],
+        [
+          149,
+          "6211a329cc341dd5560b8372f13fc857263ecb6003e60add76f91e32a5f7601e"
+        ],
+        [
+          75,
+          "64fbc896d1da21f325575dbc09dfbd25ebac35fc952d240574eac9c15e20e66f"
+        ],
+        [
+          120,
+          "7596b476ba101588efddc3ccce04cb27affb76d473878d6f50758b4f4a2b4ce0"
+        ]
+      ]
+    }
+  ],
+  "publish": false,
+  "corruptDetected": true,
+  "video": {
+    "index": 0,
+    "codec_name": "h264",
+    "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+    "profile": "High",
+    "codec_type": "video",
+    "codec_tag_string": "avc1",
+    "codec_tag": "0x31637661",
+    "mime_codec_string": "avc1.640028",
+    "width": 1920,
+    "height": 1080,
+    "coded_width": 1920,
+    "coded_height": 1088,
+    "has_b_frames": 2,
+    "sample_aspect_ratio": "1:1",
+    "display_aspect_ratio": "16:9",
+    "pix_fmt": "yuv420p",
+    "level": 40,
+    "color_range": "tv",
+    "color_space": "bt709",
+    "chroma_location": "left",
+    "field_order": "progressive",
+    "refs": 4,
+    "is_avc": "true",
+    "nal_length_size": "4",
+    "id": "0x1",
+    "r_frame_rate": "30/1",
+    "avg_frame_rate": "30/1",
+    "time_base": "1/15360",
+    "start_pts": 0,
+    "start_time": "0.000000",
+    "duration_ts": 153600,
+    "duration": "10.000000",
+    "bit_rate": "16128332",
+    "bits_per_raw_sample": "8",
+    "nb_frames": "300",
+    "nb_read_frames": "300",
+    "extradata_size": 51,
+    "disposition": {
+      "default": 1,
+      "dub": 0,
+      "original": 0,
+      "comment": 0,
+      "lyrics": 0,
+      "karaoke": 0,
+      "forced": 0,
+      "hearing_impaired": 0,
+      "visual_impaired": 0,
+      "clean_effects": 0,
+      "attached_pic": 0,
+      "timed_thumbnails": 0,
+      "non_diegetic": 0,
+      "captions": 0,
+      "descriptions": 0,
+      "metadata": 0,
+      "dependent": 0,
+      "still_image": 0,
+      "multilayer": 0
+    },
+    "tags": {
+      "language": "und",
+      "handler_name": "VideoHandler",
+      "encoder": "Lavc62.28.102 libx264"
+    },
+    "side_data_list": [
+      {
+        "side_data_type": "ICC Profile"
+      }
+    ]
+  }
+}

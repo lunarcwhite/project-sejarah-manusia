@@ -1,0 +1,23 @@
+<!doctype html><html lang=id><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Jejak Pertama · Kecepatan render</title>
+<style>
+*{box-sizing:border-box}body{background:#081217;color:#f5ead9;font:16px/1.55 system-ui;max-width:1190px;margin:auto;padding:4%}small,a,em{color:#edc285}small{letter-spacing:.15em}h1,h2{font:normal clamp(34px,5vw,56px)/1.12 Georgia;margin:.48em 0}h2{font-size:28px}p{color:#b6c8cf;max-width:78ch}main{display:grid;grid-template-columns:1.3fr 1fr;gap:4%;margin:32px 0}video{width:100%;display:block;border-radius:8px;background:black;aspect-ratio:16/9}button{padding:9px 13px;border:1px solid #445960;color:inherit;background:none;border-radius:6px;cursor:pointer;font:inherit}button[aria-pressed=true]{background:#ebc58b;color:#061015}nav,footer{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0}section{background:#112129;padding:22px;border-radius:10px}label{display:flex;justify-content:space-between}i{display:block;height:9px;margin:7px 0 18px;border-radius:8px;background:#8dabb7}i.new{background:#efc287}strong{font:40px Georgia;color:#edc285}table{border-collapse:collapse;width:100%}td,th{text-align:right;padding:12px 3px;border-bottom:1px solid #29404a}td:first-child,th:first-child{text-align:left}footer{margin-top:22px;gap:20px}summary{cursor:pointer}details{margin:18px 0}@media(max-width:780px){main{display:block}section{margin-top:22px}td,th{font-size:14px}}
+</style>
+<small>JEJAK PERTAMA &nbsp; / &nbsp; TAHAP 02</small><h1>Gambar sama, render lebih cepat</h1>
+<p>Semua 300 frame cocok setelah video dibaca kembali. Kedua berkas MP4 juga identik hingga tingkat byte.</p>
+<main><div><video id=v controls playsinline preload=auto poster="S010.png" src="laju.mp4"></video><nav><button data-file="uji.mp4" aria-pressed=false>Sebelum</button><button data-file="laju.mp4" aria-pressed=true>Sesudah</button><button id=gigi>Periksa lima gigi</button></nav><p>1080p · 30 fps · 10 detik · Tanpa suara</p></div>
+<section><small>WAKTU PENGAMBILAN 12 FRAME</small><h2><strong>23,5×</strong> lebih cepat</h2>
+<label>Sebelum <b>13,585 dtk</b></label><i></i><label>Sesudah <b>0,578 dtk</b></label><i class=new style="width:4.255%"></i>
+<p>Angka ini hanya untuk pengambilan dan penyimpanan frame. Kalibrasi tambahan 3,130 detik membuat total uji pendek menjadi 3,708 detik.</p></section></main>
+<h2>Hasil per adegan</h2>
+<table><tr><th>Enam frame per adegan</th><th>Sebelum</th><th>Sesudah¹</th></tr>
+<tr><td>Orbit Afrika</td><td>7,018 dtk</td><td>0,270 dtk</td></tr><tr><td>Ledi-Geraru</td><td>6,568 dtk</td><td>0,308 dtk</td></tr></table>
+<p>¹ Di luar kalibrasi. Urutan pengujian dibalik pada adegan kedua.</p>
+<h2>Video lengkap · 54,45 detik</h2>
+<p>Render baru memakai cache kosong. Persiapan, pengujian dan pengambilan gambar memerlukan 36,90 detik, encoding 14,71 detik dan pemeriksaan akhir 2,84 detik. Tidak ada pengukuran lama dengan batas waktu yang sama untuk seluruh proses.</p>
+<details><summary>Metode dan batas pengujian</summary><p>Chrome mengirim komposisi halaman ketika frame berubah. Setiap permintaan menunggu satu gambar. Profil warna JPEG diambil dari tangkapan acuan per adegan dan dipasang tanpa kompresi ulang. Hasil diuji pada AMD Radeon terintegrasi. Laju dapat berubah pada adegan lain. Untuk gambar diam yang tidak memicu frame baru, metode lama tetap tersedia.</p><p>Versi awal mencatat sekitar 398 detik antara JPEG pertama dan terakhir termasuk jeda. Pada rentang tanpa jeda dari frame lokal 50 hingga 149 di tiap adegan, jumlah selang waktu tulis berkurang dari 257,26 menjadi 9,45 detik. Nilai ini berasal dari cap waktu berkas.</p></details>
+<footer><a href="laju.mp4">MP4 baru</a><a href="perbandingan.json">Bukti kesamaan</a><a href="ukur/pasangan.json">Sampel mentah</a><a href="optimasi.md">Catatan teknis</a><a href="index.html">Dashboard awal</a></footer>
+<script>
+const video=document.querySelector('video'),buttons=document.querySelectorAll('[data-file]')
+for(let b of buttons)b.onclick=()=>{let t=video.currentTime;video.pause();video.onloadedmetadata=()=>{video.currentTime=t};video.src=b.dataset.file;for(let item of buttons)item.setAttribute('aria-pressed',item===b)}
+document.querySelector('#gigi').onclick=()=>{video.pause();video.currentTime=9}
+</script></html>

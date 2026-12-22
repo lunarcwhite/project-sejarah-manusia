@@ -1,0 +1,47 @@
+{
+  "version": "0.21.0",
+  "dt": 0.004166666666666667,
+  "langkah": 481,
+  "ms": [
+    121.91040000000001,
+    42.95179999999999
+  ],
+  "identik": true,
+  "events": [
+    [
+      1,
+      "inti",
+      "serpih"
+    ],
+    [
+      35,
+      "serpih",
+      "pukul"
+    ],
+    [
+      36,
+      "inti",
+      "pukul"
+    ],
+    [
+      47,
+      "lantai",
+      "serpih"
+    ],
+    [
+      62,
+      "lantai",
+      "pukul"
+    ],
+    [
+      86,
+      "lantai",
+      "pukul"
+    ],
+    [
+      101,
+      "lantai",
+      "pukul"
+    ]
+  ]
+}

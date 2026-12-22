@@ -1,0 +1,123 @@
+[
+  {
+    "id": "orbit",
+    "from": "globe",
+    "to": "terrain",
+    "common": "Turkana",
+    "v": 0.59,
+    "tail": 36,
+    "head": 36,
+    "direction": [
+      0,
+      1
+    ],
+    "luma": [
+      0.41,
+      0.43
+    ],
+    "at": 8.5,
+    "kind": "geo",
+    "frames": 42,
+    "first": 129,
+    "stop": 171,
+    "titleOut": [
+      60,
+      99
+    ],
+    "titleIn": [
+      204,
+      235
+    ],
+    "axis": [
+      0,
+      1
+    ],
+    "correction": 0.005600000000000005,
+    "style": {
+      "ink": "#09141c",
+      "gold": "#efbf7a",
+      "cream": "#f8edda"
+    },
+    "fps": 30
+  },
+  {
+    "id": "tanda",
+    "from": "artifact",
+    "to": "atlas",
+    "symbol": "ring",
+    "tail": 25,
+    "head": 26,
+    "direction": [
+      0,
+      -1
+    ],
+    "luma": [
+      0.24,
+      0.34
+    ],
+    "at": 24.5,
+    "kind": "match",
+    "frames": 24,
+    "first": 138,
+    "stop": 162,
+    "titleOut": [
+      60,
+      99
+    ],
+    "titleIn": [
+      204,
+      235
+    ],
+    "axis": [
+      0,
+      -1
+    ],
+    "correction": 0.02800000000000001,
+    "style": {
+      "ink": "#09141c",
+      "gold": "#efbf7a",
+      "cream": "#f8edda"
+    },
+    "fps": 30
+  },
+  {
+    "id": "kabut",
+    "from": "atlas",
+    "to": "city",
+    "separate": true,
+    "tail": 18,
+    "head": 18,
+    "direction": [
+      -1,
+      0
+    ],
+    "luma": [
+      0.22,
+      0.58
+    ],
+    "at": 60.6,
+    "kind": "haze",
+    "frames": 36,
+    "first": 132,
+    "stop": 168,
+    "titleOut": [
+      60,
+      99
+    ],
+    "titleIn": [
+      204,
+      235
+    ],
+    "axis": [
+      -1,
+      0
+    ],
+    "correction": 0.09,
+    "style": {
+      "ink": "#09141c",
+      "gold": "#efbf7a",
+      "cream": "#f8edda"
+    },
+    "fps": 30
+  }
+]

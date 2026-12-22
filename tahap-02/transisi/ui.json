@@ -1,0 +1,40 @@
+{
+  "initial": [
+    1920,
+    1920,
+    8.502666,
+    8.502666,
+    true,
+    "",
+    "Orbit → Turkana"
+  ],
+  "middle": [
+    1920,
+    1920,
+    41.0341,
+    41.0339,
+    false,
+    "inset(0px 0px 0px 0%)",
+    "Pohon → Linimasa"
+  ],
+  "last": [
+    1920,
+    1920,
+    45.102666,
+    45.102666,
+    true,
+    "inset(0px 0px 0px 0%)",
+    "Pohon → Linimasa"
+  ],
+  "split": [
+    1920,
+    1920,
+    45.069333,
+    45.069333,
+    true,
+    "inset(0px 0px 0px 33%)",
+    "Pohon → Linimasa"
+  ],
+  "width": 390,
+  "err": []
+}

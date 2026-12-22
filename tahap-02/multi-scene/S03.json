@@ -1,0 +1,43 @@
+{
+  "name": "Ledi-Geraru",
+  "file": "../../Ledi-Geraru.html",
+  "offset": 23.5,
+  "frames": 240,
+  "mode": "page",
+  "poster": 180,
+  "id": "S03",
+  "count": 240,
+  "start": 510,
+  "layout": [
+    1920,
+    1080,
+    1920,
+    1080
+  ],
+  "key": "6c1e19458be6d409063875315839d43de461250ca986fafd3dd830f5269524a3",
+  "fallback": 0,
+  "before": {
+    "rss": 80965632,
+    "heap": 11704732
+  },
+  "sameSeek": true,
+  "refs": {
+    "0": "54778499c9d5b6c0011dd783bd7d060b07d047b593fac5794e389f7447680bf7",
+    "180": "a5df028a91b472e4d05a0bf09d46a1b279112305cb9ef228794a1a277101ee5a",
+    "239": "9ceab63b28411b3eae6947b8ce42432bc6b77fad987a45a71bdce48d9d0a423d"
+  },
+  "captureMs": 18329.526399999995,
+  "after": {
+    "rss": 79273984,
+    "heap": 11704152
+  },
+  "unique": 240,
+  "release": {
+    "rss": 79286272,
+    "heap": 656492
+  },
+  "encodeMs": 6827.433999999994,
+  "video": "30880d8b70cd3b62c692d10a42d2c5ba40b21c8f795e3d49656b3a542002afab",
+  "pass": true,
+  "totalMs": 34586.0541
+}

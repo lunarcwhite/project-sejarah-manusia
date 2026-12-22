@@ -1,0 +1,43 @@
+{
+  "name": "Lahirnya Peradaban",
+  "file": "../../Lahirnya-Peradaban.html",
+  "offset": 37,
+  "frames": 420,
+  "mode": "canvas",
+  "poster": 300,
+  "id": "S08",
+  "count": 420,
+  "start": 2160,
+  "layout": [
+    1920,
+    1080,
+    1920,
+    1080
+  ],
+  "key": "59ccbbe7bfb65e584a694733242e127270c9703b44087652bc03c5bd72945e2f",
+  "fallback": 0,
+  "before": {
+    "rss": 96178176,
+    "heap": 19549880
+  },
+  "sameSeek": true,
+  "refs": {
+    "0": "cb7d227355efff6f7592419a8f7a64f03525e6422caa02b391d5377ff4d087d6",
+    "300": "58bf11dda859541079fcfd2081fe346aad26d1e668eda782560b490de90f7389",
+    "419": "6d02e35730b69368466e13db2d46cfc66b6a4aff95888a1cf18913152bbd9216"
+  },
+  "captureMs": 32217.281299999973,
+  "after": {
+    "rss": 118296576,
+    "heap": 20133500
+  },
+  "unique": 390,
+  "release": {
+    "rss": 118296576,
+    "heap": 770088
+  },
+  "encodeMs": 10331.025199999975,
+  "video": "c5a0957a2becb96aae4fa7bbda367f9cb19f5ffa0624dbe61171698b4d552737",
+  "pass": true,
+  "totalMs": 44565.21020000003
+}

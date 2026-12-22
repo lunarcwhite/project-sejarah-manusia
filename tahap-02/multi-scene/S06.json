@@ -1,0 +1,43 @@
+{
+  "name": "Dunia Zaman Es",
+  "file": "../../Dunia-Zaman-Es.html",
+  "offset": 55,
+  "frames": 300,
+  "mode": "page",
+  "poster": 150,
+  "id": "S06",
+  "count": 300,
+  "start": 1500,
+  "layout": [
+    1920,
+    1080,
+    1920,
+    1080
+  ],
+  "key": "614bf134a7b79f4582ec8f1d96e302d43ce1cb6730a6f24075dc84a9bc9ed999",
+  "fallback": 0,
+  "before": {
+    "rss": 88576000,
+    "heap": 19741936
+  },
+  "sameSeek": true,
+  "refs": {
+    "0": "63719e42f2de54d566af3d904d4713a2738eb8b7b2dd7905ce112db5b94cbf4d",
+    "150": "6cdbc5819d989dea400f50b4d2dfa840e7e215a34ed39d633d21a73e48ffe6ec",
+    "299": "8d8e1bb503c38878e357738a0451a4c9ed2116b3ccc3ac3f52ab59ae9a49275e"
+  },
+  "captureMs": 27026.677400000015,
+  "after": {
+    "rss": 115163136,
+    "heap": 19447976
+  },
+  "unique": 300,
+  "release": {
+    "rss": 115163136,
+    "heap": 664080
+  },
+  "encodeMs": 8497.467799999984,
+  "video": "d35cd7c301b3e1741506e0f6f8b91d0ea4b06891edac8f2485f5fe0406e1ac31",
+  "pass": true,
+  "totalMs": 47203.7684
+}

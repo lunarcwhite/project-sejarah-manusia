@@ -1,0 +1,5006 @@
+[
+ {
+  "file": "Batu-dan-Serpih.html",
+  "line": 47,
+  "end": 47,
+  "name": "$",
+  "args": "s",
+  "kind": "JS/TS",
+  "hash": "1ddf37b5876ac3d505a3db6df1713c2a1324bc5301274d71b5316180aa825dce"
+ },
+ {
+  "file": "Batu-dan-Serpih.html",
+  "line": 49,
+  "end": 49,
+  "name": "smooth",
+  "args": "a, b, x=t",
+  "kind": "JS/TS",
+  "hash": "cd2b8bca58acf583f10c20649bd9e2fda3ca3365b1df5733987c76adc8c9cb24"
+ },
+ {
+  "file": "Batu-dan-Serpih.html",
+  "line": 50,
+  "end": 167,
+  "name": "init",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "c398ea1091a1724e81ed03d887046cbe0e32b4054b4067b35919d4a1550556a7"
+ },
+ {
+  "file": "Batu-dan-Serpih.html",
+  "line": 53,
+  "end": 53,
+  "name": "shader",
+  "args": "type, str",
+  "kind": "JS/TS",
+  "hash": "65fa59536369bd9748529895cac95aff42cf59ab2dd71357bff082494dfaf489"
+ },
+ {
+  "file": "Batu-dan-Serpih.html",
+  "line": 57,
+  "end": 57,
+  "name": "loc",
+  "args": "n",
+  "kind": "JS/TS",
+  "hash": "2b3342395cf3ef2ae8a5ca1a5ad83613fb8ebefec2d00bf145554918c9550607"
+ },
+ {
+  "file": "Batu-dan-Serpih.html",
+  "line": 97,
+  "end": 114,
+  "name": "make",
+  "args": "kind",
+  "kind": "JS/TS",
+  "hash": "54ea6aafea9ffcb61ec483dd4bc5a9d381ad492e16040b8d1d0972755e2d0df9"
+ },
+ {
+  "file": "Batu-dan-Serpih.html",
+  "line": 99,
+  "end": 109,
+  "name": "point",
+  "args": "i, j, flat",
+  "kind": "JS/TS",
+  "hash": "390f7dbeb6a155c680ff265927621a8e21574cf3c9ba2f58fad74e78943de243"
+ },
+ {
+  "file": "Batu-dan-Serpih.html",
+  "line": 118,
+  "end": 129,
+  "name": "stones",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "cdab72ce24687f0950cb21141f7341ce552869b33fb81f6bd1965fe38ad6d7ad"
+ },
+ {
+  "file": "Batu-dan-Serpih.html",
+  "line": 121,
+  "end": 123,
+  "name": "part",
+  "args": "i, x, y, s, ry, rz, pivot, alpha",
+  "kind": "JS/TS",
+  "hash": "9d59fe7eb431de690b0c73a0421cc6814c5b7628ff1e0b08bea342fa0c9c1359"
+ },
+ {
+  "file": "Batu-dan-Serpih.html",
+  "line": 131,
+  "end": 131,
+  "name": "rand",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "47ac34ca46c1163330cf7ad2fae8b56552dddd1b40641bad3e5dc4aa778ac7fb"
+ },
+ {
+  "file": "Batu-dan-Serpih.html",
+  "line": 132,
+  "end": 165,
+  "name": "draw",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "3b4ef4068e91ba19b369ccba10fa62a06fc188df557e0ece8c92b779f80fcefd"
+ },
+ {
+  "file": "Batu-dan-Serpih.html",
+  "line": 136,
+  "end": 136,
+  "name": "show",
+  "args": "a, b, c, d",
+  "kind": "JS/TS",
+  "hash": "f4ebc0f3ee9ab288255836de968a2b618e1e5a2baf42c10e4a0ca4897e6b9853"
+ },
+ {
+  "file": "Batu-dan-Serpih.html",
+  "line": 168,
+  "end": 168,
+  "name": "seek",
+  "args": "x",
+  "kind": "JS/TS",
+  "hash": "f38815d716167708290943795756cf853493dae9421b4619ae26059413675795"
+ },
+ {
+  "file": "Batu-dan-Serpih.html",
+  "line": 169,
+  "end": 169,
+  "name": "tick",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "01908473d916841fba78d7ed8de03e51eedb0bf5d047b33b4dae52c38e2065d9"
+ },
+ {
+  "file": "Batu-dan-Serpih.html",
+  "line": 170,
+  "end": 170,
+  "name": "start",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "b69d841b26752a9013c53457a307cb33c410fbbc1821436c57d4b4d62bf446b3"
+ },
+ {
+  "file": "Batu-dan-Serpih.html",
+  "line": 171,
+  "end": 171,
+  "name": "toggle",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "8270b2bbd4c4744a12d454b8911c4832e2dca7b6a1fe0db81a223889920cc175"
+ },
+ {
+  "file": "Batu-dan-Serpih.html",
+  "line": 173,
+  "end": 173,
+  "name": "wake",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "8a21283e6705b53a596d868ce905332c4d9931fcdca9382e4243be46d90090ba"
+ },
+ {
+  "file": "Dunia-Para-Manusia.html",
+  "line": 13,
+  "end": 13,
+  "name": "$",
+  "args": "s",
+  "kind": "JS/TS",
+  "hash": "1ddf37b5876ac3d505a3db6df1713c2a1324bc5301274d71b5316180aa825dce"
+ },
+ {
+  "file": "Dunia-Para-Manusia.html",
+  "line": 25,
+  "end": 25,
+  "name": "smooth",
+  "args": "a, b, x=t",
+  "kind": "JS/TS",
+  "hash": "cd2b8bca58acf583f10c20649bd9e2fda3ca3365b1df5733987c76adc8c9cb24"
+ },
+ {
+  "file": "Dunia-Para-Manusia.html",
+  "line": 26,
+  "end": 26,
+  "name": "show",
+  "args": "a, b, c, d",
+  "kind": "JS/TS",
+  "hash": "f4ebc0f3ee9ab288255836de968a2b618e1e5a2baf42c10e4a0ca4897e6b9853"
+ },
+ {
+  "file": "Dunia-Para-Manusia.html",
+  "line": 27,
+  "end": 27,
+  "name": "layer",
+  "args": "a, fn",
+  "kind": "JS/TS",
+  "hash": "9a3b289a4d6556ea5f9e01937ae642fb7018d32b06c4a44231a783670e2b9459"
+ },
+ {
+  "file": "Dunia-Para-Manusia.html",
+  "line": 28,
+  "end": 28,
+  "name": "txt",
+  "args": "s, x, y, z=16, c=ivory, style='', align='left'",
+  "kind": "JS/TS",
+  "hash": "066b372e97f1b8d8a55705108583aef9b0cfc43ad5cc994cb72d15525a416a88"
+ },
+ {
+  "file": "Dunia-Para-Manusia.html",
+  "line": 29,
+  "end": 29,
+  "name": "line",
+  "args": "x, y, X, Y, c, w=1",
+  "kind": "JS/TS",
+  "hash": "6fc5cfb4863cebab65885c099738d066dd423aebda2d5893be7398354d5c5d36"
+ },
+ {
+  "file": "Dunia-Para-Manusia.html",
+  "line": 30,
+  "end": 30,
+  "name": "dot",
+  "args": "x, y, r, c",
+  "kind": "JS/TS",
+  "hash": "24f565ec91af5744b3f3d4fa2bfcef553cfdebfd654653041a9ca1db4e990611"
+ },
+ {
+  "file": "Dunia-Para-Manusia.html",
+  "line": 31,
+  "end": 31,
+  "name": "glow",
+  "args": "x, y, r, c",
+  "kind": "JS/TS",
+  "hash": "dd3935a2027fe4c60905aedf2bd7fa1271b755e0c53e3234a5bf1a3e39bd1aa0"
+ },
+ {
+  "file": "Dunia-Para-Manusia.html",
+  "line": 32,
+  "end": 32,
+  "name": "title",
+  "args": "a, b",
+  "kind": "JS/TS",
+  "hash": "7fe86100bf914525f7cac34d928a67a8030e62c4e3cd537f0717495ee5d1f756"
+ },
+ {
+  "file": "Dunia-Para-Manusia.html",
+  "line": 33,
+  "end": 33,
+  "name": "rand",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "47ac34ca46c1163330cf7ad2fae8b56552dddd1b40641bad3e5dc4aa778ac7fb"
+ },
+ {
+  "file": "Dunia-Para-Manusia.html",
+  "line": 34,
+  "end": 127,
+  "name": "init",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "f7a15ab6183019ec590f92429d410ef15eaaf9235b6cd97b63f0367c4f24d27c"
+ },
+ {
+  "file": "Dunia-Para-Manusia.html",
+  "line": 37,
+  "end": 47,
+  "name": "branch",
+  "args": "x, y, X, Y, p, c, uncertain=false",
+  "kind": "JS/TS",
+  "hash": "723c4edc6a0db777b7e4ef6ab9b4a4f30107a9150bd11fcc9c55ce8437951e39"
+ },
+ {
+  "file": "Dunia-Para-Manusia.html",
+  "line": 39,
+  "end": 39,
+  "name": "curve",
+  "args": "u",
+  "kind": "JS/TS",
+  "hash": "2bed851c8fa160db797783c080d222c654f926ae2136d46d8ae9ed5d6c5b5157"
+ },
+ {
+  "file": "Dunia-Para-Manusia.html",
+  "line": 48,
+  "end": 64,
+  "name": "tree",
+  "args": "end",
+  "kind": "JS/TS",
+  "hash": "f948a9575060db644926d62d6898002339a5a3ce843df66e5a4d556561c97033"
+ },
+ {
+  "file": "Dunia-Para-Manusia.html",
+  "line": 65,
+  "end": 81,
+  "name": "timeline",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "3f5e31197b65bc4fc2038ccf0ea92741e3c6e1134f03a237e519b1eeb917b6f6"
+ },
+ {
+  "file": "Dunia-Para-Manusia.html",
+  "line": 66,
+  "end": 66,
+  "name": "x",
+  "args": "a",
+  "kind": "JS/TS",
+  "hash": "cb933ccb398465f1b2a539d0510ba38c0819a12264a8c17da3734a8fb18209d4"
+ },
+ {
+  "file": "Dunia-Para-Manusia.html",
+  "line": 83,
+  "end": 92,
+  "name": "skull",
+  "args": "i, x, y, z",
+  "kind": "JS/TS",
+  "hash": "76d5fff14284f1e06e704a45f70645eec046cb1ab9a4af8d8da52ea65ff43285"
+ },
+ {
+  "file": "Dunia-Para-Manusia.html",
+  "line": 93,
+  "end": 108,
+  "name": "pair",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "bdf7128739ea21f1855f8c29fcccdaa8963ad1e0a6fa2d42bf4d04b989671c65"
+ },
+ {
+  "file": "Dunia-Para-Manusia.html",
+  "line": 109,
+  "end": 125,
+  "name": "draw",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "e2d2c37485ffadb64a6a2bcfee1a722b0691c9da63fe00c805b383bd5b44dded"
+ },
+ {
+  "file": "Dunia-Para-Manusia.html",
+  "line": 128,
+  "end": 128,
+  "name": "seek",
+  "args": "x",
+  "kind": "JS/TS",
+  "hash": "bfdb66fd3e507c878de338225d07e4c2c6e5e45286e055723f4891f22a48d675"
+ },
+ {
+  "file": "Dunia-Para-Manusia.html",
+  "line": 129,
+  "end": 129,
+  "name": "tick",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "ec04eb21558d877b843ac5a7ef0b933a8483ec1e1d274f9ff91744d49c7231d6"
+ },
+ {
+  "file": "Dunia-Para-Manusia.html",
+  "line": 130,
+  "end": 130,
+  "name": "start",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "329c63dc6cfe5468f9be2a90dd52ccf488e15d12aff12396c340fcc2cc8c0ade"
+ },
+ {
+  "file": "Dunia-Para-Manusia.html",
+  "line": 131,
+  "end": 131,
+  "name": "toggle",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "8270b2bbd4c4744a12d454b8911c4832e2dca7b6a1fe0db81a223889920cc175"
+ },
+ {
+  "file": "Dunia-Para-Manusia.html",
+  "line": 133,
+  "end": 133,
+  "name": "wake",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "8a21283e6705b53a596d868ce905332c4d9931fcdca9382e4243be46d90090ba"
+ },
+ {
+  "file": "Dunia-Zaman-Es.html",
+  "line": 93,
+  "end": 93,
+  "name": "$",
+  "args": "s",
+  "kind": "JS/TS",
+  "hash": "1ddf37b5876ac3d505a3db6df1713c2a1324bc5301274d71b5316180aa825dce"
+ },
+ {
+  "file": "Dunia-Zaman-Es.html",
+  "line": 95,
+  "end": 95,
+  "name": "smooth",
+  "args": "a, b, x=t",
+  "kind": "JS/TS",
+  "hash": "cd2b8bca58acf583f10c20649bd9e2fda3ca3365b1df5733987c76adc8c9cb24"
+ },
+ {
+  "file": "Dunia-Zaman-Es.html",
+  "line": 96,
+  "end": 160,
+  "name": "init",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "c1888def84f5ddca82c7039d542d90713a8b0e0e9eabac1fa28f17522f65adf9"
+ },
+ {
+  "file": "Dunia-Zaman-Es.html",
+  "line": 99,
+  "end": 99,
+  "name": "shader",
+  "args": "type, str",
+  "kind": "JS/TS",
+  "hash": "65fa59536369bd9748529895cac95aff42cf59ab2dd71357bff082494dfaf489"
+ },
+ {
+  "file": "Dunia-Zaman-Es.html",
+  "line": 103,
+  "end": 103,
+  "name": "loc",
+  "args": "n",
+  "kind": "JS/TS",
+  "hash": "2b3342395cf3ef2ae8a5ca1a5ad83613fb8ebefec2d00bf145554918c9550607"
+ },
+ {
+  "file": "Dunia-Zaman-Es.html",
+  "line": 113,
+  "end": 113,
+  "name": "layer",
+  "args": "a, fn",
+  "kind": "JS/TS",
+  "hash": "9a3b289a4d6556ea5f9e01937ae642fb7018d32b06c4a44231a783670e2b9459"
+ },
+ {
+  "file": "Dunia-Zaman-Es.html",
+  "line": 114,
+  "end": 114,
+  "name": "txt",
+  "args": "s, x, y, z=16, c=ivory, style='', align='left'",
+  "kind": "JS/TS",
+  "hash": "acf2e84855cceb90212ee89a206b6c2978d71f44cd9c5fc23ecd2deb50ce0fca"
+ },
+ {
+  "file": "Dunia-Zaman-Es.html",
+  "line": 115,
+  "end": 115,
+  "name": "rnd",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "c578750c4ee2c08d9139a7511e20693144acda40ec82a19399b5e5ee5095569a"
+ },
+ {
+  "file": "Dunia-Zaman-Es.html",
+  "line": 116,
+  "end": 158,
+  "name": "draw",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "9f5fa00fedca32ebb1ec1ad698a990cf836c01cabcba585ced045809c74aa046"
+ },
+ {
+  "file": "Dunia-Zaman-Es.html",
+  "line": 118,
+  "end": 118,
+  "name": "S",
+  "args": "a, b",
+  "kind": "JS/TS",
+  "hash": "402448ebd8a7db13e65ac59202f38b9ed10265b74c558fe8a2342052bb57074b"
+ },
+ {
+  "file": "Dunia-Zaman-Es.html",
+  "line": 118,
+  "end": 118,
+  "name": "show",
+  "args": "a, b, c, d",
+  "kind": "JS/TS",
+  "hash": "18c3677dd8a8c102beedc2513a630011603ad5cea4b9b47b23dd978a88b14523"
+ },
+ {
+  "file": "Dunia-Zaman-Es.html",
+  "line": 128,
+  "end": 128,
+  "name": "shade",
+  "args": "a",
+  "kind": "JS/TS",
+  "hash": "304660c53617dbed1e272b9cf0eecd4ba2e29673f182c476a74150d7bc6c62f8"
+ },
+ {
+  "file": "Dunia-Zaman-Es.html",
+  "line": 161,
+  "end": 161,
+  "name": "mode",
+  "args": "v",
+  "kind": "JS/TS",
+  "hash": "9cff858abdb403b3a0be8a47661ad841c33976bcd1f4c670477f98092ff6dcdc"
+ },
+ {
+  "file": "Dunia-Zaman-Es.html",
+  "line": 162,
+  "end": 162,
+  "name": "seek",
+  "args": "x",
+  "kind": "JS/TS",
+  "hash": "3575724e96d7f934f5ad14873105b9789b2f8b277e00b29be6e168f6f7540219"
+ },
+ {
+  "file": "Dunia-Zaman-Es.html",
+  "line": 163,
+  "end": 163,
+  "name": "tick",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "ec04eb21558d877b843ac5a7ef0b933a8483ec1e1d274f9ff91744d49c7231d6"
+ },
+ {
+  "file": "Dunia-Zaman-Es.html",
+  "line": 164,
+  "end": 164,
+  "name": "start",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "8cba56ac3f257e94ded37f6d0cbd1d317b28d07e87f9f05373172153e27122f4"
+ },
+ {
+  "file": "Dunia-Zaman-Es.html",
+  "line": 165,
+  "end": 165,
+  "name": "toggle",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "8270b2bbd4c4744a12d454b8911c4832e2dca7b6a1fe0db81a223889920cc175"
+ },
+ {
+  "file": "Dunia-Zaman-Es.html",
+  "line": 167,
+  "end": 167,
+  "name": "wake",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "8a21283e6705b53a596d868ce905332c4d9931fcdca9382e4243be46d90090ba"
+ },
+ {
+  "file": "Jejak-Pertama.html",
+  "line": 21,
+  "end": 21,
+  "name": "$",
+  "args": "s",
+  "kind": "JS/TS",
+  "hash": "44405d18abf17b5a23c3743b7bf5546448054f5f0d112af07f77cb75cdf29038"
+ },
+ {
+  "file": "Jejak-Pertama.html",
+  "line": 24,
+  "end": 24,
+  "name": "icon",
+  "args": "k",
+  "kind": "JS/TS",
+  "hash": "bef1a98b5c616176e2234dca30010a11f219fdda95fff89c444555abc42d15e6"
+ },
+ {
+  "file": "Jejak-Pertama.html",
+  "line": 26,
+  "end": 26,
+  "name": "lim",
+  "args": "x",
+  "kind": "JS/TS",
+  "hash": "241b2e41c31dc86587eb3fa6d35960d4f3cd2bde6e101236b29640592fe522d7"
+ },
+ {
+  "file": "Jejak-Pertama.html",
+  "line": 26,
+  "end": 26,
+  "name": "smooth",
+  "args": "x",
+  "kind": "JS/TS",
+  "hash": "f64358d3e96d34e9c40fa8d2cf2038d8d859c60be3a817b684ee34966336b8f6"
+ },
+ {
+  "file": "Jejak-Pertama.html",
+  "line": 26,
+  "end": 26,
+  "name": "mix",
+  "args": "x, y, p",
+  "kind": "JS/TS",
+  "hash": "324ec8a8da9b63c639af99cdd53ad54a8ddb72e79d112d6ca769d758b58023bc"
+ },
+ {
+  "file": "Jejak-Pertama.html",
+  "line": 26,
+  "end": 26,
+  "name": "sm",
+  "args": "a, b, t",
+  "kind": "JS/TS",
+  "hash": "1b27a85c93c6be93ce33eec79b4a46eb947bc6dee3f38206dcd4e70d283b8355"
+ },
+ {
+  "file": "Jejak-Pertama.html",
+  "line": 26,
+  "end": 26,
+  "name": "fade",
+  "args": "t, a, b, d=.9",
+  "kind": "JS/TS",
+  "hash": "9420d53a3de41aa91d021d5e8d939a4303ccba57e9e79be4152385f6f5bb964c"
+ },
+ {
+  "file": "Jejak-Pertama.html",
+  "line": 27,
+  "end": 27,
+  "name": "save",
+  "args": "alpha, fn",
+  "kind": "JS/TS",
+  "hash": "25bf58fdb636f60c0e46068a9b53e24653bdb47c98f0590ce4b23aa729fce099"
+ },
+ {
+  "file": "Jejak-Pertama.html",
+  "line": 28,
+  "end": 30,
+  "name": "text",
+  "args": "str, x, y, size, color=cream, align='left', style='serif', sp=0",
+  "kind": "JS/TS",
+  "hash": "b8540a885a46ae1a006b311a66d89862742fb512b3ebd77c781218247f662c8e"
+ },
+ {
+  "file": "Jejak-Pertama.html",
+  "line": 31,
+  "end": 31,
+  "name": "line",
+  "args": "x, y, X, Y, col, w=2",
+  "kind": "JS/TS",
+  "hash": "951189c6dff3953ea1d7f0447c5f37663176cdf78366874ab9b8ecbcd631e6ce"
+ },
+ {
+  "file": "Jejak-Pertama.html",
+  "line": 32,
+  "end": 32,
+  "name": "circle",
+  "args": "x, y, r, col",
+  "kind": "JS/TS",
+  "hash": "fcaca609271316383159d15a48df033caf5003e0a1dc67b77bceb04562e2bfbd"
+ },
+ {
+  "file": "Jejak-Pertama.html",
+  "line": 33,
+  "end": 35,
+  "name": "glow",
+  "args": "x, y, r, alpha=1, col='255,178,74'",
+  "kind": "JS/TS",
+  "hash": "075b404d57af522d5f271f2fcf5912c3836a9ddc71bec4d495373fafd832f0a4"
+ },
+ {
+  "file": "Jejak-Pertama.html",
+  "line": 36,
+  "end": 36,
+  "name": "shade",
+  "args": "x, y, X, Y, a, b",
+  "kind": "JS/TS",
+  "hash": "2301db52f26e5c757aa37980765d7bac2a3b1f68568c79fc7986df4eba4c30b0"
+ },
+ {
+  "file": "Jejak-Pertama.html",
+  "line": 37,
+  "end": 37,
+  "name": "card",
+  "args": "str, x, y",
+  "kind": "JS/TS",
+  "hash": "5a3b48ab5c965adbae4ee23f6c16bebd4d7c58896f33fe12312dda02d6500dd1"
+ },
+ {
+  "file": "Jejak-Pertama.html",
+  "line": 38,
+  "end": 38,
+  "name": "picture",
+  "args": "key, z, ax=.5, ay=.5",
+  "kind": "JS/TS",
+  "hash": "e20a9c9342840657893d6fc42c2a8d294993a95ccbf5496fa1a1afb92a1428e1"
+ },
+ {
+  "file": "Jejak-Pertama.html",
+  "line": 39,
+  "end": 39,
+  "name": "rand",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "c578750c4ee2c08d9139a7511e20693144acda40ec82a19399b5e5ee5095569a"
+ },
+ {
+  "file": "Jejak-Pertama.html",
+  "line": 40,
+  "end": 43,
+  "name": "air",
+  "args": "t, power=1",
+  "kind": "JS/TS",
+  "hash": "ec65a2eeee7920113d0aafc997e5f3527fa62f84458975b31fa1112bdcea139b"
+ },
+ {
+  "file": "Jejak-Pertama.html",
+  "line": 44,
+  "end": 44,
+  "name": "vignette",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "8d26ecae70ec00f669929d08894cda1327abf900ef572ff0eae6454a5ee35e9d"
+ },
+ {
+  "file": "Jejak-Pertama.html",
+  "line": 45,
+  "end": 45,
+  "name": "caption",
+  "args": "str, alpha=1",
+  "kind": "JS/TS",
+  "hash": "bd95d1098332ba9e31638ab13f02db89cc5b6633ecb2a5db9fa00e03acd6db38"
+ },
+ {
+  "file": "Jejak-Pertama.html",
+  "line": 46,
+  "end": 53,
+  "name": "portrait",
+  "args": "t, cover",
+  "kind": "JS/TS",
+  "hash": "fe8fdf4108c0c0752780db516b5d351619d4863a3dee5ca9c55a041b361baa02"
+ },
+ {
+  "file": "Jejak-Pertama.html",
+  "line": 54,
+  "end": 69,
+  "name": "branch",
+  "args": "t",
+  "kind": "JS/TS",
+  "hash": "5191991e7b047c0bff81a0372af5ad21b9248207635b48cc9bac2f5929036229"
+ },
+ {
+  "file": "Jejak-Pertama.html",
+  "line": 70,
+  "end": 70,
+  "name": "make",
+  "args": "w, h",
+  "kind": "JS/TS",
+  "hash": "34233c1a862d87cdd02e2e38d4c1c4b329c61e9a0d39cbdb0eaba6794e58fbe2"
+ },
+ {
+  "file": "Jejak-Pertama.html",
+  "line": 72,
+  "end": 80,
+  "name": "prep",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "c1678efd9841adb02ddff07958e39feee942b012be5ee4a2cd2746e192efb95b"
+ },
+ {
+  "file": "Jejak-Pertama.html",
+  "line": 74,
+  "end": 74,
+  "name": "rgba",
+  "args": "im",
+  "kind": "JS/TS",
+  "hash": "4bf9d4d39966a43651c81e7c6c65833aa585af54b3d3ca6c3dbf7d19232cab8d"
+ },
+ {
+  "file": "Jejak-Pertama.html",
+  "line": 81,
+  "end": 88,
+  "name": "fillSea",
+  "args": "lev",
+  "kind": "JS/TS",
+  "hash": "43fcd0846df3125598bf0ece95b5e779394993efde1637bd9c72880d2933dca6"
+ },
+ {
+  "file": "Jejak-Pertama.html",
+  "line": 89,
+  "end": 95,
+  "name": "map",
+  "args": "reg, lon, lat, span, bearing=0",
+  "kind": "JS/TS",
+  "hash": "f4902839a384aab591ff8b95e6f2cca9d513f00c2c225068644a777f6a163f24"
+ },
+ {
+  "file": "Jejak-Pertama.html",
+  "line": 91,
+  "end": 91,
+  "name": "Y",
+  "args": "y",
+  "kind": "JS/TS",
+  "hash": "b929baf05f1d7a0db5f376a638893e326095959cdb03a16cb150379f37eef9a4"
+ },
+ {
+  "file": "Jejak-Pertama.html",
+  "line": 96,
+  "end": 96,
+  "name": "label",
+  "args": "P, x, y, str, size=30, col='#fff5db', sp=5",
+  "kind": "JS/TS",
+  "hash": "102b83847c0fe8a9d7fec282c779eaf66fb900b191b7698a0a84881ff0698266"
+ },
+ {
+  "file": "Jejak-Pertama.html",
+  "line": 97,
+  "end": 107,
+  "name": "ray",
+  "args": "P, pts, p, col, faint=false",
+  "kind": "JS/TS",
+  "hash": "441a2e66f4273473cecfeb064826dbcbc9deea9d7620859d97150fa8756efb42"
+ },
+ {
+  "file": "Jejak-Pertama.html",
+  "line": 108,
+  "end": 127,
+  "name": "africa",
+  "args": "t",
+  "kind": "JS/TS",
+  "hash": "9669796a2a23b924413e3e38518cd0183d6ec3ac613854dd12c130d8659c71a3"
+ },
+ {
+  "file": "Jejak-Pertama.html",
+  "line": 128,
+  "end": 143,
+  "name": "sunda",
+  "args": "t, manual",
+  "kind": "JS/TS",
+  "hash": "aeb896df48a5f0b9c65c4e5268e5fa8d05e3175e348274e01fb5f34dbb6435da"
+ },
+ {
+  "file": "Jejak-Pertama.html",
+  "line": 144,
+  "end": 163,
+  "name": "scene",
+  "args": "t, cover=false, manual=false",
+  "kind": "JS/TS",
+  "hash": "0366d19afe9afec0376ac499d9ceea42f5b510f7e139a5195b566a4e607fe4e1"
+ },
+ {
+  "file": "Jejak-Pertama.html",
+  "line": 165,
+  "end": 165,
+  "name": "clock",
+  "args": "t",
+  "kind": "JS/TS",
+  "hash": "306c977fd49c0242741f3b945ae889efce2ac891c2ecccf94bfbe86241242b7f"
+ },
+ {
+  "file": "Jejak-Pertama.html",
+  "line": 166,
+  "end": 170,
+  "name": "draw",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "2540736d847c3d8a993c3c87d935bb292bae51e525cd9e7d2c13356ad2acaad8"
+ },
+ {
+  "file": "Jejak-Pertama.html",
+  "line": 171,
+  "end": 171,
+  "name": "wake",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "489235e8c02a5e089a1be035b67a8c6da1d5c4639688adaad1c416c30b074129"
+ },
+ {
+  "file": "Jejak-Pertama.html",
+  "line": 172,
+  "end": 175,
+  "name": "status",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "86812e945e307d99ae02dd139239e3e0a093d841a4c7327a17abcbe604128b30"
+ },
+ {
+  "file": "Jejak-Pertama.html",
+  "line": 176,
+  "end": 176,
+  "name": "loop",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "3e614e0048e0c9c2e6e947b4e24545d7ef9c342cd89e34f9a1903037e7ddabe3"
+ },
+ {
+  "file": "Jejak-Pertama.html",
+  "line": 177,
+  "end": 177,
+  "name": "exit",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "68313251376e9a6e1e1ce38f7a590adc91932c87aa93e4e82428976e4f7e448b"
+ },
+ {
+  "file": "Jejak-Pertama.html",
+  "line": 178,
+  "end": 178,
+  "name": "start",
+  "args": "t",
+  "kind": "JS/TS",
+  "hash": "a1f23374af46ffbc61f1de242b20670689111910fb7e457edea416e24cbccc04"
+ },
+ {
+  "file": "Jejak-Pertama.html",
+  "line": 179,
+  "end": 179,
+  "name": "toggle",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "13cf375fd89ae0c9d5ac6c3b9e30b04672ee19dc0617a662d84c9f2cff50ed44"
+ },
+ {
+  "file": "Lahirnya-Peradaban.html",
+  "line": 11,
+  "end": 11,
+  "name": "$",
+  "args": "s",
+  "kind": "JS/TS",
+  "hash": "1ddf37b5876ac3d505a3db6df1713c2a1324bc5301274d71b5316180aa825dce"
+ },
+ {
+  "file": "Lahirnya-Peradaban.html",
+  "line": 15,
+  "end": 15,
+  "name": "smooth",
+  "args": "a, b, x=t",
+  "kind": "JS/TS",
+  "hash": "cd2b8bca58acf583f10c20649bd9e2fda3ca3365b1df5733987c76adc8c9cb24"
+ },
+ {
+  "file": "Lahirnya-Peradaban.html",
+  "line": 16,
+  "end": 16,
+  "name": "show",
+  "args": "a, b, c, d",
+  "kind": "JS/TS",
+  "hash": "f4ebc0f3ee9ab288255836de968a2b618e1e5a2baf42c10e4a0ca4897e6b9853"
+ },
+ {
+  "file": "Lahirnya-Peradaban.html",
+  "line": 17,
+  "end": 17,
+  "name": "layer",
+  "args": "a, fn",
+  "kind": "JS/TS",
+  "hash": "9a3b289a4d6556ea5f9e01937ae642fb7018d32b06c4a44231a783670e2b9459"
+ },
+ {
+  "file": "Lahirnya-Peradaban.html",
+  "line": 18,
+  "end": 18,
+  "name": "txt",
+  "args": "s, x, y, z=16, c=ivory, style='', align='left'",
+  "kind": "JS/TS",
+  "hash": "066b372e97f1b8d8a55705108583aef9b0cfc43ad5cc994cb72d15525a416a88"
+ },
+ {
+  "file": "Lahirnya-Peradaban.html",
+  "line": 19,
+  "end": 19,
+  "name": "line",
+  "args": "x, y, X, Y, c, w=1",
+  "kind": "JS/TS",
+  "hash": "6fc5cfb4863cebab65885c099738d066dd423aebda2d5893be7398354d5c5d36"
+ },
+ {
+  "file": "Lahirnya-Peradaban.html",
+  "line": 20,
+  "end": 20,
+  "name": "dot",
+  "args": "x, y, r, c",
+  "kind": "JS/TS",
+  "hash": "24f565ec91af5744b3f3d4fa2bfcef553cfdebfd654653041a9ca1db4e990611"
+ },
+ {
+  "file": "Lahirnya-Peradaban.html",
+  "line": 21,
+  "end": 21,
+  "name": "glow",
+  "args": "x, y, r, c",
+  "kind": "JS/TS",
+  "hash": "dd3935a2027fe4c60905aedf2bd7fa1271b755e0c53e3234a5bf1a3e39bd1aa0"
+ },
+ {
+  "file": "Lahirnya-Peradaban.html",
+  "line": 22,
+  "end": 22,
+  "name": "title",
+  "args": "a, b",
+  "kind": "JS/TS",
+  "hash": "7fe86100bf914525f7cac34d928a67a8030e62c4e3cd537f0717495ee5d1f756"
+ },
+ {
+  "file": "Lahirnya-Peradaban.html",
+  "line": 23,
+  "end": 23,
+  "name": "rand",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "47ac34ca46c1163330cf7ad2fae8b56552dddd1b40641bad3e5dc4aa778ac7fb"
+ },
+ {
+  "file": "Lahirnya-Peradaban.html",
+  "line": 24,
+  "end": 161,
+  "name": "init",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "e0fb22bfe5e41f393c3317c2384a17c5661040ba8d3e97abdaeb89c735a4602f"
+ },
+ {
+  "file": "Lahirnya-Peradaban.html",
+  "line": 28,
+  "end": 28,
+  "name": "center",
+  "args": "s, y, z, c=ivory, style=''",
+  "kind": "JS/TS",
+  "hash": "31c5d9d69c3c84af9822a3df12424aa8dba411a29d417318c4c1a47c99090f0f"
+ },
+ {
+  "file": "Lahirnya-Peradaban.html",
+  "line": 29,
+  "end": 29,
+  "name": "label",
+  "args": "s, y=75",
+  "kind": "JS/TS",
+  "hash": "8a2e2a351a8b7852b7dfb48ba3a0d7fde6381e21f9762cd1e21ce84e3019f870"
+ },
+ {
+  "file": "Lahirnya-Peradaban.html",
+  "line": 30,
+  "end": 30,
+  "name": "shade",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "95f8903eb982022e4376931802490c854e1a81e08c8ef3897aa5c1d853fd3166"
+ },
+ {
+  "file": "Lahirnya-Peradaban.html",
+  "line": 32,
+  "end": 32,
+  "name": "mix",
+  "args": "a, b, p",
+  "kind": "JS/TS",
+  "hash": "e477f17969dda43129bbf29e76a3d1b060458da65eed068dc56026b036709d60"
+ },
+ {
+  "file": "Lahirnya-Peradaban.html",
+  "line": 33,
+  "end": 33,
+  "name": "path",
+  "args": "d, c, w=2, fill=false",
+  "kind": "JS/TS",
+  "hash": "c18b159c9ae4cf572c4722d751d2cc2da7a148f351bc7c3a7465162ee8bf96b0"
+ },
+ {
+  "file": "Lahirnya-Peradaban.html",
+  "line": 45,
+  "end": 45,
+  "name": "poly",
+  "args": "c, ...p",
+  "kind": "JS/TS",
+  "hash": "f85883281c5dd5448916fe2c51ad92a658403b9f4887d703c37ef85df2f779e2"
+ },
+ {
+  "file": "Lahirnya-Peradaban.html",
+  "line": 46,
+  "end": 59,
+  "name": "dwelling",
+  "args": "{x,y,u,v,index}, a",
+  "kind": "JS/TS",
+  "hash": "a7a5a9c23490515989f98ce68df47ecfd77935636e38edc0fa7e23b6760b318f"
+ },
+ {
+  "file": "Lahirnya-Peradaban.html",
+  "line": 60,
+  "end": 89,
+  "name": "village",
+  "args": "p",
+  "kind": "JS/TS",
+  "hash": "5d6a4e4a77635d6adf5a2de190cf73b8f5ba57954f1d73bc2207b7c79f543f00"
+ },
+ {
+  "file": "Lahirnya-Peradaban.html",
+  "line": 73,
+  "end": 76,
+  "name": "block",
+  "args": "w, h, c",
+  "kind": "JS/TS",
+  "hash": "2226008bf8bb13ebf0d8673f5e97b3ad5566e0fb1530d151ab3a080014742662"
+ },
+ {
+  "file": "Lahirnya-Peradaban.html",
+  "line": 90,
+  "end": 136,
+  "name": "mapScene",
+  "args": "T",
+  "kind": "JS/TS",
+  "hash": "9992a29245a724ac23bd6f88c5e4aefed8f654b412d6fd2748c9ede0de50140f"
+ },
+ {
+  "file": "Lahirnya-Peradaban.html",
+  "line": 91,
+  "end": 91,
+  "name": "S",
+  "args": "a, b",
+  "kind": "JS/TS",
+  "hash": "076774be377fb385e96b18b45f282ef5b62658559363fccc407ea2f4b56812ac"
+ },
+ {
+  "file": "Lahirnya-Peradaban.html",
+  "line": 91,
+  "end": 91,
+  "name": "merc",
+  "args": "y",
+  "kind": "JS/TS",
+  "hash": "8fa1b3adea485a3f27293b12ed486d828f4782a485224f62065d18d3a0008c27"
+ },
+ {
+  "file": "Lahirnya-Peradaban.html",
+  "line": 93,
+  "end": 93,
+  "name": "P",
+  "args": "x, y",
+  "kind": "JS/TS",
+  "hash": "bab833896a67f4bea5b1e57447b827578e746eacd7f32b9ad7ae8f29ba1d1234"
+ },
+ {
+  "file": "Lahirnya-Peradaban.html",
+  "line": 97,
+  "end": 101,
+  "name": "route",
+  "args": "coords, progress, c, width, dash=[]",
+  "kind": "JS/TS",
+  "hash": "33212b0d7159a618aeffcf79d972a61c3d58d589ebc377ecd1c8827e192fc6a0"
+ },
+ {
+  "file": "Lahirnya-Peradaban.html",
+  "line": 112,
+  "end": 114,
+  "name": "pin",
+  "args": "name, x, y, dx, dy, c=gold",
+  "kind": "JS/TS",
+  "hash": "2546fa99c98c3c71d664f6f19f3afa72d28137c5b8f0d8e9881cd898f00be8b7"
+ },
+ {
+  "file": "Lahirnya-Peradaban.html",
+  "line": 137,
+  "end": 159,
+  "name": "draw",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "c207523aece53200550c2c05139f2552769f76da6f106ec7569c56f097656771"
+ },
+ {
+  "file": "Lahirnya-Peradaban.html",
+  "line": 162,
+  "end": 162,
+  "name": "mode",
+  "args": "m",
+  "kind": "JS/TS",
+  "hash": "11e0471da4d478e1a46314b5cd0be7f1e9ca9e85abf998be36ca48973e4bc83f"
+ },
+ {
+  "file": "Lahirnya-Peradaban.html",
+  "line": 164,
+  "end": 164,
+  "name": "seek",
+  "args": "x",
+  "kind": "JS/TS",
+  "hash": "3575724e96d7f934f5ad14873105b9789b2f8b277e00b29be6e168f6f7540219"
+ },
+ {
+  "file": "Lahirnya-Peradaban.html",
+  "line": 165,
+  "end": 165,
+  "name": "tick",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "ec04eb21558d877b843ac5a7ef0b933a8483ec1e1d274f9ff91744d49c7231d6"
+ },
+ {
+  "file": "Lahirnya-Peradaban.html",
+  "line": 166,
+  "end": 166,
+  "name": "start",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "8cba56ac3f257e94ded37f6d0cbd1d317b28d07e87f9f05373172153e27122f4"
+ },
+ {
+  "file": "Lahirnya-Peradaban.html",
+  "line": 167,
+  "end": 167,
+  "name": "toggle",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "8270b2bbd4c4744a12d454b8911c4832e2dca7b6a1fe0db81a223889920cc175"
+ },
+ {
+  "file": "Lahirnya-Peradaban.html",
+  "line": 169,
+  "end": 169,
+  "name": "wake",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "8a21283e6705b53a596d868ce905332c4d9931fcdca9382e4243be46d90090ba"
+ },
+ {
+  "file": "Ledi-Geraru.html",
+  "line": 62,
+  "end": 62,
+  "name": "$",
+  "args": "s",
+  "kind": "JS/TS",
+  "hash": "1ddf37b5876ac3d505a3db6df1713c2a1324bc5301274d71b5316180aa825dce"
+ },
+ {
+  "file": "Ledi-Geraru.html",
+  "line": 64,
+  "end": 64,
+  "name": "smooth",
+  "args": "a, b, x=t",
+  "kind": "JS/TS",
+  "hash": "cd2b8bca58acf583f10c20649bd9e2fda3ca3365b1df5733987c76adc8c9cb24"
+ },
+ {
+  "file": "Ledi-Geraru.html",
+  "line": 65,
+  "end": 107,
+  "name": "init",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "161e27d11d92c9775137fbf6c8742a8a39ddbe4908248f912bf6218c6bb8496c"
+ },
+ {
+  "file": "Ledi-Geraru.html",
+  "line": 68,
+  "end": 68,
+  "name": "shader",
+  "args": "type, str",
+  "kind": "JS/TS",
+  "hash": "65fa59536369bd9748529895cac95aff42cf59ab2dd71357bff082494dfaf489"
+ },
+ {
+  "file": "Ledi-Geraru.html",
+  "line": 72,
+  "end": 72,
+  "name": "loc",
+  "args": "n",
+  "kind": "JS/TS",
+  "hash": "2b3342395cf3ef2ae8a5ca1a5ad83613fb8ebefec2d00bf145554918c9550607"
+ },
+ {
+  "file": "Ledi-Geraru.html",
+  "line": 80,
+  "end": 80,
+  "name": "rand",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "47ac34ca46c1163330cf7ad2fae8b56552dddd1b40641bad3e5dc4aa778ac7fb"
+ },
+ {
+  "file": "Ledi-Geraru.html",
+  "line": 81,
+  "end": 105,
+  "name": "draw",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "468b3456ea517095331dd2ce322ba33ed5f5bc63cc367ea24ae6aa6c0925c6c5"
+ },
+ {
+  "file": "Ledi-Geraru.html",
+  "line": 85,
+  "end": 85,
+  "name": "show",
+  "args": "a, b, c, d",
+  "kind": "JS/TS",
+  "hash": "f4ebc0f3ee9ab288255836de968a2b618e1e5a2baf42c10e4a0ca4897e6b9853"
+ },
+ {
+  "file": "Ledi-Geraru.html",
+  "line": 108,
+  "end": 108,
+  "name": "seek",
+  "args": "x",
+  "kind": "JS/TS",
+  "hash": "01f1ccce20728f2924cd1860a6dcaeb9ddc15b5b1f85d6da587e2decb39da575"
+ },
+ {
+  "file": "Ledi-Geraru.html",
+  "line": 109,
+  "end": 109,
+  "name": "tick",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "3cbdabd26b493f37cd6b9bb24f91d48a1f035f17bafd694e267aacf5fe4bf501"
+ },
+ {
+  "file": "Ledi-Geraru.html",
+  "line": 110,
+  "end": 110,
+  "name": "start",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "c0b20dd9b4aea508a95079f4f5261bfa918c66beb5c3dedf2857fd9386a7d91f"
+ },
+ {
+  "file": "Ledi-Geraru.html",
+  "line": 111,
+  "end": 111,
+  "name": "toggle",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "8270b2bbd4c4744a12d454b8911c4832e2dca7b6a1fe0db81a223889920cc175"
+ },
+ {
+  "file": "Ledi-Geraru.html",
+  "line": 113,
+  "end": 113,
+  "name": "wake",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "8a21283e6705b53a596d868ce905332c4d9931fcdca9382e4243be46d90090ba"
+ },
+ {
+  "file": "Melampaui-Afrika.html",
+  "line": 48,
+  "end": 48,
+  "name": "$",
+  "args": "s",
+  "kind": "JS/TS",
+  "hash": "1ddf37b5876ac3d505a3db6df1713c2a1324bc5301274d71b5316180aa825dce"
+ },
+ {
+  "file": "Melampaui-Afrika.html",
+  "line": 50,
+  "end": 50,
+  "name": "smooth",
+  "args": "a, b, x=t",
+  "kind": "JS/TS",
+  "hash": "cd2b8bca58acf583f10c20649bd9e2fda3ca3365b1df5733987c76adc8c9cb24"
+ },
+ {
+  "file": "Melampaui-Afrika.html",
+  "line": 51,
+  "end": 181,
+  "name": "init",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "d9c7381243210c6af651337cc9aff2dfe4e2f3f13fd429ca5c7ff7a37c1c2d54"
+ },
+ {
+  "file": "Melampaui-Afrika.html",
+  "line": 54,
+  "end": 54,
+  "name": "shader",
+  "args": "type, str",
+  "kind": "JS/TS",
+  "hash": "65fa59536369bd9748529895cac95aff42cf59ab2dd71357bff082494dfaf489"
+ },
+ {
+  "file": "Melampaui-Afrika.html",
+  "line": 58,
+  "end": 58,
+  "name": "loc",
+  "args": "n",
+  "kind": "JS/TS",
+  "hash": "2b3342395cf3ef2ae8a5ca1a5ad83613fb8ebefec2d00bf145554918c9550607"
+ },
+ {
+  "file": "Melampaui-Afrika.html",
+  "line": 98,
+  "end": 115,
+  "name": "make",
+  "args": "kind",
+  "kind": "JS/TS",
+  "hash": "2d07001d0e48d94e37a489f2509a273a97f519c2c141b2befed0b673fb3d6f8e"
+ },
+ {
+  "file": "Melampaui-Afrika.html",
+  "line": 100,
+  "end": 110,
+  "name": "point",
+  "args": "i, j, flat",
+  "kind": "JS/TS",
+  "hash": "ccf5ddf1ac5cb4c190e466ebcb55c67ad1836d0f3d194cdcf2f75dce7c325203"
+ },
+ {
+  "file": "Melampaui-Afrika.html",
+  "line": 119,
+  "end": 126,
+  "name": "stones",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "360925f0e7e227d79ce72294294dc69e3c57b19d8150cd8f661711d97dc663d6"
+ },
+ {
+  "file": "Melampaui-Afrika.html",
+  "line": 122,
+  "end": 124,
+  "name": "part",
+  "args": "i, x, y, s, ry, rz, pivot, alpha",
+  "kind": "JS/TS",
+  "hash": "230ba2f843422d6edbb58831fc41000add45debd41dd88575088c744394693f5"
+ },
+ {
+  "file": "Melampaui-Afrika.html",
+  "line": 128,
+  "end": 128,
+  "name": "rand",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "47ac34ca46c1163330cf7ad2fae8b56552dddd1b40641bad3e5dc4aa778ac7fb"
+ },
+ {
+  "file": "Melampaui-Afrika.html",
+  "line": 131,
+  "end": 131,
+  "name": "merc",
+  "args": "y",
+  "kind": "JS/TS",
+  "hash": "8fa1b3adea485a3f27293b12ed486d828f4782a485224f62065d18d3a0008c27"
+ },
+ {
+  "file": "Melampaui-Afrika.html",
+  "line": 132,
+  "end": 161,
+  "name": "atlasFrame",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "7b0d968bc0ee27a5fa12ab143f5eed8d1b5f4b8e6a7b5d04fe6b650005d63bc4"
+ },
+ {
+  "file": "Melampaui-Afrika.html",
+  "line": 136,
+  "end": 136,
+  "name": "pt",
+  "args": "x, y",
+  "kind": "JS/TS",
+  "hash": "0489ca217e0e52141ef59705242bd3721f10f4e1b52761227352e8305a0933d3"
+ },
+ {
+  "file": "Melampaui-Afrika.html",
+  "line": 162,
+  "end": 179,
+  "name": "draw",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "4e4375e8436c6cc2348ff2bbc2976b4399b3e3e21f7766959cfce11849c3e689"
+ },
+ {
+  "file": "Melampaui-Afrika.html",
+  "line": 166,
+  "end": 166,
+  "name": "show",
+  "args": "a, b, c, d",
+  "kind": "JS/TS",
+  "hash": "f4ebc0f3ee9ab288255836de968a2b618e1e5a2baf42c10e4a0ca4897e6b9853"
+ },
+ {
+  "file": "Melampaui-Afrika.html",
+  "line": 182,
+  "end": 182,
+  "name": "seek",
+  "args": "x",
+  "kind": "JS/TS",
+  "hash": "c4d40761d1dd681831bd363ba5e8dafb3ce6e914af5c9e4a37174fa3b681133b"
+ },
+ {
+  "file": "Melampaui-Afrika.html",
+  "line": 183,
+  "end": 183,
+  "name": "tick",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "c4071c1fe3f9cce0e7478a1cf8a751277528cbdb13c06b46d8ca989eac51c532"
+ },
+ {
+  "file": "Melampaui-Afrika.html",
+  "line": 184,
+  "end": 184,
+  "name": "start",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "a7f21d238c14479f8dc4ddeda0e2118fb6937601094719762b72c0ed1b4a07b4"
+ },
+ {
+  "file": "Melampaui-Afrika.html",
+  "line": 185,
+  "end": 185,
+  "name": "toggle",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "8270b2bbd4c4744a12d454b8911c4832e2dca7b6a1fe0db81a223889920cc175"
+ },
+ {
+  "file": "Melampaui-Afrika.html",
+  "line": 187,
+  "end": 187,
+  "name": "wake",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "8a21283e6705b53a596d868ce905332c4d9931fcdca9382e4243be46d90090ba"
+ },
+ {
+  "file": "Orbit-Afrika.html",
+  "line": 75,
+  "end": 75,
+  "name": "$",
+  "args": "s",
+  "kind": "JS/TS",
+  "hash": "1ddf37b5876ac3d505a3db6df1713c2a1324bc5301274d71b5316180aa825dce"
+ },
+ {
+  "file": "Orbit-Afrika.html",
+  "line": 77,
+  "end": 77,
+  "name": "smooth",
+  "args": "a, b, x=t",
+  "kind": "JS/TS",
+  "hash": "cd2b8bca58acf583f10c20649bd9e2fda3ca3365b1df5733987c76adc8c9cb24"
+ },
+ {
+  "file": "Orbit-Afrika.html",
+  "line": 78,
+  "end": 104,
+  "name": "init",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "07bb9a68e7870682e8e5494190c435075dc98988fa55f9c777632d22dcf9d645"
+ },
+ {
+  "file": "Orbit-Afrika.html",
+  "line": 81,
+  "end": 81,
+  "name": "shader",
+  "args": "type, str",
+  "kind": "JS/TS",
+  "hash": "65fa59536369bd9748529895cac95aff42cf59ab2dd71357bff082494dfaf489"
+ },
+ {
+  "file": "Orbit-Afrika.html",
+  "line": 85,
+  "end": 85,
+  "name": "loc",
+  "args": "n",
+  "kind": "JS/TS",
+  "hash": "2b3342395cf3ef2ae8a5ca1a5ad83613fb8ebefec2d00bf145554918c9550607"
+ },
+ {
+  "file": "Orbit-Afrika.html",
+  "line": 91,
+  "end": 102,
+  "name": "draw",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "23d81a1ad231658e6e15a8f0cf24f8e1d75638091a0b0bb55c7f92ad8c7ee2d2"
+ },
+ {
+  "file": "Orbit-Afrika.html",
+  "line": 105,
+  "end": 105,
+  "name": "seek",
+  "args": "x",
+  "kind": "JS/TS",
+  "hash": "676cd0be0d88d31bc2117fed06fda8716e31644b9f3b62b50d5694b91ffa5097"
+ },
+ {
+  "file": "Orbit-Afrika.html",
+  "line": 106,
+  "end": 106,
+  "name": "tick",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "7ca7aa461c4309c9d2abd5d1953b148ed336cc8308aa780bd18995006d2f8a13"
+ },
+ {
+  "file": "Orbit-Afrika.html",
+  "line": 107,
+  "end": 107,
+  "name": "start",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "ed064a09d9f2a4104bf0a66975385cf7234982ea3d3f5302377613ad84f522f4"
+ },
+ {
+  "file": "Orbit-Afrika.html",
+  "line": 108,
+  "end": 108,
+  "name": "toggle",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "8270b2bbd4c4744a12d454b8911c4832e2dca7b6a1fe0db81a223889920cc175"
+ },
+ {
+  "file": "Orbit-Afrika.html",
+  "line": 110,
+  "end": 110,
+  "name": "wake",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "8a21283e6705b53a596d868ce905332c4d9931fcdca9382e4243be46d90090ba"
+ },
+ {
+  "file": "Revolusi-Kognitif.html",
+  "line": 13,
+  "end": 13,
+  "name": "$",
+  "args": "s",
+  "kind": "JS/TS",
+  "hash": "1ddf37b5876ac3d505a3db6df1713c2a1324bc5301274d71b5316180aa825dce"
+ },
+ {
+  "file": "Revolusi-Kognitif.html",
+  "line": 17,
+  "end": 17,
+  "name": "smooth",
+  "args": "a, b, x=t",
+  "kind": "JS/TS",
+  "hash": "cd2b8bca58acf583f10c20649bd9e2fda3ca3365b1df5733987c76adc8c9cb24"
+ },
+ {
+  "file": "Revolusi-Kognitif.html",
+  "line": 18,
+  "end": 18,
+  "name": "show",
+  "args": "a, b, c, d",
+  "kind": "JS/TS",
+  "hash": "f4ebc0f3ee9ab288255836de968a2b618e1e5a2baf42c10e4a0ca4897e6b9853"
+ },
+ {
+  "file": "Revolusi-Kognitif.html",
+  "line": 19,
+  "end": 19,
+  "name": "layer",
+  "args": "a, fn",
+  "kind": "JS/TS",
+  "hash": "9a3b289a4d6556ea5f9e01937ae642fb7018d32b06c4a44231a783670e2b9459"
+ },
+ {
+  "file": "Revolusi-Kognitif.html",
+  "line": 20,
+  "end": 20,
+  "name": "txt",
+  "args": "s, x, y, z=16, c=ivory, style='', align='left'",
+  "kind": "JS/TS",
+  "hash": "066b372e97f1b8d8a55705108583aef9b0cfc43ad5cc994cb72d15525a416a88"
+ },
+ {
+  "file": "Revolusi-Kognitif.html",
+  "line": 21,
+  "end": 21,
+  "name": "line",
+  "args": "x, y, X, Y, c, w=1",
+  "kind": "JS/TS",
+  "hash": "6fc5cfb4863cebab65885c099738d066dd423aebda2d5893be7398354d5c5d36"
+ },
+ {
+  "file": "Revolusi-Kognitif.html",
+  "line": 22,
+  "end": 22,
+  "name": "dot",
+  "args": "x, y, r, c",
+  "kind": "JS/TS",
+  "hash": "24f565ec91af5744b3f3d4fa2bfcef553cfdebfd654653041a9ca1db4e990611"
+ },
+ {
+  "file": "Revolusi-Kognitif.html",
+  "line": 23,
+  "end": 23,
+  "name": "glow",
+  "args": "x, y, r, c",
+  "kind": "JS/TS",
+  "hash": "dd3935a2027fe4c60905aedf2bd7fa1271b755e0c53e3234a5bf1a3e39bd1aa0"
+ },
+ {
+  "file": "Revolusi-Kognitif.html",
+  "line": 24,
+  "end": 24,
+  "name": "title",
+  "args": "a, b",
+  "kind": "JS/TS",
+  "hash": "7fe86100bf914525f7cac34d928a67a8030e62c4e3cd537f0717495ee5d1f756"
+ },
+ {
+  "file": "Revolusi-Kognitif.html",
+  "line": 25,
+  "end": 25,
+  "name": "rand",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "47ac34ca46c1163330cf7ad2fae8b56552dddd1b40641bad3e5dc4aa778ac7fb"
+ },
+ {
+  "file": "Revolusi-Kognitif.html",
+  "line": 26,
+  "end": 122,
+  "name": "init",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "1aadc25aed86f968fb781fb3d490271599f5816a49bc5d8a9c8fb90f01afc26f"
+ },
+ {
+  "file": "Revolusi-Kognitif.html",
+  "line": 30,
+  "end": 30,
+  "name": "center",
+  "args": "s, y, z, c=ivory, style=''",
+  "kind": "JS/TS",
+  "hash": "31c5d9d69c3c84af9822a3df12424aa8dba411a29d417318c4c1a47c99090f0f"
+ },
+ {
+  "file": "Revolusi-Kognitif.html",
+  "line": 31,
+  "end": 31,
+  "name": "label",
+  "args": "s, y=75",
+  "kind": "JS/TS",
+  "hash": "8a2e2a351a8b7852b7dfb48ba3a0d7fde6381e21f9762cd1e21ce84e3019f870"
+ },
+ {
+  "file": "Revolusi-Kognitif.html",
+  "line": 32,
+  "end": 32,
+  "name": "shade",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "95f8903eb982022e4376931802490c854e1a81e08c8ef3897aa5c1d853fd3166"
+ },
+ {
+  "file": "Revolusi-Kognitif.html",
+  "line": 33,
+  "end": 42,
+  "name": "sign",
+  "args": "ctx, x, y, size, id, progress=1",
+  "kind": "JS/TS",
+  "hash": "674d3c12f383cd07430f24a88a42ae2d2b66b0a35a8c73db31b2d5397b4c0744"
+ },
+ {
+  "file": "Revolusi-Kognitif.html",
+  "line": 35,
+  "end": 35,
+  "name": "path",
+  "args": "d",
+  "kind": "JS/TS",
+  "hash": "f15462f26c64bcc67880f366162c03681e82c92068b1a2fcd5550ac304a58a4d"
+ },
+ {
+  "file": "Revolusi-Kognitif.html",
+  "line": 44,
+  "end": 48,
+  "name": "preview",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "606187e261a3d74af7696649b1b141307c160f3675956ddcd97582894f491055"
+ },
+ {
+  "file": "Revolusi-Kognitif.html",
+  "line": 50,
+  "end": 59,
+  "name": "fire",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "52d390f0f1a45b618ffe054ee4f1fb49690ec98e6d6b4d01035f2f1d720523f3"
+ },
+ {
+  "file": "Revolusi-Kognitif.html",
+  "line": 60,
+  "end": 67,
+  "name": "wave",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "c7c41b84a50ebf9e90f9b62505802d14a5a2581c4881ec8cc6d53b8c81b340de"
+ },
+ {
+  "file": "Revolusi-Kognitif.html",
+  "line": 68,
+  "end": 85,
+  "name": "mapScene",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "1fbca2ab6b0d92ce080616123fa5bb76356c9a09c3e0128bdb6e82e07e068790"
+ },
+ {
+  "file": "Revolusi-Kognitif.html",
+  "line": 74,
+  "end": 74,
+  "name": "river",
+  "args": "x",
+  "kind": "JS/TS",
+  "hash": "5c87feb3204483c9c21273161bfc18f9d5d85e6b051155f96c63746e9d8e6b7e"
+ },
+ {
+  "file": "Revolusi-Kognitif.html",
+  "line": 86,
+  "end": 96,
+  "name": "relic",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "8127adacae11bc61a08bf87728728868b3f8957d9e309af1942598c77cb98195"
+ },
+ {
+  "file": "Revolusi-Kognitif.html",
+  "line": 97,
+  "end": 120,
+  "name": "draw",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "0a6bc4b4c04e81d33445395c0fd10b93a58ead27655d8d85a40f5728bb2e4d0d"
+ },
+ {
+  "file": "Revolusi-Kognitif.html",
+  "line": 123,
+  "end": 123,
+  "name": "seek",
+  "args": "x",
+  "kind": "JS/TS",
+  "hash": "bfdb66fd3e507c878de338225d07e4c2c6e5e45286e055723f4891f22a48d675"
+ },
+ {
+  "file": "Revolusi-Kognitif.html",
+  "line": 124,
+  "end": 124,
+  "name": "tick",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "ec04eb21558d877b843ac5a7ef0b933a8483ec1e1d274f9ff91744d49c7231d6"
+ },
+ {
+  "file": "Revolusi-Kognitif.html",
+  "line": 125,
+  "end": 125,
+  "name": "start",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "329c63dc6cfe5468f9be2a90dd52ccf488e15d12aff12396c340fcc2cc8c0ade"
+ },
+ {
+  "file": "Revolusi-Kognitif.html",
+  "line": 126,
+  "end": 126,
+  "name": "toggle",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "8270b2bbd4c4744a12d454b8911c4832e2dca7b6a1fe0db81a223889920cc175"
+ },
+ {
+  "file": "Revolusi-Kognitif.html",
+  "line": 128,
+  "end": 128,
+  "name": "wake",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "8a21283e6705b53a596d868ce905332c4d9931fcdca9382e4243be46d90090ba"
+ },
+ {
+  "file": "Revolusi-Pertanian.html",
+  "line": 11,
+  "end": 11,
+  "name": "$",
+  "args": "s",
+  "kind": "JS/TS",
+  "hash": "1ddf37b5876ac3d505a3db6df1713c2a1324bc5301274d71b5316180aa825dce"
+ },
+ {
+  "file": "Revolusi-Pertanian.html",
+  "line": 15,
+  "end": 15,
+  "name": "smooth",
+  "args": "a, b, x=t",
+  "kind": "JS/TS",
+  "hash": "cd2b8bca58acf583f10c20649bd9e2fda3ca3365b1df5733987c76adc8c9cb24"
+ },
+ {
+  "file": "Revolusi-Pertanian.html",
+  "line": 16,
+  "end": 16,
+  "name": "show",
+  "args": "a, b, c, d",
+  "kind": "JS/TS",
+  "hash": "f4ebc0f3ee9ab288255836de968a2b618e1e5a2baf42c10e4a0ca4897e6b9853"
+ },
+ {
+  "file": "Revolusi-Pertanian.html",
+  "line": 17,
+  "end": 17,
+  "name": "layer",
+  "args": "a, fn",
+  "kind": "JS/TS",
+  "hash": "9a3b289a4d6556ea5f9e01937ae642fb7018d32b06c4a44231a783670e2b9459"
+ },
+ {
+  "file": "Revolusi-Pertanian.html",
+  "line": 18,
+  "end": 18,
+  "name": "txt",
+  "args": "s, x, y, z=16, c=ivory, style='', align='left'",
+  "kind": "JS/TS",
+  "hash": "066b372e97f1b8d8a55705108583aef9b0cfc43ad5cc994cb72d15525a416a88"
+ },
+ {
+  "file": "Revolusi-Pertanian.html",
+  "line": 19,
+  "end": 19,
+  "name": "line",
+  "args": "x, y, X, Y, c, w=1",
+  "kind": "JS/TS",
+  "hash": "6fc5cfb4863cebab65885c099738d066dd423aebda2d5893be7398354d5c5d36"
+ },
+ {
+  "file": "Revolusi-Pertanian.html",
+  "line": 20,
+  "end": 20,
+  "name": "dot",
+  "args": "x, y, r, c",
+  "kind": "JS/TS",
+  "hash": "24f565ec91af5744b3f3d4fa2bfcef553cfdebfd654653041a9ca1db4e990611"
+ },
+ {
+  "file": "Revolusi-Pertanian.html",
+  "line": 21,
+  "end": 21,
+  "name": "glow",
+  "args": "x, y, r, c",
+  "kind": "JS/TS",
+  "hash": "dd3935a2027fe4c60905aedf2bd7fa1271b755e0c53e3234a5bf1a3e39bd1aa0"
+ },
+ {
+  "file": "Revolusi-Pertanian.html",
+  "line": 22,
+  "end": 22,
+  "name": "title",
+  "args": "a, b",
+  "kind": "JS/TS",
+  "hash": "7fe86100bf914525f7cac34d928a67a8030e62c4e3cd537f0717495ee5d1f756"
+ },
+ {
+  "file": "Revolusi-Pertanian.html",
+  "line": 23,
+  "end": 23,
+  "name": "rand",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "47ac34ca46c1163330cf7ad2fae8b56552dddd1b40641bad3e5dc4aa778ac7fb"
+ },
+ {
+  "file": "Revolusi-Pertanian.html",
+  "line": 24,
+  "end": 150,
+  "name": "init",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "b5aa3d431741ee08e67d0e76adfab179c22be8b0ae2a058cfbad1b547305eb13"
+ },
+ {
+  "file": "Revolusi-Pertanian.html",
+  "line": 28,
+  "end": 28,
+  "name": "center",
+  "args": "s, y, z, c=ivory, style=''",
+  "kind": "JS/TS",
+  "hash": "31c5d9d69c3c84af9822a3df12424aa8dba411a29d417318c4c1a47c99090f0f"
+ },
+ {
+  "file": "Revolusi-Pertanian.html",
+  "line": 29,
+  "end": 29,
+  "name": "label",
+  "args": "s, y=75",
+  "kind": "JS/TS",
+  "hash": "8a2e2a351a8b7852b7dfb48ba3a0d7fde6381e21f9762cd1e21ce84e3019f870"
+ },
+ {
+  "file": "Revolusi-Pertanian.html",
+  "line": 30,
+  "end": 30,
+  "name": "shade",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "95f8903eb982022e4376931802490c854e1a81e08c8ef3897aa5c1d853fd3166"
+ },
+ {
+  "file": "Revolusi-Pertanian.html",
+  "line": 32,
+  "end": 32,
+  "name": "mix",
+  "args": "a, b, p",
+  "kind": "JS/TS",
+  "hash": "e477f17969dda43129bbf29e76a3d1b060458da65eed068dc56026b036709d60"
+ },
+ {
+  "file": "Revolusi-Pertanian.html",
+  "line": 33,
+  "end": 33,
+  "name": "path",
+  "args": "d, c, w=2, fill=false",
+  "kind": "JS/TS",
+  "hash": "c18b159c9ae4cf572c4722d751d2cc2da7a148f351bc7c3a7465162ee8bf96b0"
+ },
+ {
+  "file": "Revolusi-Pertanian.html",
+  "line": 34,
+  "end": 34,
+  "name": "grain",
+  "args": "x, y, z, r, c",
+  "kind": "JS/TS",
+  "hash": "ea8daea58d8084caef804dd29657f56a08766928e666870e6637ee0f2c7e5b4c"
+ },
+ {
+  "file": "Revolusi-Pertanian.html",
+  "line": 35,
+  "end": 44,
+  "name": "stalk",
+  "args": "x, y, size, n, ripening, phase",
+  "kind": "JS/TS",
+  "hash": "43aefba9db16e24b2b7cc3b4b0aa03a42e1376b640614d152619a58ec01ec1a7"
+ },
+ {
+  "file": "Revolusi-Pertanian.html",
+  "line": 45,
+  "end": 49,
+  "name": "field",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "0466b584a225c2c1beb260f63669a147b7c405c5ec6c2e307e235782563350b6"
+ },
+ {
+  "file": "Revolusi-Pertanian.html",
+  "line": 50,
+  "end": 62,
+  "name": "forage",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "bd37e823e3868b543ee56ec06feb8f2b6200884d6b5d3aa9b4e300cc32dc93ad"
+ },
+ {
+  "file": "Revolusi-Pertanian.html",
+  "line": 63,
+  "end": 75,
+  "name": "plant",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "1a545ddee3c86a855d4418eee88ee2e2f3af3a07386347b46467886bf297653b"
+ },
+ {
+  "file": "Revolusi-Pertanian.html",
+  "line": 87,
+  "end": 87,
+  "name": "poly",
+  "args": "c, ...p",
+  "kind": "JS/TS",
+  "hash": "f85883281c5dd5448916fe2c51ad92a658403b9f4887d703c37ef85df2f779e2"
+ },
+ {
+  "file": "Revolusi-Pertanian.html",
+  "line": 88,
+  "end": 101,
+  "name": "dwelling",
+  "args": "{x,y,u,v,index}, a",
+  "kind": "JS/TS",
+  "hash": "a7a5a9c23490515989f98ce68df47ecfd77935636e38edc0fa7e23b6760b318f"
+ },
+ {
+  "file": "Revolusi-Pertanian.html",
+  "line": 102,
+  "end": 120,
+  "name": "village",
+  "args": "p",
+  "kind": "JS/TS",
+  "hash": "c876ef80d96e498b1067f2672010f3dbd28365828222cc1768292cf7aa43472b"
+ },
+ {
+  "file": "Revolusi-Pertanian.html",
+  "line": 121,
+  "end": 133,
+  "name": "population",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "6dbbb6e325cd4eaa89d824bb0c0a0725ccb9947f0f2243282934dc589f3168c7"
+ },
+ {
+  "file": "Revolusi-Pertanian.html",
+  "line": 134,
+  "end": 148,
+  "name": "draw",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "89dbae8315a2c19107a6697da3047603bfb3fba734b19082e025bfb42fc7f3af"
+ },
+ {
+  "file": "Revolusi-Pertanian.html",
+  "line": 151,
+  "end": 151,
+  "name": "mode",
+  "args": "m",
+  "kind": "JS/TS",
+  "hash": "5b9a8f3f45eb73fbf8fe2f98b8faf9d2c5133915b3f31354235950c24f34292a"
+ },
+ {
+  "file": "Revolusi-Pertanian.html",
+  "line": 153,
+  "end": 153,
+  "name": "seek",
+  "args": "x",
+  "kind": "JS/TS",
+  "hash": "3575724e96d7f934f5ad14873105b9789b2f8b277e00b29be6e168f6f7540219"
+ },
+ {
+  "file": "Revolusi-Pertanian.html",
+  "line": 154,
+  "end": 154,
+  "name": "tick",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "ec04eb21558d877b843ac5a7ef0b933a8483ec1e1d274f9ff91744d49c7231d6"
+ },
+ {
+  "file": "Revolusi-Pertanian.html",
+  "line": 155,
+  "end": 155,
+  "name": "start",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "8cba56ac3f257e94ded37f6d0cbd1d317b28d07e87f9f05373172153e27122f4"
+ },
+ {
+  "file": "Revolusi-Pertanian.html",
+  "line": 156,
+  "end": 156,
+  "name": "toggle",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "8270b2bbd4c4744a12d454b8911c4832e2dca7b6a1fe0db81a223889920cc175"
+ },
+ {
+  "file": "Revolusi-Pertanian.html",
+  "line": 158,
+  "end": 158,
+  "name": "wake",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "8a21283e6705b53a596d868ce905332c4d9931fcdca9382e4243be46d90090ba"
+ },
+ {
+  "file": "Turkana-Purba.html",
+  "line": 78,
+  "end": 78,
+  "name": "$",
+  "args": "s",
+  "kind": "JS/TS",
+  "hash": "1ddf37b5876ac3d505a3db6df1713c2a1324bc5301274d71b5316180aa825dce"
+ },
+ {
+  "file": "Turkana-Purba.html",
+  "line": 80,
+  "end": 80,
+  "name": "smooth",
+  "args": "a, b, x=t",
+  "kind": "JS/TS",
+  "hash": "cd2b8bca58acf583f10c20649bd9e2fda3ca3365b1df5733987c76adc8c9cb24"
+ },
+ {
+  "file": "Turkana-Purba.html",
+  "line": 81,
+  "end": 127,
+  "name": "init",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "f0434aa5e192b049fa81ee25192e8f0f0bba4b0f7c52ecf5fd825b1654cfc6f4"
+ },
+ {
+  "file": "Turkana-Purba.html",
+  "line": 84,
+  "end": 84,
+  "name": "shader",
+  "args": "type, str",
+  "kind": "JS/TS",
+  "hash": "65fa59536369bd9748529895cac95aff42cf59ab2dd71357bff082494dfaf489"
+ },
+ {
+  "file": "Turkana-Purba.html",
+  "line": 87,
+  "end": 87,
+  "name": "loc",
+  "args": "n",
+  "kind": "JS/TS",
+  "hash": "2b3342395cf3ef2ae8a5ca1a5ad83613fb8ebefec2d00bf145554918c9550607"
+ },
+ {
+  "file": "Turkana-Purba.html",
+  "line": 97,
+  "end": 97,
+  "name": "rnd",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "47ac34ca46c1163330cf7ad2fae8b56552dddd1b40641bad3e5dc4aa778ac7fb"
+ },
+ {
+  "file": "Turkana-Purba.html",
+  "line": 98,
+  "end": 116,
+  "name": "life",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "9e2a7fc740c0ab3bfebd8f74e186311ed74f63091094d7194028d123c97b1105"
+ },
+ {
+  "file": "Turkana-Purba.html",
+  "line": 117,
+  "end": 125,
+  "name": "draw",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "d7321e06c6077450e90e4e7ad4b6ec42ba60b66393bfac06e217a18550852fc6"
+ },
+ {
+  "file": "Turkana-Purba.html",
+  "line": 128,
+  "end": 128,
+  "name": "seek",
+  "args": "x",
+  "kind": "JS/TS",
+  "hash": "a159083877b844334b9e664db2bd7239f0f78c10ffdbb2d80e2a2050114794ae"
+ },
+ {
+  "file": "Turkana-Purba.html",
+  "line": 129,
+  "end": 129,
+  "name": "tick",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "a567902e6be7661b21905dfec0e9490538796643a3ae6e87be065fc6d5c22e5c"
+ },
+ {
+  "file": "Turkana-Purba.html",
+  "line": 130,
+  "end": 130,
+  "name": "start",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "2978e651206a8c34a218aee1bb9b1d4b967d04d6ab8bcae2b2f9451f50d6bbd5"
+ },
+ {
+  "file": "Turkana-Purba.html",
+  "line": 131,
+  "end": 131,
+  "name": "toggle",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "8270b2bbd4c4744a12d454b8911c4832e2dca7b6a1fe0db81a223889920cc175"
+ },
+ {
+  "file": "Turkana-Purba.html",
+  "line": 133,
+  "end": 133,
+  "name": "wake",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "8a21283e6705b53a596d868ce905332c4d9931fcdca9382e4243be46d90090ba"
+ },
+ {
+  "file": "geo-story/GeoStory-Demo.html",
+  "line": 18,
+  "end": 18,
+  "name": "icon",
+  "args": "k",
+  "kind": "JS/TS",
+  "hash": "dae5a0bd9261336d268279cbe768fd579767db271d8b8451ce537d4576da8a5e"
+ },
+ {
+  "file": "geo-story/GeoStory-Demo.html",
+  "line": 20,
+  "end": 20,
+  "name": "$",
+  "args": "id",
+  "kind": "JS/TS",
+  "hash": "e9c60052e571f76d0758a2ad448318e844a3beb0b71340231545d77cdea64474"
+ },
+ {
+  "file": "geo-story/GeoStory-Demo.html",
+  "line": 23,
+  "end": 23,
+  "name": "pad",
+  "args": "n",
+  "kind": "JS/TS",
+  "hash": "d2eeff017274dd6eb96fdef6201616072467b62358fdcecae76f5c56b601dd72"
+ },
+ {
+  "file": "geo-story/GeoStory-Demo.html",
+  "line": 25,
+  "end": 34,
+  "name": "update",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "72bcef0a717cd59f19a445257ccfb466abcaae8e574bf9f260f1810f53083062"
+ },
+ {
+  "file": "geo-story/GeoStory-Demo.html",
+  "line": 35,
+  "end": 48,
+  "name": "build",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "f111bacf08a786c1daa800002f424bbdcc43dea058bffc4e1ef6d37d9e15ee94"
+ },
+ {
+  "file": "geo-story/GeoStory-Demo.html",
+  "line": 49,
+  "end": 52,
+  "name": "highlight",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "4f9bad868348fafbf10bcc0d67f61e21b3430c3fd38fe91e2824004dbbd75212"
+ },
+ {
+  "file": "geo-story/GeoStory-Demo.html",
+  "line": 53,
+  "end": 53,
+  "name": "mode",
+  "args": "on",
+  "kind": "JS/TS",
+  "hash": "0e7e9a93da7caf8c837ab4685f5cb3dd8887c4f5b7fc837d110e7bb011ff6f4a"
+ },
+ {
+  "file": "geo-story/GeoStory-Demo.html",
+  "line": 54,
+  "end": 54,
+  "name": "start",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "fc60eeae355e68bc0e619c884749055cca3418b96f456bf3aae2aaed416bf2cc"
+ },
+ {
+  "file": "geo-story/GeoStory-Demo.html",
+  "line": 55,
+  "end": 61,
+  "name": "show",
+  "args": "i",
+  "kind": "JS/TS",
+  "hash": "dd08f823e812eb21172128cc236a83416e188208e7c0611e5c67a01f341ac2e1"
+ },
+ {
+  "file": "geo-story/GeoStory-Demo.html",
+  "line": 64,
+  "end": 64,
+  "name": "step",
+  "args": "d",
+  "kind": "JS/TS",
+  "hash": "8046d1858f20641bbe2ce4df2ad56d20603b090831e93993d85d1c20aa5a08b7"
+ },
+ {
+  "file": "geo-story/GeoStory-Demo.html",
+  "line": 71,
+  "end": 71,
+  "name": "tick",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "82c1338a63381ffdde7df0419b15b132ba31e1dd37e0b18ebb4236fc762a26e0"
+ },
+ {
+  "file": "geo-story/GeoStory-Demo.html",
+  "line": 73,
+  "end": 73,
+  "name": "popup",
+  "args": "title, content",
+  "kind": "JS/TS",
+  "hash": "3396637b3bacf22b07fcad45dbb52aca2af49025d545e5b81572805987511490"
+ },
+ {
+  "file": "historical-map-animation/Historical-Map-Demo.html",
+  "line": 32,
+  "end": 32,
+  "name": "icon",
+  "args": "k",
+  "kind": "JS/TS",
+  "hash": "dae5a0bd9261336d268279cbe768fd579767db271d8b8451ce537d4576da8a5e"
+ },
+ {
+  "file": "historical-map-animation/Historical-Map-Demo.html",
+  "line": 34,
+  "end": 34,
+  "name": "$",
+  "args": "id",
+  "kind": "JS/TS",
+  "hash": "e9c60052e571f76d0758a2ad448318e844a3beb0b71340231545d77cdea64474"
+ },
+ {
+  "file": "historical-map-animation/Historical-Map-Demo.html",
+  "line": 37,
+  "end": 37,
+  "name": "pad",
+  "args": "n",
+  "kind": "JS/TS",
+  "hash": "d2eeff017274dd6eb96fdef6201616072467b62358fdcecae76f5c56b601dd72"
+ },
+ {
+  "file": "historical-map-animation/Historical-Map-Demo.html",
+  "line": 39,
+  "end": 48,
+  "name": "update",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "72bcef0a717cd59f19a445257ccfb466abcaae8e574bf9f260f1810f53083062"
+ },
+ {
+  "file": "historical-map-animation/Historical-Map-Demo.html",
+  "line": 49,
+  "end": 62,
+  "name": "build",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "99bea99e280c8dfdd064dd3aa4a642613ab88539b2242ce37915be3999e72c82"
+ },
+ {
+  "file": "historical-map-animation/Historical-Map-Demo.html",
+  "line": 63,
+  "end": 66,
+  "name": "highlight",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "4f9bad868348fafbf10bcc0d67f61e21b3430c3fd38fe91e2824004dbbd75212"
+ },
+ {
+  "file": "historical-map-animation/Historical-Map-Demo.html",
+  "line": 67,
+  "end": 67,
+  "name": "mode",
+  "args": "on",
+  "kind": "JS/TS",
+  "hash": "0e7e9a93da7caf8c837ab4685f5cb3dd8887c4f5b7fc837d110e7bb011ff6f4a"
+ },
+ {
+  "file": "historical-map-animation/Historical-Map-Demo.html",
+  "line": 68,
+  "end": 68,
+  "name": "start",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "fc60eeae355e68bc0e619c884749055cca3418b96f456bf3aae2aaed416bf2cc"
+ },
+ {
+  "file": "historical-map-animation/Historical-Map-Demo.html",
+  "line": 69,
+  "end": 82,
+  "name": "show",
+  "args": "i",
+  "kind": "JS/TS",
+  "hash": "ec176861f534efb3a1b37dd2597f3d94b1c797df42d3cf3921b2788e4708c165"
+ },
+ {
+  "file": "historical-map-animation/Historical-Map-Demo.html",
+  "line": 85,
+  "end": 85,
+  "name": "step",
+  "args": "d",
+  "kind": "JS/TS",
+  "hash": "8046d1858f20641bbe2ce4df2ad56d20603b090831e93993d85d1c20aa5a08b7"
+ },
+ {
+  "file": "historical-map-animation/Historical-Map-Demo.html",
+  "line": 92,
+  "end": 92,
+  "name": "tick",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "82c1338a63381ffdde7df0419b15b132ba31e1dd37e0b18ebb4236fc762a26e0"
+ },
+ {
+  "file": "historical-map-animation/Historical-Map-Demo.html",
+  "line": 94,
+  "end": 94,
+  "name": "popup",
+  "args": "title, content",
+  "kind": "JS/TS",
+  "hash": "3396637b3bacf22b07fcad45dbb52aca2af49025d545e5b81572805987511490"
+ },
+ {
+  "file": "nalarka-documentary-style/Nalarka-Demo.html",
+  "line": 23,
+  "end": 23,
+  "name": "icon",
+  "args": "k",
+  "kind": "JS/TS",
+  "hash": "dae5a0bd9261336d268279cbe768fd579767db271d8b8451ce537d4576da8a5e"
+ },
+ {
+  "file": "nalarka-documentary-style/Nalarka-Demo.html",
+  "line": 25,
+  "end": 25,
+  "name": "$",
+  "args": "id",
+  "kind": "JS/TS",
+  "hash": "e9c60052e571f76d0758a2ad448318e844a3beb0b71340231545d77cdea64474"
+ },
+ {
+  "file": "nalarka-documentary-style/Nalarka-Demo.html",
+  "line": 28,
+  "end": 28,
+  "name": "pad",
+  "args": "n",
+  "kind": "JS/TS",
+  "hash": "d2eeff017274dd6eb96fdef6201616072467b62358fdcecae76f5c56b601dd72"
+ },
+ {
+  "file": "nalarka-documentary-style/Nalarka-Demo.html",
+  "line": 30,
+  "end": 39,
+  "name": "update",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "72bcef0a717cd59f19a445257ccfb466abcaae8e574bf9f260f1810f53083062"
+ },
+ {
+  "file": "nalarka-documentary-style/Nalarka-Demo.html",
+  "line": 40,
+  "end": 53,
+  "name": "build",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "a93d16aae2e9ac5141fe4c07240eb6089c80b1ff52b4edb7b02625b09570bb61"
+ },
+ {
+  "file": "nalarka-documentary-style/Nalarka-Demo.html",
+  "line": 54,
+  "end": 57,
+  "name": "highlight",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "4f9bad868348fafbf10bcc0d67f61e21b3430c3fd38fe91e2824004dbbd75212"
+ },
+ {
+  "file": "nalarka-documentary-style/Nalarka-Demo.html",
+  "line": 58,
+  "end": 58,
+  "name": "mode",
+  "args": "on",
+  "kind": "JS/TS",
+  "hash": "0e7e9a93da7caf8c837ab4685f5cb3dd8887c4f5b7fc837d110e7bb011ff6f4a"
+ },
+ {
+  "file": "nalarka-documentary-style/Nalarka-Demo.html",
+  "line": 59,
+  "end": 59,
+  "name": "start",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "fc60eeae355e68bc0e619c884749055cca3418b96f456bf3aae2aaed416bf2cc"
+ },
+ {
+  "file": "nalarka-documentary-style/Nalarka-Demo.html",
+  "line": 60,
+  "end": 67,
+  "name": "show",
+  "args": "i",
+  "kind": "JS/TS",
+  "hash": "3d3ca7df0a9bb08b604536c67f1ea82d41b0da1f08eed72fec329013a2af2e58"
+ },
+ {
+  "file": "nalarka-documentary-style/Nalarka-Demo.html",
+  "line": 70,
+  "end": 70,
+  "name": "step",
+  "args": "d",
+  "kind": "JS/TS",
+  "hash": "8046d1858f20641bbe2ce4df2ad56d20603b090831e93993d85d1c20aa5a08b7"
+ },
+ {
+  "file": "nalarka-documentary-style/Nalarka-Demo.html",
+  "line": 77,
+  "end": 77,
+  "name": "tick",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "82c1338a63381ffdde7df0419b15b132ba31e1dd37e0b18ebb4236fc762a26e0"
+ },
+ {
+  "file": "nalarka-documentary-style/Nalarka-Demo.html",
+  "line": 79,
+  "end": 79,
+  "name": "popup",
+  "args": "title, content",
+  "kind": "JS/TS",
+  "hash": "3396637b3bacf22b07fcad45dbb52aca2af49025d545e5b81572805987511490"
+ },
+ {
+  "file": "nalarka-documentary-style/Nalarka-Demo.html",
+  "line": 85,
+  "end": 85,
+  "name": "setSound",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "14835584600501661571c8ed85dff7d6f6ad2ec4d2e92089fff133e06a2850b6"
+ },
+ {
+  "file": "terekam-sejarah-studio/Terekam-Sejarah-Demo.html",
+  "line": 19,
+  "end": 19,
+  "name": "icon",
+  "args": "k",
+  "kind": "JS/TS",
+  "hash": "dae5a0bd9261336d268279cbe768fd579767db271d8b8451ce537d4576da8a5e"
+ },
+ {
+  "file": "terekam-sejarah-studio/Terekam-Sejarah-Demo.html",
+  "line": 21,
+  "end": 21,
+  "name": "$",
+  "args": "id",
+  "kind": "JS/TS",
+  "hash": "e9c60052e571f76d0758a2ad448318e844a3beb0b71340231545d77cdea64474"
+ },
+ {
+  "file": "terekam-sejarah-studio/Terekam-Sejarah-Demo.html",
+  "line": 24,
+  "end": 24,
+  "name": "pad",
+  "args": "n",
+  "kind": "JS/TS",
+  "hash": "d2eeff017274dd6eb96fdef6201616072467b62358fdcecae76f5c56b601dd72"
+ },
+ {
+  "file": "terekam-sejarah-studio/Terekam-Sejarah-Demo.html",
+  "line": 26,
+  "end": 35,
+  "name": "update",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "72bcef0a717cd59f19a445257ccfb466abcaae8e574bf9f260f1810f53083062"
+ },
+ {
+  "file": "terekam-sejarah-studio/Terekam-Sejarah-Demo.html",
+  "line": 36,
+  "end": 49,
+  "name": "build",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "f111bacf08a786c1daa800002f424bbdcc43dea058bffc4e1ef6d37d9e15ee94"
+ },
+ {
+  "file": "terekam-sejarah-studio/Terekam-Sejarah-Demo.html",
+  "line": 50,
+  "end": 53,
+  "name": "highlight",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "4f9bad868348fafbf10bcc0d67f61e21b3430c3fd38fe91e2824004dbbd75212"
+ },
+ {
+  "file": "terekam-sejarah-studio/Terekam-Sejarah-Demo.html",
+  "line": 54,
+  "end": 54,
+  "name": "mode",
+  "args": "on",
+  "kind": "JS/TS",
+  "hash": "0e7e9a93da7caf8c837ab4685f5cb3dd8887c4f5b7fc837d110e7bb011ff6f4a"
+ },
+ {
+  "file": "terekam-sejarah-studio/Terekam-Sejarah-Demo.html",
+  "line": 55,
+  "end": 55,
+  "name": "start",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "fc60eeae355e68bc0e619c884749055cca3418b96f456bf3aae2aaed416bf2cc"
+ },
+ {
+  "file": "terekam-sejarah-studio/Terekam-Sejarah-Demo.html",
+  "line": 56,
+  "end": 62,
+  "name": "show",
+  "args": "i",
+  "kind": "JS/TS",
+  "hash": "6e5f59776a98e89d582307783e67087ae8db75927551f5042a0c92b1242e301b"
+ },
+ {
+  "file": "terekam-sejarah-studio/Terekam-Sejarah-Demo.html",
+  "line": 65,
+  "end": 65,
+  "name": "step",
+  "args": "d",
+  "kind": "JS/TS",
+  "hash": "8046d1858f20641bbe2ce4df2ad56d20603b090831e93993d85d1c20aa5a08b7"
+ },
+ {
+  "file": "terekam-sejarah-studio/Terekam-Sejarah-Demo.html",
+  "line": 72,
+  "end": 72,
+  "name": "tick",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "82c1338a63381ffdde7df0419b15b132ba31e1dd37e0b18ebb4236fc762a26e0"
+ },
+ {
+  "file": "terekam-sejarah-studio/Terekam-Sejarah-Demo.html",
+  "line": 74,
+  "end": 74,
+  "name": "popup",
+  "args": "title, content",
+  "kind": "JS/TS",
+  "hash": "3396637b3bacf22b07fcad45dbb52aca2af49025d545e5b81572805987511490"
+ },
+ {
+  "file": "youtube-documentary-studio-v3.1/assets/depthshot.js",
+  "line": 77,
+  "end": 87,
+  "name": "dsLerpKeys",
+  "args": "keys, u",
+  "kind": "JS/TS",
+  "hash": "8be5190b3f2a40be06dd99487fbf575dad3069a7a6bd9d4780e13585069e53d6"
+ },
+ {
+  "file": "youtube-documentary-studio-v3.1/assets/depthshot.js",
+  "line": 89,
+  "end": 182,
+  "name": "depthShot",
+  "args": "opt",
+  "kind": "JS/TS",
+  "hash": "8231e2a10e8c9ae84748cf13158e553114b999be8905ec0ff335e4aabc9da986"
+ },
+ {
+  "file": "youtube-documentary-studio-v3.1/assets/depthshot.js",
+  "line": 94,
+  "end": 95,
+  "name": "mk",
+  "args": "type, src",
+  "kind": "JS/TS",
+  "hash": "d00949642cef1cee90736ddd64443f6f047438af8b9f11d6ab198cad587b7769"
+ },
+ {
+  "file": "youtube-documentary-studio-v3.1/assets/depthshot.js",
+  "line": 96,
+  "end": 97,
+  "name": "prog",
+  "args": "v, f",
+  "kind": "JS/TS",
+  "hash": "fa1ef74c0e413da2c36816485a4ef36fe971feefc2ce9523d4c7ee942c3a6749"
+ },
+ {
+  "file": "youtube-documentary-studio-v3.1/assets/depthshot.js",
+  "line": 101,
+  "end": 108,
+  "name": "tex",
+  "args": "img, mip",
+  "kind": "JS/TS",
+  "hash": "f4a7eee4089020993386368cc021b6d414bc6192095b79c29935cf31464618d7"
+ },
+ {
+  "file": "youtube-documentary-studio-v3.1/assets/depthshot.js",
+  "line": 109,
+  "end": 109,
+  "name": "el",
+  "args": "id",
+  "kind": "JS/TS",
+  "hash": "e0ff0eefd7ac025d9ead3989868fd9b213c5d7dc152245b455a20cd0dbec767b"
+ },
+ {
+  "file": "youtube-documentary-studio-v3.1/assets/depthshot.js",
+  "line": 114,
+  "end": 114,
+  "name": "U",
+  "args": "n",
+  "kind": "JS/TS",
+  "hash": "980f5e57e9f164edf80f7b10ce3dc9a33119fe2d673f1d20dad845c02762070d"
+ },
+ {
+  "file": "youtube-documentary-studio-v3.1/assets/depthshot.js",
+  "line": 114,
+  "end": 114,
+  "name": "US",
+  "args": "n",
+  "kind": "JS/TS",
+  "hash": "52fabfd55ea638bbaaa3664fb0a19018d4617169ae5aae58b6fde97a99842078"
+ },
+ {
+  "file": "youtube-documentary-studio-v3.1/assets/depthshot.js",
+  "line": 116,
+  "end": 122,
+  "name": "fwd",
+  "args": "c, x, y, d",
+  "kind": "JS/TS",
+  "hash": "89f76e7b81e56f84075adb6f049185decf64e2bedc94af3560bd4bacb8bd7fbf"
+ },
+ {
+  "file": "youtube-documentary-studio-v3.1/assets/depthshot.js",
+  "line": 123,
+  "end": 151,
+  "name": "drawAt",
+  "args": "tl_t",
+  "kind": "JS/TS",
+  "hash": "f2bf4c682d1e97a95744a633f09ec63027041cf18691f41e0b20d97bed1a720b"
+ },
+ {
+  "file": "youtube-documentary-studio-v3.1/assets/depthshot.js",
+  "line": 162,
+  "end": 175,
+  "name": "render",
+  "args": "t",
+  "kind": "JS/TS",
+  "hash": "60a735ac399a22b3aa28455937a90cc5309cd5dbb64c922a58502315f03594db"
+ },
+ {
+  "file": "youtube-documentary-studio-v3.1/assets/env3d.js",
+  "line": 8,
+  "end": 8,
+  "name": "rnd",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "43f5d86319e0e39810fa190675b605f6506f93a74e69c64c571f940aa6226a17"
+ },
+ {
+  "file": "youtube-documentary-studio-v3.1/assets/env3d.js",
+  "line": 8,
+  "end": 8,
+  "name": "seed",
+  "args": "v",
+  "kind": "JS/TS",
+  "hash": "6f95f41d1fe4e5f787879ca5e053572b7550e9ff011ce535182ada19535fb845"
+ },
+ {
+  "file": "youtube-documentary-studio-v3.1/assets/env3d.js",
+  "line": 9,
+  "end": 9,
+  "name": "hash",
+  "args": "x, y",
+  "kind": "JS/TS",
+  "hash": "1e9b2f8a36353c6ef2d5019dec5f466533d9a35f317c1fd8214117211427fe08"
+ },
+ {
+  "file": "youtube-documentary-studio-v3.1/assets/env3d.js",
+  "line": 10,
+  "end": 10,
+  "name": "vnoise",
+  "args": "x, y",
+  "kind": "JS/TS",
+  "hash": "2315260947acef8bf62aa680e32214101b4aa96d726e77596be3a13d41189ab0"
+ },
+ {
+  "file": "youtube-documentary-studio-v3.1/assets/env3d.js",
+  "line": 11,
+  "end": 11,
+  "name": "fbm",
+  "args": "x, y, o = 5",
+  "kind": "JS/TS",
+  "hash": "0ce60d187912951bc28a7f0f0521db51b2789a4a615934c8b6ceaeefcd313096"
+ },
+ {
+  "file": "youtube-documentary-studio-v3.1/assets/env3d.js",
+  "line": 12,
+  "end": 16,
+  "name": "canvasTex",
+  "args": "size, fn, repeat = [1, 1], srgb = true",
+  "kind": "JS/TS",
+  "hash": "57979309f149bb8cab52596b8b9620a9e17081a673adb2c70fbd298c82ef768c"
+ },
+ {
+  "file": "youtube-documentary-studio-v3.1/assets/env3d.js",
+  "line": 17,
+  "end": 17,
+  "name": "mix",
+  "args": "a, b, t",
+  "kind": "JS/TS",
+  "hash": "d5b2a3896dd9a498153db166c2bd0b5a6933c323581dd0357104b052079be51d"
+ },
+ {
+  "file": "youtube-documentary-studio-v3.1/assets/env3d.js",
+  "line": 17,
+  "end": 17,
+  "name": "hex",
+  "args": "h",
+  "kind": "JS/TS",
+  "hash": "545d904feacbb4f0ad97e9608723c313abd59a5b01b7bc68634f08e260fdba7e"
+ },
+ {
+  "file": "youtube-documentary-studio-v3.1/assets/env3d.js",
+  "line": 35,
+  "end": 40,
+  "name": "M",
+  "args": "kind, color, opt = {}",
+  "kind": "JS/TS",
+  "hash": "7ef4f5490db07dd67b0bfaad93bc2aab3fae96a4479f29566ba01de5df9633be"
+ },
+ {
+  "file": "youtube-documentary-studio-v3.1/assets/env3d.js",
+  "line": 41,
+  "end": 41,
+  "name": "plain",
+  "args": "color, o = {}",
+  "kind": "JS/TS",
+  "hash": "d3036571e27a770a31992942cf7dbf8852c7640a0717955024eec4bf5bbd7d41"
+ },
+ {
+  "file": "youtube-documentary-studio-v3.1/assets/env3d.js",
+  "line": 42,
+  "end": 42,
+  "name": "GOLD",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "1d3810e37676495eb8982042c9f5d4e2d2e3fc16354cb808c41561f62758fd8f"
+ },
+ {
+  "file": "youtube-documentary-studio-v3.1/assets/env3d.js",
+  "line": 42,
+  "end": 42,
+  "name": "IRON",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "576b9036e4f2d00b71ad71df9a5eaf31b8237e0b7bb2b7b2974fdce2a423fe3b"
+ },
+ {
+  "file": "youtube-documentary-studio-v3.1/assets/env3d.js",
+  "line": 44,
+  "end": 44,
+  "name": "mesh",
+  "args": "geo, mat, pos = [0, 0, 0], rot = [0, 0, 0], cast = true, recv = true",
+  "kind": "JS/TS",
+  "hash": "8eb193be925c6fbba91afc368c781ba0350060a2449a0ecb3cc773ece379ca39"
+ },
+ {
+  "file": "youtube-documentary-studio-v3.1/assets/env3d.js",
+  "line": 45,
+  "end": 45,
+  "name": "rbox",
+  "args": "w, h, d, mat, pos, rot, r = .02",
+  "kind": "JS/TS",
+  "hash": "d19e552e25c5ebf836ac5d1db618edf81a9718ab98916a7519614f7352465b1b"
+ },
+ {
+  "file": "youtube-documentary-studio-v3.1/assets/env3d.js",
+  "line": 46,
+  "end": 46,
+  "name": "box",
+  "args": "w, h, d, mat, pos, rot",
+  "kind": "JS/TS",
+  "hash": "c6ba538630cc28123c899df2bb89112b338d4fb60b9b01a8f35659078c601acd"
+ },
+ {
+  "file": "youtube-documentary-studio-v3.1/assets/env3d.js",
+  "line": 47,
+  "end": 47,
+  "name": "cyl",
+  "args": "rt, rb, h, mat, pos, seg = 24, rot",
+  "kind": "JS/TS",
+  "hash": "ea0daf9b3a57ebb8a308de3cb2283623336f627f7bccb0ea64bdfd3f26d65250"
+ },
+ {
+  "file": "youtube-documentary-studio-v3.1/assets/env3d.js",
+  "line": 48,
+  "end": 48,
+  "name": "group",
+  "args": "...children",
+  "kind": "JS/TS",
+  "hash": "f9ec0794b58a57fe280bf65077971b1a25d06ca2c5ce9f133d29d25b9edb0423"
+ },
+ {
+  "file": "youtube-documentary-studio-v3.1/assets/env3d.js",
+  "line": 49,
+  "end": 52,
+  "name": "fakeAO",
+  "args": "w, d, pos, op = .5, rot = 0",
+  "kind": "JS/TS",
+  "hash": "b6c9fa7c5532767fef5fce5d2444474ebf0f72099ef448672bc977a4169dbdb3"
+ },
+ {
+  "file": "youtube-documentary-studio-v3.1/assets/env3d.js",
+  "line": 54,
+  "end": 66,
+  "name": "viewTexture",
+  "args": "kind, w = 1024, h = 640",
+  "kind": "JS/TS",
+  "hash": "314a25119e97cf177a5c5cc2a09a2e14c5619589a08570a611f900261b5ed520"
+ },
+ {
+  "file": "youtube-documentary-studio-v3.1/assets/env3d.js",
+  "line": 58,
+  "end": 58,
+  "name": "layer",
+  "args": "col, base, amp, f, haze",
+  "kind": "JS/TS",
+  "hash": "9dbf32299251738c603120d0f3d17b6c11540ef13bf1bd6cc11b6421e42611a6"
+ },
+ {
+  "file": "youtube-documentary-studio-v3.1/assets/env3d.js",
+  "line": 99,
+  "end": 117,
+  "name": "buildRoom",
+  "args": "S, spec",
+  "kind": "JS/TS",
+  "hash": "528f3440061d014cdfdb8405f37f66cd4bf99e8f9382a6eabd1e0b24385a2756"
+ },
+ {
+  "file": "youtube-documentary-studio-v3.1/assets/env3d.js",
+  "line": 107,
+  "end": 109,
+  "name": "wallGeo",
+  "args": "len, holes",
+  "kind": "JS/TS",
+  "hash": "40312db944aa25bd314e3805700c9460c7bbe382bce08994901b854f00341428"
+ },
+ {
+  "file": "youtube-documentary-studio-v3.1/assets/env3d.js",
+  "line": 119,
+  "end": 119,
+  "name": "sunLight",
+  "args": "S, o",
+  "kind": "JS/TS",
+  "hash": "3c654b1830905669a4b9cfb63ca17936c44d7b36cb4e2b7c16f75225dd4e39b3"
+ },
+ {
+  "file": "youtube-documentary-studio-v3.1/assets/env3d.js",
+  "line": 120,
+  "end": 123,
+  "name": "skyDome",
+  "args": "S, kind",
+  "kind": "JS/TS",
+  "hash": "b5fe03e190600ae8a2cc72053321a8657b2641517fce6b6bbaabeb7745001e88"
+ },
+ {
+  "file": "youtube-documentary-studio-v3.1/assets/env3d.js",
+  "line": 124,
+  "end": 124,
+  "name": "heightAt",
+  "args": "o, x, z",
+  "kind": "JS/TS",
+  "hash": "71cebdc8a5ea01c0a4dacd4c32229a0e780c20d280c58e735a8e45bb171a32a4"
+ },
+ {
+  "file": "youtube-documentary-studio-v3.1/assets/env3d.js",
+  "line": 125,
+  "end": 126,
+  "name": "buildTerrain",
+  "args": "S, o",
+  "kind": "JS/TS",
+  "hash": "f06f81a3b6830bed46d62cdf32eebdb4a28591a937689003215dd98b6dcccef6"
+ },
+ {
+  "file": "youtube-documentary-studio-v3.1/assets/env3d.js",
+  "line": 127,
+  "end": 127,
+  "name": "smooth",
+  "args": "a, b, x",
+  "kind": "JS/TS",
+  "hash": "bbfd7fb64b8365b008e7f9a5571902bdebe510af0939a7a284510d60dac4566a"
+ },
+ {
+  "file": "youtube-documentary-studio-v3.1/assets/env3d.js",
+  "line": 127,
+  "end": 127,
+  "name": "lerpClamp",
+  "args": "a, b, t",
+  "kind": "JS/TS",
+  "hash": "4e7623c6fbec48327760f23f7143d61655d517f802422a9863d14ea07689e5a8"
+ },
+ {
+  "file": "youtube-documentary-studio-v3.1/assets/env3d.js",
+  "line": 128,
+  "end": 129,
+  "name": "water",
+  "args": "S, o",
+  "kind": "JS/TS",
+  "hash": "1ee13a79f96072df1bbc217811f51040a6d33d6fa1fadee7639536400644f201"
+ },
+ {
+  "file": "youtube-documentary-studio-v3.1/assets/env3d.js",
+  "line": 151,
+  "end": 151,
+  "name": "addProps",
+  "args": "S, list, kit",
+  "kind": "JS/TS",
+  "hash": "8df4fff3cbd48c723f2bf2186e450481a2440933f48beb2adf029dca56e9e68a"
+ },
+ {
+  "file": "youtube-documentary-studio-v3/assets/depthshot.js",
+  "line": 77,
+  "end": 87,
+  "name": "dsLerpKeys",
+  "args": "keys, u",
+  "kind": "JS/TS",
+  "hash": "8be5190b3f2a40be06dd99487fbf575dad3069a7a6bd9d4780e13585069e53d6"
+ },
+ {
+  "file": "youtube-documentary-studio-v3/assets/depthshot.js",
+  "line": 89,
+  "end": 182,
+  "name": "depthShot",
+  "args": "opt",
+  "kind": "JS/TS",
+  "hash": "8231e2a10e8c9ae84748cf13158e553114b999be8905ec0ff335e4aabc9da986"
+ },
+ {
+  "file": "youtube-documentary-studio-v3/assets/depthshot.js",
+  "line": 94,
+  "end": 95,
+  "name": "mk",
+  "args": "type, src",
+  "kind": "JS/TS",
+  "hash": "d00949642cef1cee90736ddd64443f6f047438af8b9f11d6ab198cad587b7769"
+ },
+ {
+  "file": "youtube-documentary-studio-v3/assets/depthshot.js",
+  "line": 96,
+  "end": 97,
+  "name": "prog",
+  "args": "v, f",
+  "kind": "JS/TS",
+  "hash": "fa1ef74c0e413da2c36816485a4ef36fe971feefc2ce9523d4c7ee942c3a6749"
+ },
+ {
+  "file": "youtube-documentary-studio-v3/assets/depthshot.js",
+  "line": 101,
+  "end": 108,
+  "name": "tex",
+  "args": "img, mip",
+  "kind": "JS/TS",
+  "hash": "f4a7eee4089020993386368cc021b6d414bc6192095b79c29935cf31464618d7"
+ },
+ {
+  "file": "youtube-documentary-studio-v3/assets/depthshot.js",
+  "line": 109,
+  "end": 109,
+  "name": "el",
+  "args": "id",
+  "kind": "JS/TS",
+  "hash": "e0ff0eefd7ac025d9ead3989868fd9b213c5d7dc152245b455a20cd0dbec767b"
+ },
+ {
+  "file": "youtube-documentary-studio-v3/assets/depthshot.js",
+  "line": 114,
+  "end": 114,
+  "name": "U",
+  "args": "n",
+  "kind": "JS/TS",
+  "hash": "980f5e57e9f164edf80f7b10ce3dc9a33119fe2d673f1d20dad845c02762070d"
+ },
+ {
+  "file": "youtube-documentary-studio-v3/assets/depthshot.js",
+  "line": 114,
+  "end": 114,
+  "name": "US",
+  "args": "n",
+  "kind": "JS/TS",
+  "hash": "52fabfd55ea638bbaaa3664fb0a19018d4617169ae5aae58b6fde97a99842078"
+ },
+ {
+  "file": "youtube-documentary-studio-v3/assets/depthshot.js",
+  "line": 116,
+  "end": 122,
+  "name": "fwd",
+  "args": "c, x, y, d",
+  "kind": "JS/TS",
+  "hash": "89f76e7b81e56f84075adb6f049185decf64e2bedc94af3560bd4bacb8bd7fbf"
+ },
+ {
+  "file": "youtube-documentary-studio-v3/assets/depthshot.js",
+  "line": 123,
+  "end": 151,
+  "name": "drawAt",
+  "args": "tl_t",
+  "kind": "JS/TS",
+  "hash": "f2bf4c682d1e97a95744a633f09ec63027041cf18691f41e0b20d97bed1a720b"
+ },
+ {
+  "file": "youtube-documentary-studio-v3/assets/depthshot.js",
+  "line": 162,
+  "end": 175,
+  "name": "render",
+  "args": "t",
+  "kind": "JS/TS",
+  "hash": "60a735ac399a22b3aa28455937a90cc5309cd5dbb64c922a58502315f03594db"
+ },
+ {
+  "file": "youtube-documentary-studio-v3/assets/env3d.js",
+  "line": 8,
+  "end": 8,
+  "name": "rnd",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "43f5d86319e0e39810fa190675b605f6506f93a74e69c64c571f940aa6226a17"
+ },
+ {
+  "file": "youtube-documentary-studio-v3/assets/env3d.js",
+  "line": 8,
+  "end": 8,
+  "name": "seed",
+  "args": "v",
+  "kind": "JS/TS",
+  "hash": "6f95f41d1fe4e5f787879ca5e053572b7550e9ff011ce535182ada19535fb845"
+ },
+ {
+  "file": "youtube-documentary-studio-v3/assets/env3d.js",
+  "line": 9,
+  "end": 9,
+  "name": "hash",
+  "args": "x, y",
+  "kind": "JS/TS",
+  "hash": "1e9b2f8a36353c6ef2d5019dec5f466533d9a35f317c1fd8214117211427fe08"
+ },
+ {
+  "file": "youtube-documentary-studio-v3/assets/env3d.js",
+  "line": 10,
+  "end": 10,
+  "name": "vnoise",
+  "args": "x, y",
+  "kind": "JS/TS",
+  "hash": "2315260947acef8bf62aa680e32214101b4aa96d726e77596be3a13d41189ab0"
+ },
+ {
+  "file": "youtube-documentary-studio-v3/assets/env3d.js",
+  "line": 11,
+  "end": 11,
+  "name": "fbm",
+  "args": "x, y, o = 5",
+  "kind": "JS/TS",
+  "hash": "0ce60d187912951bc28a7f0f0521db51b2789a4a615934c8b6ceaeefcd313096"
+ },
+ {
+  "file": "youtube-documentary-studio-v3/assets/env3d.js",
+  "line": 12,
+  "end": 16,
+  "name": "canvasTex",
+  "args": "size, fn, repeat = [1, 1], srgb = true",
+  "kind": "JS/TS",
+  "hash": "57979309f149bb8cab52596b8b9620a9e17081a673adb2c70fbd298c82ef768c"
+ },
+ {
+  "file": "youtube-documentary-studio-v3/assets/env3d.js",
+  "line": 17,
+  "end": 17,
+  "name": "mix",
+  "args": "a, b, t",
+  "kind": "JS/TS",
+  "hash": "d5b2a3896dd9a498153db166c2bd0b5a6933c323581dd0357104b052079be51d"
+ },
+ {
+  "file": "youtube-documentary-studio-v3/assets/env3d.js",
+  "line": 17,
+  "end": 17,
+  "name": "hex",
+  "args": "h",
+  "kind": "JS/TS",
+  "hash": "545d904feacbb4f0ad97e9608723c313abd59a5b01b7bc68634f08e260fdba7e"
+ },
+ {
+  "file": "youtube-documentary-studio-v3/assets/env3d.js",
+  "line": 35,
+  "end": 40,
+  "name": "M",
+  "args": "kind, color, opt = {}",
+  "kind": "JS/TS",
+  "hash": "7ef4f5490db07dd67b0bfaad93bc2aab3fae96a4479f29566ba01de5df9633be"
+ },
+ {
+  "file": "youtube-documentary-studio-v3/assets/env3d.js",
+  "line": 41,
+  "end": 41,
+  "name": "plain",
+  "args": "color, o = {}",
+  "kind": "JS/TS",
+  "hash": "d3036571e27a770a31992942cf7dbf8852c7640a0717955024eec4bf5bbd7d41"
+ },
+ {
+  "file": "youtube-documentary-studio-v3/assets/env3d.js",
+  "line": 42,
+  "end": 42,
+  "name": "GOLD",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "1d3810e37676495eb8982042c9f5d4e2d2e3fc16354cb808c41561f62758fd8f"
+ },
+ {
+  "file": "youtube-documentary-studio-v3/assets/env3d.js",
+  "line": 42,
+  "end": 42,
+  "name": "IRON",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "576b9036e4f2d00b71ad71df9a5eaf31b8237e0b7bb2b7b2974fdce2a423fe3b"
+ },
+ {
+  "file": "youtube-documentary-studio-v3/assets/env3d.js",
+  "line": 44,
+  "end": 44,
+  "name": "mesh",
+  "args": "geo, mat, pos = [0, 0, 0], rot = [0, 0, 0], cast = true, recv = true",
+  "kind": "JS/TS",
+  "hash": "8eb193be925c6fbba91afc368c781ba0350060a2449a0ecb3cc773ece379ca39"
+ },
+ {
+  "file": "youtube-documentary-studio-v3/assets/env3d.js",
+  "line": 45,
+  "end": 45,
+  "name": "rbox",
+  "args": "w, h, d, mat, pos, rot, r = .02",
+  "kind": "JS/TS",
+  "hash": "d19e552e25c5ebf836ac5d1db618edf81a9718ab98916a7519614f7352465b1b"
+ },
+ {
+  "file": "youtube-documentary-studio-v3/assets/env3d.js",
+  "line": 46,
+  "end": 46,
+  "name": "box",
+  "args": "w, h, d, mat, pos, rot",
+  "kind": "JS/TS",
+  "hash": "c6ba538630cc28123c899df2bb89112b338d4fb60b9b01a8f35659078c601acd"
+ },
+ {
+  "file": "youtube-documentary-studio-v3/assets/env3d.js",
+  "line": 47,
+  "end": 47,
+  "name": "cyl",
+  "args": "rt, rb, h, mat, pos, seg = 24, rot",
+  "kind": "JS/TS",
+  "hash": "ea0daf9b3a57ebb8a308de3cb2283623336f627f7bccb0ea64bdfd3f26d65250"
+ },
+ {
+  "file": "youtube-documentary-studio-v3/assets/env3d.js",
+  "line": 48,
+  "end": 48,
+  "name": "group",
+  "args": "...children",
+  "kind": "JS/TS",
+  "hash": "f9ec0794b58a57fe280bf65077971b1a25d06ca2c5ce9f133d29d25b9edb0423"
+ },
+ {
+  "file": "youtube-documentary-studio-v3/assets/env3d.js",
+  "line": 49,
+  "end": 52,
+  "name": "fakeAO",
+  "args": "w, d, pos, op = .5, rot = 0",
+  "kind": "JS/TS",
+  "hash": "b6c9fa7c5532767fef5fce5d2444474ebf0f72099ef448672bc977a4169dbdb3"
+ },
+ {
+  "file": "youtube-documentary-studio-v3/assets/env3d.js",
+  "line": 54,
+  "end": 66,
+  "name": "viewTexture",
+  "args": "kind, w = 1024, h = 640",
+  "kind": "JS/TS",
+  "hash": "314a25119e97cf177a5c5cc2a09a2e14c5619589a08570a611f900261b5ed520"
+ },
+ {
+  "file": "youtube-documentary-studio-v3/assets/env3d.js",
+  "line": 58,
+  "end": 58,
+  "name": "layer",
+  "args": "col, base, amp, f, haze",
+  "kind": "JS/TS",
+  "hash": "9dbf32299251738c603120d0f3d17b6c11540ef13bf1bd6cc11b6421e42611a6"
+ },
+ {
+  "file": "youtube-documentary-studio-v3/assets/env3d.js",
+  "line": 99,
+  "end": 117,
+  "name": "buildRoom",
+  "args": "S, spec",
+  "kind": "JS/TS",
+  "hash": "528f3440061d014cdfdb8405f37f66cd4bf99e8f9382a6eabd1e0b24385a2756"
+ },
+ {
+  "file": "youtube-documentary-studio-v3/assets/env3d.js",
+  "line": 107,
+  "end": 109,
+  "name": "wallGeo",
+  "args": "len, holes",
+  "kind": "JS/TS",
+  "hash": "40312db944aa25bd314e3805700c9460c7bbe382bce08994901b854f00341428"
+ },
+ {
+  "file": "youtube-documentary-studio-v3/assets/env3d.js",
+  "line": 119,
+  "end": 119,
+  "name": "sunLight",
+  "args": "S, o",
+  "kind": "JS/TS",
+  "hash": "3c654b1830905669a4b9cfb63ca17936c44d7b36cb4e2b7c16f75225dd4e39b3"
+ },
+ {
+  "file": "youtube-documentary-studio-v3/assets/env3d.js",
+  "line": 120,
+  "end": 123,
+  "name": "skyDome",
+  "args": "S, kind",
+  "kind": "JS/TS",
+  "hash": "b5fe03e190600ae8a2cc72053321a8657b2641517fce6b6bbaabeb7745001e88"
+ },
+ {
+  "file": "youtube-documentary-studio-v3/assets/env3d.js",
+  "line": 124,
+  "end": 124,
+  "name": "heightAt",
+  "args": "o, x, z",
+  "kind": "JS/TS",
+  "hash": "71cebdc8a5ea01c0a4dacd4c32229a0e780c20d280c58e735a8e45bb171a32a4"
+ },
+ {
+  "file": "youtube-documentary-studio-v3/assets/env3d.js",
+  "line": 125,
+  "end": 126,
+  "name": "buildTerrain",
+  "args": "S, o",
+  "kind": "JS/TS",
+  "hash": "f06f81a3b6830bed46d62cdf32eebdb4a28591a937689003215dd98b6dcccef6"
+ },
+ {
+  "file": "youtube-documentary-studio-v3/assets/env3d.js",
+  "line": 127,
+  "end": 127,
+  "name": "smooth",
+  "args": "a, b, x",
+  "kind": "JS/TS",
+  "hash": "bbfd7fb64b8365b008e7f9a5571902bdebe510af0939a7a284510d60dac4566a"
+ },
+ {
+  "file": "youtube-documentary-studio-v3/assets/env3d.js",
+  "line": 127,
+  "end": 127,
+  "name": "lerpClamp",
+  "args": "a, b, t",
+  "kind": "JS/TS",
+  "hash": "4e7623c6fbec48327760f23f7143d61655d517f802422a9863d14ea07689e5a8"
+ },
+ {
+  "file": "youtube-documentary-studio-v3/assets/env3d.js",
+  "line": 128,
+  "end": 129,
+  "name": "water",
+  "args": "S, o",
+  "kind": "JS/TS",
+  "hash": "1ee13a79f96072df1bbc217811f51040a6d33d6fa1fadee7639536400644f201"
+ },
+ {
+  "file": "youtube-documentary-studio-v3/assets/env3d.js",
+  "line": 151,
+  "end": 151,
+  "name": "addProps",
+  "args": "S, list, kit",
+  "kind": "JS/TS",
+  "hash": "8df4fff3cbd48c723f2bf2186e450481a2440933f48beb2adf029dca56e9e68a"
+ },
+ {
+  "file": "youtube-documentary-studio-v2/assets/depthshot.js",
+  "line": 77,
+  "end": 87,
+  "name": "dsLerpKeys",
+  "args": "keys, u",
+  "kind": "JS/TS",
+  "hash": "8be5190b3f2a40be06dd99487fbf575dad3069a7a6bd9d4780e13585069e53d6"
+ },
+ {
+  "file": "youtube-documentary-studio-v2/assets/depthshot.js",
+  "line": 89,
+  "end": 182,
+  "name": "depthShot",
+  "args": "opt",
+  "kind": "JS/TS",
+  "hash": "8231e2a10e8c9ae84748cf13158e553114b999be8905ec0ff335e4aabc9da986"
+ },
+ {
+  "file": "youtube-documentary-studio-v2/assets/depthshot.js",
+  "line": 94,
+  "end": 95,
+  "name": "mk",
+  "args": "type, src",
+  "kind": "JS/TS",
+  "hash": "d00949642cef1cee90736ddd64443f6f047438af8b9f11d6ab198cad587b7769"
+ },
+ {
+  "file": "youtube-documentary-studio-v2/assets/depthshot.js",
+  "line": 96,
+  "end": 97,
+  "name": "prog",
+  "args": "v, f",
+  "kind": "JS/TS",
+  "hash": "fa1ef74c0e413da2c36816485a4ef36fe971feefc2ce9523d4c7ee942c3a6749"
+ },
+ {
+  "file": "youtube-documentary-studio-v2/assets/depthshot.js",
+  "line": 101,
+  "end": 108,
+  "name": "tex",
+  "args": "img, mip",
+  "kind": "JS/TS",
+  "hash": "f4a7eee4089020993386368cc021b6d414bc6192095b79c29935cf31464618d7"
+ },
+ {
+  "file": "youtube-documentary-studio-v2/assets/depthshot.js",
+  "line": 109,
+  "end": 109,
+  "name": "el",
+  "args": "id",
+  "kind": "JS/TS",
+  "hash": "e0ff0eefd7ac025d9ead3989868fd9b213c5d7dc152245b455a20cd0dbec767b"
+ },
+ {
+  "file": "youtube-documentary-studio-v2/assets/depthshot.js",
+  "line": 114,
+  "end": 114,
+  "name": "U",
+  "args": "n",
+  "kind": "JS/TS",
+  "hash": "980f5e57e9f164edf80f7b10ce3dc9a33119fe2d673f1d20dad845c02762070d"
+ },
+ {
+  "file": "youtube-documentary-studio-v2/assets/depthshot.js",
+  "line": 114,
+  "end": 114,
+  "name": "US",
+  "args": "n",
+  "kind": "JS/TS",
+  "hash": "52fabfd55ea638bbaaa3664fb0a19018d4617169ae5aae58b6fde97a99842078"
+ },
+ {
+  "file": "youtube-documentary-studio-v2/assets/depthshot.js",
+  "line": 116,
+  "end": 122,
+  "name": "fwd",
+  "args": "c, x, y, d",
+  "kind": "JS/TS",
+  "hash": "89f76e7b81e56f84075adb6f049185decf64e2bedc94af3560bd4bacb8bd7fbf"
+ },
+ {
+  "file": "youtube-documentary-studio-v2/assets/depthshot.js",
+  "line": 123,
+  "end": 151,
+  "name": "drawAt",
+  "args": "tl_t",
+  "kind": "JS/TS",
+  "hash": "f2bf4c682d1e97a95744a633f09ec63027041cf18691f41e0b20d97bed1a720b"
+ },
+ {
+  "file": "youtube-documentary-studio-v2/assets/depthshot.js",
+  "line": 162,
+  "end": 175,
+  "name": "render",
+  "args": "t",
+  "kind": "JS/TS",
+  "hash": "60a735ac399a22b3aa28455937a90cc5309cd5dbb64c922a58502315f03594db"
+ },
+ {
+  "file": "youtube-documentary-studio-v2/assets/env3d.js",
+  "line": 8,
+  "end": 8,
+  "name": "rnd",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "43f5d86319e0e39810fa190675b605f6506f93a74e69c64c571f940aa6226a17"
+ },
+ {
+  "file": "youtube-documentary-studio-v2/assets/env3d.js",
+  "line": 8,
+  "end": 8,
+  "name": "seed",
+  "args": "v",
+  "kind": "JS/TS",
+  "hash": "6f95f41d1fe4e5f787879ca5e053572b7550e9ff011ce535182ada19535fb845"
+ },
+ {
+  "file": "youtube-documentary-studio-v2/assets/env3d.js",
+  "line": 9,
+  "end": 9,
+  "name": "hash",
+  "args": "x, y",
+  "kind": "JS/TS",
+  "hash": "1e9b2f8a36353c6ef2d5019dec5f466533d9a35f317c1fd8214117211427fe08"
+ },
+ {
+  "file": "youtube-documentary-studio-v2/assets/env3d.js",
+  "line": 10,
+  "end": 10,
+  "name": "vnoise",
+  "args": "x, y",
+  "kind": "JS/TS",
+  "hash": "2315260947acef8bf62aa680e32214101b4aa96d726e77596be3a13d41189ab0"
+ },
+ {
+  "file": "youtube-documentary-studio-v2/assets/env3d.js",
+  "line": 11,
+  "end": 11,
+  "name": "fbm",
+  "args": "x, y, o = 5",
+  "kind": "JS/TS",
+  "hash": "0ce60d187912951bc28a7f0f0521db51b2789a4a615934c8b6ceaeefcd313096"
+ },
+ {
+  "file": "youtube-documentary-studio-v2/assets/env3d.js",
+  "line": 12,
+  "end": 16,
+  "name": "canvasTex",
+  "args": "size, fn, repeat = [1, 1], srgb = true",
+  "kind": "JS/TS",
+  "hash": "57979309f149bb8cab52596b8b9620a9e17081a673adb2c70fbd298c82ef768c"
+ },
+ {
+  "file": "youtube-documentary-studio-v2/assets/env3d.js",
+  "line": 17,
+  "end": 17,
+  "name": "mix",
+  "args": "a, b, t",
+  "kind": "JS/TS",
+  "hash": "d5b2a3896dd9a498153db166c2bd0b5a6933c323581dd0357104b052079be51d"
+ },
+ {
+  "file": "youtube-documentary-studio-v2/assets/env3d.js",
+  "line": 17,
+  "end": 17,
+  "name": "hex",
+  "args": "h",
+  "kind": "JS/TS",
+  "hash": "545d904feacbb4f0ad97e9608723c313abd59a5b01b7bc68634f08e260fdba7e"
+ },
+ {
+  "file": "youtube-documentary-studio-v2/assets/env3d.js",
+  "line": 35,
+  "end": 40,
+  "name": "M",
+  "args": "kind, color, opt = {}",
+  "kind": "JS/TS",
+  "hash": "7ef4f5490db07dd67b0bfaad93bc2aab3fae96a4479f29566ba01de5df9633be"
+ },
+ {
+  "file": "youtube-documentary-studio-v2/assets/env3d.js",
+  "line": 41,
+  "end": 41,
+  "name": "plain",
+  "args": "color, o = {}",
+  "kind": "JS/TS",
+  "hash": "d3036571e27a770a31992942cf7dbf8852c7640a0717955024eec4bf5bbd7d41"
+ },
+ {
+  "file": "youtube-documentary-studio-v2/assets/env3d.js",
+  "line": 42,
+  "end": 42,
+  "name": "GOLD",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "1d3810e37676495eb8982042c9f5d4e2d2e3fc16354cb808c41561f62758fd8f"
+ },
+ {
+  "file": "youtube-documentary-studio-v2/assets/env3d.js",
+  "line": 42,
+  "end": 42,
+  "name": "IRON",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "576b9036e4f2d00b71ad71df9a5eaf31b8237e0b7bb2b7b2974fdce2a423fe3b"
+ },
+ {
+  "file": "youtube-documentary-studio-v2/assets/env3d.js",
+  "line": 44,
+  "end": 44,
+  "name": "mesh",
+  "args": "geo, mat, pos = [0, 0, 0], rot = [0, 0, 0], cast = true, recv = true",
+  "kind": "JS/TS",
+  "hash": "8eb193be925c6fbba91afc368c781ba0350060a2449a0ecb3cc773ece379ca39"
+ },
+ {
+  "file": "youtube-documentary-studio-v2/assets/env3d.js",
+  "line": 45,
+  "end": 45,
+  "name": "rbox",
+  "args": "w, h, d, mat, pos, rot, r = .02",
+  "kind": "JS/TS",
+  "hash": "d19e552e25c5ebf836ac5d1db618edf81a9718ab98916a7519614f7352465b1b"
+ },
+ {
+  "file": "youtube-documentary-studio-v2/assets/env3d.js",
+  "line": 46,
+  "end": 46,
+  "name": "box",
+  "args": "w, h, d, mat, pos, rot",
+  "kind": "JS/TS",
+  "hash": "c6ba538630cc28123c899df2bb89112b338d4fb60b9b01a8f35659078c601acd"
+ },
+ {
+  "file": "youtube-documentary-studio-v2/assets/env3d.js",
+  "line": 47,
+  "end": 47,
+  "name": "cyl",
+  "args": "rt, rb, h, mat, pos, seg = 24, rot",
+  "kind": "JS/TS",
+  "hash": "ea0daf9b3a57ebb8a308de3cb2283623336f627f7bccb0ea64bdfd3f26d65250"
+ },
+ {
+  "file": "youtube-documentary-studio-v2/assets/env3d.js",
+  "line": 48,
+  "end": 48,
+  "name": "group",
+  "args": "...children",
+  "kind": "JS/TS",
+  "hash": "f9ec0794b58a57fe280bf65077971b1a25d06ca2c5ce9f133d29d25b9edb0423"
+ },
+ {
+  "file": "youtube-documentary-studio-v2/assets/env3d.js",
+  "line": 49,
+  "end": 52,
+  "name": "fakeAO",
+  "args": "w, d, pos, op = .5, rot = 0",
+  "kind": "JS/TS",
+  "hash": "b6c9fa7c5532767fef5fce5d2444474ebf0f72099ef448672bc977a4169dbdb3"
+ },
+ {
+  "file": "youtube-documentary-studio-v2/assets/env3d.js",
+  "line": 54,
+  "end": 66,
+  "name": "viewTexture",
+  "args": "kind, w = 1024, h = 640",
+  "kind": "JS/TS",
+  "hash": "314a25119e97cf177a5c5cc2a09a2e14c5619589a08570a611f900261b5ed520"
+ },
+ {
+  "file": "youtube-documentary-studio-v2/assets/env3d.js",
+  "line": 58,
+  "end": 58,
+  "name": "layer",
+  "args": "col, base, amp, f, haze",
+  "kind": "JS/TS",
+  "hash": "9dbf32299251738c603120d0f3d17b6c11540ef13bf1bd6cc11b6421e42611a6"
+ },
+ {
+  "file": "youtube-documentary-studio-v2/assets/env3d.js",
+  "line": 99,
+  "end": 117,
+  "name": "buildRoom",
+  "args": "S, spec",
+  "kind": "JS/TS",
+  "hash": "528f3440061d014cdfdb8405f37f66cd4bf99e8f9382a6eabd1e0b24385a2756"
+ },
+ {
+  "file": "youtube-documentary-studio-v2/assets/env3d.js",
+  "line": 107,
+  "end": 109,
+  "name": "wallGeo",
+  "args": "len, holes",
+  "kind": "JS/TS",
+  "hash": "40312db944aa25bd314e3805700c9460c7bbe382bce08994901b854f00341428"
+ },
+ {
+  "file": "youtube-documentary-studio-v2/assets/env3d.js",
+  "line": 119,
+  "end": 119,
+  "name": "sunLight",
+  "args": "S, o",
+  "kind": "JS/TS",
+  "hash": "3c654b1830905669a4b9cfb63ca17936c44d7b36cb4e2b7c16f75225dd4e39b3"
+ },
+ {
+  "file": "youtube-documentary-studio-v2/assets/env3d.js",
+  "line": 120,
+  "end": 123,
+  "name": "skyDome",
+  "args": "S, kind",
+  "kind": "JS/TS",
+  "hash": "b5fe03e190600ae8a2cc72053321a8657b2641517fce6b6bbaabeb7745001e88"
+ },
+ {
+  "file": "youtube-documentary-studio-v2/assets/env3d.js",
+  "line": 124,
+  "end": 124,
+  "name": "heightAt",
+  "args": "o, x, z",
+  "kind": "JS/TS",
+  "hash": "71cebdc8a5ea01c0a4dacd4c32229a0e780c20d280c58e735a8e45bb171a32a4"
+ },
+ {
+  "file": "youtube-documentary-studio-v2/assets/env3d.js",
+  "line": 125,
+  "end": 126,
+  "name": "buildTerrain",
+  "args": "S, o",
+  "kind": "JS/TS",
+  "hash": "f06f81a3b6830bed46d62cdf32eebdb4a28591a937689003215dd98b6dcccef6"
+ },
+ {
+  "file": "youtube-documentary-studio-v2/assets/env3d.js",
+  "line": 127,
+  "end": 127,
+  "name": "smooth",
+  "args": "a, b, x",
+  "kind": "JS/TS",
+  "hash": "bbfd7fb64b8365b008e7f9a5571902bdebe510af0939a7a284510d60dac4566a"
+ },
+ {
+  "file": "youtube-documentary-studio-v2/assets/env3d.js",
+  "line": 127,
+  "end": 127,
+  "name": "lerpClamp",
+  "args": "a, b, t",
+  "kind": "JS/TS",
+  "hash": "4e7623c6fbec48327760f23f7143d61655d517f802422a9863d14ea07689e5a8"
+ },
+ {
+  "file": "youtube-documentary-studio-v2/assets/env3d.js",
+  "line": 128,
+  "end": 129,
+  "name": "water",
+  "args": "S, o",
+  "kind": "JS/TS",
+  "hash": "1ee13a79f96072df1bbc217811f51040a6d33d6fa1fadee7639536400644f201"
+ },
+ {
+  "file": "youtube-documentary-studio-v2/assets/env3d.js",
+  "line": 151,
+  "end": 151,
+  "name": "addProps",
+  "args": "S, list, kit",
+  "kind": "JS/TS",
+  "hash": "8df4fff3cbd48c723f2bf2186e450481a2440933f48beb2adf029dca56e9e68a"
+ },
+ {
+  "file": "youtube-documentary-studio/assets/depthshot.js",
+  "line": 77,
+  "end": 87,
+  "name": "dsLerpKeys",
+  "args": "keys, u",
+  "kind": "JS/TS",
+  "hash": "8be5190b3f2a40be06dd99487fbf575dad3069a7a6bd9d4780e13585069e53d6"
+ },
+ {
+  "file": "youtube-documentary-studio/assets/depthshot.js",
+  "line": 89,
+  "end": 182,
+  "name": "depthShot",
+  "args": "opt",
+  "kind": "JS/TS",
+  "hash": "8231e2a10e8c9ae84748cf13158e553114b999be8905ec0ff335e4aabc9da986"
+ },
+ {
+  "file": "youtube-documentary-studio/assets/depthshot.js",
+  "line": 94,
+  "end": 95,
+  "name": "mk",
+  "args": "type, src",
+  "kind": "JS/TS",
+  "hash": "d00949642cef1cee90736ddd64443f6f047438af8b9f11d6ab198cad587b7769"
+ },
+ {
+  "file": "youtube-documentary-studio/assets/depthshot.js",
+  "line": 96,
+  "end": 97,
+  "name": "prog",
+  "args": "v, f",
+  "kind": "JS/TS",
+  "hash": "fa1ef74c0e413da2c36816485a4ef36fe971feefc2ce9523d4c7ee942c3a6749"
+ },
+ {
+  "file": "youtube-documentary-studio/assets/depthshot.js",
+  "line": 101,
+  "end": 108,
+  "name": "tex",
+  "args": "img, mip",
+  "kind": "JS/TS",
+  "hash": "f4a7eee4089020993386368cc021b6d414bc6192095b79c29935cf31464618d7"
+ },
+ {
+  "file": "youtube-documentary-studio/assets/depthshot.js",
+  "line": 109,
+  "end": 109,
+  "name": "el",
+  "args": "id",
+  "kind": "JS/TS",
+  "hash": "e0ff0eefd7ac025d9ead3989868fd9b213c5d7dc152245b455a20cd0dbec767b"
+ },
+ {
+  "file": "youtube-documentary-studio/assets/depthshot.js",
+  "line": 114,
+  "end": 114,
+  "name": "U",
+  "args": "n",
+  "kind": "JS/TS",
+  "hash": "980f5e57e9f164edf80f7b10ce3dc9a33119fe2d673f1d20dad845c02762070d"
+ },
+ {
+  "file": "youtube-documentary-studio/assets/depthshot.js",
+  "line": 114,
+  "end": 114,
+  "name": "US",
+  "args": "n",
+  "kind": "JS/TS",
+  "hash": "52fabfd55ea638bbaaa3664fb0a19018d4617169ae5aae58b6fde97a99842078"
+ },
+ {
+  "file": "youtube-documentary-studio/assets/depthshot.js",
+  "line": 116,
+  "end": 122,
+  "name": "fwd",
+  "args": "c, x, y, d",
+  "kind": "JS/TS",
+  "hash": "89f76e7b81e56f84075adb6f049185decf64e2bedc94af3560bd4bacb8bd7fbf"
+ },
+ {
+  "file": "youtube-documentary-studio/assets/depthshot.js",
+  "line": 123,
+  "end": 151,
+  "name": "drawAt",
+  "args": "tl_t",
+  "kind": "JS/TS",
+  "hash": "f2bf4c682d1e97a95744a633f09ec63027041cf18691f41e0b20d97bed1a720b"
+ },
+ {
+  "file": "youtube-documentary-studio/assets/depthshot.js",
+  "line": 162,
+  "end": 175,
+  "name": "render",
+  "args": "t",
+  "kind": "JS/TS",
+  "hash": "60a735ac399a22b3aa28455937a90cc5309cd5dbb64c922a58502315f03594db"
+ },
+ {
+  "file": "VintageDossier-Pack/02-videos/_example-ww2/World.tsx",
+  "line": 10,
+  "end": 10,
+  "name": "monoW",
+  "args": "n: number, size: number",
+  "kind": "JS/TS",
+  "hash": "da929f59bdc1ca579d8cb2ba0d73c532c8be19d744f04dea0032c5e7c203048a"
+ },
+ {
+  "file": "VintageDossier-Pack/02-videos/_example-ww2/World.tsx",
+  "line": 11,
+  "end": 11,
+  "name": "deg",
+  "args": "lon: number, lat: number",
+  "kind": "JS/TS",
+  "hash": "7117e3351be134feae6511b2d68db73064cc7d37c0a616dae1f38803b73562f0"
+ },
+ {
+  "file": "VintageDossier-Pack/02-videos/_example-ww2/World.tsx",
+  "line": 15,
+  "end": 15,
+  "name": "mw",
+  "args": "p: [number, number]",
+  "kind": "JS/TS",
+  "hash": "180bf8ab171cb9ef0e57f609579cef6c9ae913519348b2ad353080d35606b145"
+ },
+ {
+  "file": "VintageDossier-Pack/02-videos/_example-ww2/World.tsx",
+  "line": 32,
+  "end": 44,
+  "name": "DateTitle",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "420ae8f2e1ce62a6b879e43aa69d39724f9384f0422e950247dd30d067bfb94e"
+ },
+ {
+  "file": "VintageDossier-Pack/02-videos/_example-ww2/World.tsx",
+  "line": 46,
+  "end": 59,
+  "name": "Ship",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "23329e43fb1fb5b93de695651b2c1e90094cc7c74ab79584270dae299501bab8"
+ },
+ {
+  "file": "VintageDossier-Pack/02-videos/_example-ww2/World.tsx",
+  "line": 61,
+  "end": 63,
+  "name": "Barrier",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "1144270b2b5013a85c9111076d3039d2121cb98ab37764054f783f1bf80d21b8"
+ },
+ {
+  "file": "VintageDossier-Pack/02-videos/_example-ww2/World.tsx",
+  "line": 70,
+  "end": 109,
+  "name": "MapSheet",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "ab6f1d9f666846f66f4548187db472bd1795bafaeeaf1414db9f71bd6da45bb1"
+ },
+ {
+  "file": "VintageDossier-Pack/02-videos/_example-ww2/World.tsx",
+  "line": 72,
+  "end": 72,
+  "name": "faint",
+  "args": "txt: string, x: number, y: number, sz = 34, sp = 0.4",
+  "kind": "JS/TS",
+  "hash": "9ad2da49d5a1198033ebc9a5c0438f99db69ea54f2074a87e00536357bc0aac2"
+ },
+ {
+  "file": "VintageDossier-Pack/02-videos/_example-ww2/World.tsx",
+  "line": 111,
+  "end": 134,
+  "name": "Board",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "5bbd0684c2a475c08f67b68c2f4ee08bf162c2099f93588d85bc75943b20661c"
+ },
+ {
+  "file": "VintageDossier-Pack/02-videos/_example-ww2/World.tsx",
+  "line": 136,
+  "end": 154,
+  "name": "WW2World",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "df186377d2f32dbbabe3460baf968375106e337ce6e189e37e2a1ac9ca134273"
+ },
+ {
+  "file": "VintageDossier-Pack/00-setup/engine/src/Root.tsx",
+  "line": 5,
+  "end": 7,
+  "name": "Root",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "d1e4684113525355d6788b9ff8d72f3be551b1712b5a6883b00271c4bc49d5f7"
+ },
+ {
+  "file": "VintageDossier-Pack/00-setup/engine/src/selftest/SelfTest.tsx",
+  "line": 8,
+  "end": 25,
+  "name": "SelfTest",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "33f7062bfc7f58c50ee49f7c8497b6abe251e594aef92acf6eff7762602e1e98"
+ },
+ {
+  "file": "VintageDossier-Pack/00-setup/engine/src/styles/dossier/kit.tsx",
+  "line": 7,
+  "end": 7,
+  "name": "useSec",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "d0e2087c05fc1e963c4de4b4f88a790578280755adf3c6c82a59f739a0ea6c66"
+ },
+ {
+  "file": "VintageDossier-Pack/00-setup/engine/src/styles/dossier/kit.tsx",
+  "line": 12,
+  "end": 12,
+  "name": "useProg",
+  "args": "t: number, dur: number, e = ease",
+  "kind": "JS/TS",
+  "hash": "e47fb5b0405ebeb7748b5727425b1eada367c534a03e50445ced6d36edc9a90c"
+ },
+ {
+  "file": "VintageDossier-Pack/00-setup/engine/src/styles/dossier/kit.tsx",
+  "line": 15,
+  "end": 20,
+  "name": "Desk",
+  "args": "{ drift = 0 }",
+  "kind": "JS/TS",
+  "hash": "5ffdb809ae544c537a27c5a43f266f7f0f6d0b62f794c78918d842904557c105"
+ },
+ {
+  "file": "VintageDossier-Pack/00-setup/engine/src/styles/dossier/kit.tsx",
+  "line": 23,
+  "end": 37,
+  "name": "FilmLayer",
+  "args": "{ vignette = 0.85 }",
+  "kind": "JS/TS",
+  "hash": "3f55473b47a6a71568bf7cc088ed3cb5b56dfa442cb97e685d09395801183516"
+ },
+ {
+  "file": "VintageDossier-Pack/00-setup/engine/src/styles/dossier/kit.tsx",
+  "line": 40,
+  "end": 45,
+  "name": "Gate",
+  "args": "{ shakes = [], children }",
+  "kind": "JS/TS",
+  "hash": "13c20fb605ea1b621797d9a2de39d77b26ed43ed2dd3f67027b681de239bec14"
+ },
+ {
+  "file": "VintageDossier-Pack/00-setup/engine/src/styles/dossier/kit.tsx",
+  "line": 48,
+  "end": 54,
+  "name": "Cam",
+  "args": "{ keys, children }",
+  "kind": "JS/TS",
+  "hash": "37be59a33cf03ec8d9186eb8eeba5e932149c2682288a8d7201dfed9336656d8"
+ },
+ {
+  "file": "VintageDossier-Pack/00-setup/engine/src/styles/dossier/kit.tsx",
+  "line": 50,
+  "end": 50,
+  "name": "g",
+  "args": "p: \"x\" | \"y\" | \"z\" | \"r\"",
+  "kind": "JS/TS",
+  "hash": "5f64dabaf4f718b24ed895fe3ab0ec3777ab3c0fc8e2fea656f44665d09066f1"
+ },
+ {
+  "file": "VintageDossier-Pack/00-setup/engine/src/styles/dossier/kit.tsx",
+  "line": 58,
+  "end": 67,
+  "name": "Scene",
+  "args": "{ a, b, inTr = \"none\", outTr = \"none\", children }",
+  "kind": "JS/TS",
+  "hash": "95c8e26fa1d226aff2c9c932088c1350f13e3c5c4e092bef861963de111004a0"
+ },
+ {
+  "file": "VintageDossier-Pack/00-setup/engine/src/styles/dossier/kit.tsx",
+  "line": 69,
+  "end": 72,
+  "name": "BurnFlash",
+  "args": "{ t, dur = 0.35, color = \"255,226,180\" }",
+  "kind": "JS/TS",
+  "hash": "9282c7b2d39c3dcfe1cb001c6a36df0119f328681519fc929acb011a6debaf35"
+ },
+ {
+  "file": "VintageDossier-Pack/00-setup/engine/src/styles/dossier/kit.tsx",
+  "line": 73,
+  "end": 73,
+  "name": "Shutter",
+  "args": "{ t }",
+  "kind": "JS/TS",
+  "hash": "6b11605bc501152be4b0cbc8d520b7d0e3be4a39a2f9c5a036874ee596b5bf15"
+ },
+ {
+  "file": "VintageDossier-Pack/00-setup/engine/src/styles/dossier/kit.tsx",
+  "line": 76,
+  "end": 90,
+  "name": "Print",
+  "args": "{ src, x, y, w, rot, t, from = [0, 900, 14], pin = true, aspect, children }",
+  "kind": "JS/TS",
+  "hash": "b4abb72a206b87ba3ef738fed5f0f13a9998c260c44504f629f556c51165bb7a"
+ },
+ {
+  "file": "VintageDossier-Pack/00-setup/engine/src/styles/dossier/kit.tsx",
+  "line": 91,
+  "end": 91,
+  "name": "Pin",
+  "args": "{ x, y }",
+  "kind": "JS/TS",
+  "hash": "902e52a290cdbd9ad3412ad14e81ec86f54bcfcc00a64b238a73fd3f5f43a121"
+ },
+ {
+  "file": "VintageDossier-Pack/00-setup/engine/src/styles/dossier/kit.tsx",
+  "line": 94,
+  "end": 101,
+  "name": "TypeLabel",
+  "args": "{ text, t, cps, size = 26, style, bar = true }",
+  "kind": "JS/TS",
+  "hash": "499cc460197f4aff225b7d629d204c77055ee871104b0f0f62a886938a1f23b4"
+ },
+ {
+  "file": "VintageDossier-Pack/00-setup/engine/src/styles/dossier/kit.tsx",
+  "line": 104,
+  "end": 108,
+  "name": "Roll",
+  "args": "{ from, to, t, t2 }",
+  "kind": "JS/TS",
+  "hash": "faadb7c8d1bab753e8edd4b97c4521157d5463cad4091dc290aacdab7cbe5b24"
+ },
+ {
+  "file": "VintageDossier-Pack/00-setup/engine/src/styles/dossier/kit.tsx",
+  "line": 111,
+  "end": 119,
+  "name": "wobblyEllipse",
+  "args": "cx: number, cy: number, rx: number, ry: number, seed = 1",
+  "kind": "JS/TS",
+  "hash": "4b01b524d9b378b74daa7faadcddd7af373e5347299b2f7f1a1dcaa710727a74"
+ },
+ {
+  "file": "VintageDossier-Pack/00-setup/engine/src/styles/dossier/kit.tsx",
+  "line": 120,
+  "end": 123,
+  "name": "PenPath",
+  "args": "{ d, t, dur, width = 5, color = T.color.red }",
+  "kind": "JS/TS",
+  "hash": "c993a469853141499f7b15d7ccf3a82d29061ff6528b391c23f32d1a40365d1e"
+ },
+ {
+  "file": "VintageDossier-Pack/00-setup/engine/src/styles/dossier/kit.tsx",
+  "line": 125,
+  "end": 133,
+  "name": "Arrow",
+  "args": "{ a, c, b, t, dur, width = 12 }",
+  "kind": "JS/TS",
+  "hash": "b63b355f8d2ac5942732e3dae5bf7f1d3a736fcd29c3e873c10578fe2b07a88f"
+ },
+ {
+  "file": "VintageDossier-Pack/00-setup/engine/src/styles/dossier/kit.tsx",
+  "line": 127,
+  "end": 127,
+  "name": "q",
+  "args": "u: number",
+  "kind": "JS/TS",
+  "hash": "c620f1a06306b06ed1f214c78fd57b8d52a58a80ea2134cdacfeaa5706e2a3b3"
+ },
+ {
+  "file": "VintageDossier-Pack/00-setup/engine/src/styles/dossier/kit.tsx",
+  "line": 136,
+  "end": 143,
+  "name": "StringLine",
+  "args": "{ a, b, t, dur, sag = 70 }",
+  "kind": "JS/TS",
+  "hash": "07019a59c60497adb4f937f08954c15f0fe3820af9430929adcbe243eafb54b0"
+ },
+ {
+  "file": "VintageDossier-Pack/00-setup/engine/src/styles/dossier/kit.tsx",
+  "line": 146,
+  "end": 151,
+  "name": "Stamp",
+  "args": "{ text, t, x, y, rot = -9, size = 64 }",
+  "kind": "JS/TS",
+  "hash": "faa73b6c657b84b4ebfcd5acc257473e882b6869ca1ad7b2ead84858bb1b674b"
+ },
+ {
+  "file": "VintageDossier-Pack/00-setup/engine/src/styles/dossier/kit.tsx",
+  "line": 156,
+  "end": 159,
+  "name": "kf",
+  "args": "keys: K[], s: number, p: \"x\" | \"y\" | \"s\" | \"r\" | \"z\", def = 0",
+  "kind": "JS/TS",
+  "hash": "62496d031cd7f43d97280853100803ab9054bf5acf7385ac231e4763bcc51d9a"
+ },
+ {
+  "file": "VintageDossier-Pack/00-setup/engine/src/styles/dossier/kit.tsx",
+  "line": 161,
+  "end": 169,
+  "name": "WorldCam",
+  "args": "{ keys, children, maxBlur = 4 }",
+  "kind": "JS/TS",
+  "hash": "a5520d77746e9de3a66d75397cd0eaa64388d5947e9aead43dfb943346a2e13a"
+ },
+ {
+  "file": "VintageDossier-Pack/00-setup/engine/src/styles/dossier/kit.tsx",
+  "line": 171,
+  "end": 172,
+  "name": "WorldDesk",
+  "args": "{ w, h }",
+  "kind": "JS/TS",
+  "hash": "fbeb0b947f8652b0ad791db885719644d613c32b4959d271aa69920946945dba"
+ },
+ {
+  "file": "VintageDossier-Pack/00-setup/engine/src/styles/dossier/kit.tsx",
+  "line": 174,
+  "end": 174,
+  "name": "printBox",
+  "args": "w: number, aspect: number",
+  "kind": "JS/TS",
+  "hash": "a417f505fbcb73198c69e48fa8e13025d696c880e8161a41aafb7d9656866136"
+ },
+ {
+  "file": "VintageDossier-Pack/00-setup/engine/src/styles/dossier/kit.tsx",
+  "line": 176,
+  "end": 189,
+  "name": "WPrint",
+  "args": "{ src, aspect, w, keys, t0, from = [0, -80, 7], children }",
+  "kind": "JS/TS",
+  "hash": "703a0c7b1a594f849ce6de676d261f059b13f52ccb9376c95a49f5d9e7093d13"
+ },
+ {
+  "file": "VintageDossier-Pack/00-setup/engine/src/styles/dossier/kit.tsx",
+  "line": 191,
+  "end": 194,
+  "name": "pinAt",
+  "args": "w: number, aspect: number, keys: K[], s: number",
+  "kind": "JS/TS",
+  "hash": "b4c4843556c812a85b14adf9cc23e198a539dffe39ce9b3d4b67bbf2d07627e1"
+ },
+ {
+  "file": "VintageDossier-Pack/00-setup/engine/src/styles/dossier/kit.tsx",
+  "line": 199,
+  "end": 208,
+  "name": "CountryFocus",
+  "args": "{ d, t, rgb, id }",
+  "kind": "JS/TS",
+  "hash": "78b2cb41c6f88a6032aad97395cfc81a3f133b9fa4f55b5364de474a932b889a"
+ },
+ {
+  "file": "VintageDossier-Pack/00-setup/engine/src/styles/dossier/kit.tsx",
+  "line": 211,
+  "end": 211,
+  "name": "usePop",
+  "args": "t: number",
+  "kind": "JS/TS",
+  "hash": "18a78d1f871513b87e4c89c771c03dbb35caf40f4ebc2e4b56053c7fef7276b5"
+ },
+ {
+  "file": "VintageDossier-Pack/00-setup/engine/src/styles/dossier/kit.tsx",
+  "line": 212,
+  "end": 212,
+  "name": "qpt",
+  "args": "a: number[], c: number[], b: number[], u: number",
+  "kind": "JS/TS",
+  "hash": "be5f17d1097cbeea328b66db72b69885a585dcceb95c5e648f854ebade3c275c"
+ },
+ {
+  "file": "VintageDossier-Pack/00-setup/engine/src/styles/dossier/kit.tsx",
+  "line": 214,
+  "end": 227,
+  "name": "TankIcon",
+  "args": "{ a, c, b, t, t2, u0 = 0.25, u1 = 0.92, size = 90 }",
+  "kind": "JS/TS",
+  "hash": "06ec6812e4796b2298a06949937a0f78a52424eb082d0e883cd77e33502cdb88"
+ },
+ {
+  "file": "VintageDossier-Pack/00-setup/engine/src/styles/dossier/kit.tsx",
+  "line": 229,
+  "end": 242,
+  "name": "PlaneIcon",
+  "args": "{ a, b, t, t2, size = 120 }",
+  "kind": "JS/TS",
+  "hash": "5dd71a836748479b6bf675dad1ffead54e9379a0f3f23cf053bcb5b7d58c8ec0"
+ },
+ {
+  "file": "VintageDossier-Pack/00-setup/engine/src/styles/dossier/kit.tsx",
+  "line": 244,
+  "end": 252,
+  "name": "BurstIcon",
+  "args": "{ x, y, t, size = 120 }",
+  "kind": "JS/TS",
+  "hash": "07a4848d86a54e618e91828d2bb80d38aff184e3753ec6302bd5d72702e91563"
+ },
+ {
+  "file": "VintageDossier-Pack/00-setup/engine/src/styles/dossier/kit.tsx",
+  "line": 246,
+  "end": 246,
+  "name": "star",
+  "args": "R: number, r: number, n = 10",
+  "kind": "JS/TS",
+  "hash": "67f976daf15177656e0a3c09284a66899670ff0cc7fbc35e5431d2c69e08b466"
+ },
+ {
+  "file": "VintageDossier-Pack/00-setup/engine/src/styles/dossier/kit.tsx",
+  "line": 254,
+  "end": 260,
+  "name": "ShipIcon",
+  "args": "{ x, y, t, size = 110, flip = false }",
+  "kind": "JS/TS",
+  "hash": "789255342ffb80b411f077d79a1fd577021161daaa1dd47ede59edc410b2e961"
+ },
+ {
+  "file": "VintageDossier-Pack/00-setup/engine/src/styles/dossier/kit.tsx",
+  "line": 265,
+  "end": 265,
+  "name": "mapXY",
+  "args": "m: MapData, lon: number, lat: number",
+  "kind": "JS/TS",
+  "hash": "c5df2087492fdd6ee8433df4d3aa78168677dc0957a8358d0ac2b836c57d346e"
+ },
+ {
+  "file": "VintageDossier-Pack/00-setup/engine/src/styles/dossier/kit.tsx",
+  "line": 267,
+  "end": 284,
+  "name": "MapBase",
+  "args": "{ map, x, y, s, rot = -0.6, land, svg, children, grid = 2 }",
+  "kind": "JS/TS",
+  "hash": "586e3a2479482c046e470ee110e3f23529da310df17ea2a98a11b70376499848"
+ },
+ {
+  "file": "VintageDossier-Pack/00-setup/engine/src/styles/dossier/kit.tsx",
+  "line": 286,
+  "end": 287,
+  "name": "MapText",
+  "args": "{ x, y, text, size = 32, spacing = 0.4 }",
+  "kind": "JS/TS",
+  "hash": "2af2b9b590d816378c8e72220c827807f3e2113de593c50acb3bbe85330c7cb3"
+ },
+ {
+  "file": "VintageDossier-Pack/00-setup/engine/src/styles/dossier/kit.tsx",
+  "line": 289,
+  "end": 292,
+  "name": "PulseMarker",
+  "args": "{ x, y, t, r = 12 }",
+  "kind": "JS/TS",
+  "hash": "c07aa88457888e6041d19c41cc97b9bc64d39e6da3d0364bc02b81628908d350"
+ },
+ {
+  "file": "VintageDossier-Pack/00-setup/engine/src/styles/dossier/kit.tsx",
+  "line": 294,
+  "end": 298,
+  "name": "RouteLine",
+  "args": "{ d, t, dur, color = T.color.red, width = 6 }",
+  "kind": "JS/TS",
+  "hash": "9aab6e67b2b0a75f73dbdcc858ed1c0bf5582e67b6c6ebc307ae873416ae6060"
+ },
+ {
+  "file": "VintageDossier-Pack/00-setup/engine/src/styles/dossier/kit.tsx",
+  "line": 300,
+  "end": 306,
+  "name": "MissileIcon",
+  "args": "{ a, b, t, t2, arc = 0.35, size = 90 }",
+  "kind": "JS/TS",
+  "hash": "a6a31b85eb3565569be962e3686ea7b3be49d8e716dd7e1677d83cec81542919"
+ },
+ {
+  "file": "VintageDossier-Pack/00-setup/engine/src/styles/dossier/kit.tsx",
+  "line": 308,
+  "end": 311,
+  "name": "FireIcon",
+  "args": "{ x, y, t, size = 80 }",
+  "kind": "JS/TS",
+  "hash": "a75c17e7c425508367676421b416f3de50a68f599aea25403f64d224f224b239"
+ },
+ {
+  "file": "VintageDossier-Pack/00-setup/engine/src/styles/dossier/kit.tsx",
+  "line": 313,
+  "end": 316,
+  "name": "TroopsIcon",
+  "args": "{ a, b, t, t2, size = 70 }",
+  "kind": "JS/TS",
+  "hash": "8103d014457d7a3323452827f525a6ab6db53ec0e20a6d9b0007fd5785c5fda8"
+ },
+ {
+  "file": "geo-story/GeoStory-Pack/engine/characters/builder.js",
+  "line": 7,
+  "end": 7,
+  "name": "hx",
+  "args": "c",
+  "kind": "JS/TS",
+  "hash": "ee330bcb827a4edc9b06509fafa5d93e44bed0a39ddb67c40788a1bd88034634"
+ },
+ {
+  "file": "geo-story/GeoStory-Pack/engine/characters/builder.js",
+  "line": 8,
+  "end": 8,
+  "name": "tohex",
+  "args": "a",
+  "kind": "JS/TS",
+  "hash": "cf87e2546adbf87cf9401638e32f6c8c89caaa01af32834ce87191a77283d973"
+ },
+ {
+  "file": "geo-story/GeoStory-Pack/engine/characters/builder.js",
+  "line": 9,
+  "end": 9,
+  "name": "shade",
+  "args": "c, k",
+  "kind": "JS/TS",
+  "hash": "ecddf615bd7ed0142345e9872d8ed6f55c58f7a4f18e4099b12ea222e2d1881a"
+ },
+ {
+  "file": "geo-story/GeoStory-Pack/engine/characters/builder.js",
+  "line": 10,
+  "end": 10,
+  "name": "tri",
+  "args": "c",
+  "kind": "JS/TS",
+  "hash": "1f8a6a6b6949e893610dd5c00a670eb055cf189c674929c81d5a54b38f2d55c9"
+ },
+ {
+  "file": "geo-story/GeoStory-Pack/engine/characters/builder.js",
+  "line": 14,
+  "end": 19,
+  "name": "palette",
+  "args": "c",
+  "kind": "JS/TS",
+  "hash": "dd5c88bb3149593d1e7e859b51ad7929d471d585b6b5e424fb99907424e8c0e1"
+ },
+ {
+  "file": "geo-story/GeoStory-Pack/engine/characters/builder.js",
+  "line": 22,
+  "end": 58,
+  "name": "garment",
+  "args": "c, P",
+  "kind": "JS/TS",
+  "hash": "0dc83dc781f8c17c7163327e401cff44af178ffb2bbc658f5400c0266bc3b519"
+ },
+ {
+  "file": "geo-story/GeoStory-Pack/engine/characters/builder.js",
+  "line": 60,
+  "end": 64,
+  "name": "hairBack",
+  "args": "c",
+  "kind": "JS/TS",
+  "hash": "5ed20e33e342eb4fc1ee2781a4452c7898c0e70a991d59233304d30618ddcef1"
+ },
+ {
+  "file": "geo-story/GeoStory-Pack/engine/characters/builder.js",
+  "line": 65,
+  "end": 68,
+  "name": "hairFront",
+  "args": "c, hat",
+  "kind": "JS/TS",
+  "hash": "643dd1eb0a4d64d2fa9a8dd926619f8b296aae28f580fdaab689f0e5abbf28a6"
+ },
+ {
+  "file": "geo-story/GeoStory-Pack/engine/characters/builder.js",
+  "line": 69,
+  "end": 72,
+  "name": "eyewear",
+  "args": "c",
+  "kind": "JS/TS",
+  "hash": "e422fe6482643a91cc1534fbb606adac9d1c3adf05de3753722c2df99cfb52b4"
+ },
+ {
+  "file": "geo-story/GeoStory-Pack/engine/characters/builder.js",
+  "line": 71,
+  "end": 71,
+  "name": "lens",
+  "args": "cx, cy",
+  "kind": "JS/TS",
+  "hash": "290e821008836579c1296512948cb85797309d889b566bb90640dbaf33b874de"
+ },
+ {
+  "file": "geo-story/GeoStory-Pack/engine/characters/builder.js",
+  "line": 73,
+  "end": 78,
+  "name": "facialHair",
+  "args": "c",
+  "kind": "JS/TS",
+  "hash": "721ba2f6e970e2874ccf89760186472ba878a4b5b301db03c13851f0eea5d494"
+ },
+ {
+  "file": "geo-story/GeoStory-Pack/engine/characters/builder.js",
+  "line": 76,
+  "end": 76,
+  "name": "r",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "0a2710bead90083b1b9aec65784082c990364334e9dbefa4cdccf3627ff5c124"
+ },
+ {
+  "file": "geo-story/GeoStory-Pack/engine/characters/builder.js",
+  "line": 79,
+  "end": 83,
+  "name": "skullBadge",
+  "args": "b, cx, cy",
+  "kind": "JS/TS",
+  "hash": "0d84d78d6288ca988ed1bac2a0e958b11478dc0f34510a38bfb5c0489bd77f03"
+ },
+ {
+  "file": "geo-story/GeoStory-Pack/engine/characters/builder.js",
+  "line": 84,
+  "end": 98,
+  "name": "headwear",
+  "args": "c, shock = 0",
+  "kind": "JS/TS",
+  "hash": "c50714f47477913767774035ef77da6615c1800488ee3c4c882b911918cbf1c2"
+ },
+ {
+  "file": "geo-story/GeoStory-Pack/engine/characters/builder.js",
+  "line": 84,
+  "end": 84,
+  "name": "hat",
+  "args": "inner",
+  "kind": "JS/TS",
+  "hash": "a9ed2fc68e962d74ed04affa02343951a788e29a8fbe8eea276a0bdd74e4a625"
+ },
+ {
+  "file": "geo-story/GeoStory-Pack/engine/characters/builder.js",
+  "line": 85,
+  "end": 85,
+  "name": "dome",
+  "args": "y0, w",
+  "kind": "JS/TS",
+  "hash": "6b106e2fd07e215b2cad7884496985b8f13c7fb75b48f845dbd8ad3dadfe7fb7"
+ },
+ {
+  "file": "geo-story/GeoStory-Pack/engine/characters/builder.js",
+  "line": 99,
+  "end": 108,
+  "name": "pose",
+  "args": "c, P, state, cuff",
+  "kind": "JS/TS",
+  "hash": "2894589d46f8ab57f0c2547aef2d87d59ae18bdc4718b54773f70e32ea944893"
+ },
+ {
+  "file": "geo-story/GeoStory-Pack/engine/characters/builder.js",
+  "line": 100,
+  "end": 100,
+  "name": "A",
+  "args": "pts, extra",
+  "kind": "JS/TS",
+  "hash": "fc96bc844a51b43101013eb302c26bdc61a00658626638ae9acc3a40dd633251"
+ },
+ {
+  "file": "geo-story/GeoStory-Pack/engine/characters/builder.js",
+  "line": 110,
+  "end": 129,
+  "name": "build",
+  "args": "c, state",
+  "kind": "JS/TS",
+  "hash": "569c7b2d3101765492193cfab460190c164d97a2a658f23141be359f707602ea"
+ },
+ {
+  "file": "geo-story/GeoStory-Pack/engine/characters/builder.js",
+  "line": 117,
+  "end": 117,
+  "name": "bulge",
+  "args": "x",
+  "kind": "JS/TS",
+  "hash": "23255bee2f976311ee806dffe93d6f3bb0e8c0f6983dac2ca5c32bf81cd5ef3a"
+ },
+ {
+  "file": "geo-story/GeoStory-Pack/engine/characters/lib.js",
+  "line": 4,
+  "end": 4,
+  "name": "LG",
+  "args": "id, c",
+  "kind": "JS/TS",
+  "hash": "7ab6e8949e537abe1cb1df6a5da3db4e9b88dcfa8eea561eec828a71a2a84213"
+ },
+ {
+  "file": "geo-story/GeoStory-Pack/engine/characters/lib.js",
+  "line": 5,
+  "end": 5,
+  "name": "RG",
+  "args": "id, c",
+  "kind": "JS/TS",
+  "hash": "dc53deb19a2d33799dc0b046fed05c57421a01b2ddd753f6d084f5be3f15c670"
+ },
+ {
+  "file": "geo-story/GeoStory-Pack/engine/characters/lib.js",
+  "line": 6,
+  "end": 6,
+  "name": "O",
+  "args": "c, w = 3.6",
+  "kind": "JS/TS",
+  "hash": "41f886162ed312daef548271dc8a314c0102aad1207492a82ce601f1121d218d"
+ },
+ {
+  "file": "geo-story/GeoStory-Pack/engine/characters/lib.js",
+  "line": 8,
+  "end": 10,
+  "name": "defs",
+  "args": "pal",
+  "kind": "JS/TS",
+  "hash": "24166ed4f6f6312cb708c5267ab1f60e30b5721b42572ffaf530608fd647118e"
+ },
+ {
+  "file": "geo-story/GeoStory-Pack/engine/characters/lib.js",
+  "line": 11,
+  "end": 11,
+  "name": "wrap",
+  "args": "inner, bg",
+  "kind": "JS/TS",
+  "hash": "1642ce6be39139c4ff8f4373bf0bcc7ec02ba1ef38213a7440b3d310af59a1ef"
+ },
+ {
+  "file": "geo-story/GeoStory-Pack/engine/characters/lib.js",
+  "line": 12,
+  "end": 12,
+  "name": "floor",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "5a388395a90320e9b8a347655208dc02499294da36e58111560b514086fe0fc5"
+ },
+ {
+  "file": "geo-story/GeoStory-Pack/engine/characters/lib.js",
+  "line": 14,
+  "end": 14,
+  "name": "M",
+  "args": "inner, o = {}",
+  "kind": "JS/TS",
+  "hash": "fc41e167a67e46dd80ed89ea2aa12da58e348a52cf5b1f4dbc93b01c7f05ae72"
+ },
+ {
+  "file": "geo-story/GeoStory-Pack/engine/characters/lib.js",
+  "line": 15,
+  "end": 15,
+  "name": "limb",
+  "args": "x1, y1, x2, y2, w, fill, ol",
+  "kind": "JS/TS",
+  "hash": "c87c28ce453ea63908386c54d523faa6031ecc0399a194fb05f9653ab4c8ebb8"
+ },
+ {
+  "file": "geo-story/GeoStory-Pack/engine/characters/lib.js",
+  "line": 16,
+  "end": 16,
+  "name": "hand",
+  "args": "x, y, r = 17, point = null",
+  "kind": "JS/TS",
+  "hash": "b32974b6037e5b49cdb67f33dbad747ef47a72c68fc1acbba556d5c2612a3f42"
+ },
+ {
+  "file": "geo-story/GeoStory-Pack/engine/characters/lib.js",
+  "line": 17,
+  "end": 17,
+  "name": "ruffle",
+  "args": "x, y, ang, fill = 'url(#gShirt)'",
+  "kind": "JS/TS",
+  "hash": "d3f502130cb730d65ff4f6fa6b613a7c20410b4deb6d0d66b675084940a670d5"
+ },
+ {
+  "file": "geo-story/GeoStory-Pack/engine/characters/lib.js",
+  "line": 19,
+  "end": 27,
+  "name": "chain",
+  "args": "pts, o = {}",
+  "kind": "JS/TS",
+  "hash": "b9cb4a1e16a9788df80a9243033b11426173b9e1dff27bfc54c7aa6c17580eb4"
+ },
+ {
+  "file": "geo-story/GeoStory-Pack/engine/characters/lib.js",
+  "line": 23,
+  "end": 23,
+  "name": "P",
+  "args": "t",
+  "kind": "JS/TS",
+  "hash": "5139657f63fec9c556305e55e8d0bc75727492e0a3aac4d6f0226b315de1a4d1"
+ },
+ {
+  "file": "geo-story/GeoStory-Pack/engine/characters/lib.js",
+  "line": 28,
+  "end": 28,
+  "name": "stripCuff",
+  "args": "fill, trim, w = 46",
+  "kind": "JS/TS",
+  "hash": "30f308316a00da72a92460263c0f76a99a5c75ead356b55690a7feaadcb8750d"
+ },
+ {
+  "file": "geo-story/GeoStory-Pack/engine/characters/lib.js",
+  "line": 30,
+  "end": 32,
+  "name": "eye",
+  "args": "x, p = {}",
+  "kind": "JS/TS",
+  "hash": "853d2a50bddc963ff6ff22e606621577a66fe3aec0fc8a2b505520efbb1b229a"
+ },
+ {
+  "file": "geo-story/GeoStory-Pack/engine/characters/lib.js",
+  "line": 33,
+  "end": 34,
+  "name": "brow",
+  "args": "x, tilt, lift, side, o = {}",
+  "kind": "JS/TS",
+  "hash": "3e6425f002121f49cc42a638f334af99e8e67087ed10ab44429be39aaaf3b8f3"
+ },
+ {
+  "file": "geo-story/GeoStory-Pack/engine/characters/lib.js",
+  "line": 35,
+  "end": 35,
+  "name": "nose",
+  "args": "o = {}",
+  "kind": "JS/TS",
+  "hash": "d5f03f04ac54321bdb46aaf7afcfaf491844ee6fcc18fac0571a55c3f3fd4396"
+ },
+ {
+  "file": "geo-story/GeoStory-Pack/engine/characters/lib.js",
+  "line": 36,
+  "end": 43,
+  "name": "mouth",
+  "args": "kind, lip = '#c4604a', o = {}",
+  "kind": "JS/TS",
+  "hash": "c1239ddb927a4fff12ee9f951a9a419f84e6cf285f72806b6737e29ada027dc0"
+ },
+ {
+  "file": "geo-story/GeoStory-Pack/engine/characters/lib.js",
+  "line": 37,
+  "end": 37,
+  "name": "g",
+  "args": "inner",
+  "kind": "JS/TS",
+  "hash": "b44625006cc70a98f3b6d1c6878905bba2db7aa16e4d3dc20fa70b8b1833a928"
+ },
+ {
+  "file": "geo-story/GeoStory-Pack/engine/characters/lib.js",
+  "line": 50,
+  "end": 56,
+  "name": "head",
+  "args": "shape, o = {}",
+  "kind": "JS/TS",
+  "hash": "6b96628bdeb09343e38aadf746b791024476fe548539e7cd204a656d79eea045"
+ },
+ {
+  "file": "geo-story/GeoStory-Pack/engine/characters/lib.js",
+  "line": 57,
+  "end": 57,
+  "name": "sparkle",
+  "args": "x, y, s = 1",
+  "kind": "JS/TS",
+  "hash": "7693e62c5c3fa85f81db69c013143403a70d9bee9b29eee8626c7f810edf8367"
+ },
+ {
+  "file": "geo-story/GeoStory-Pack/engine/env3d/env.js",
+  "line": 8,
+  "end": 8,
+  "name": "rnd",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "43f5d86319e0e39810fa190675b605f6506f93a74e69c64c571f940aa6226a17"
+ },
+ {
+  "file": "geo-story/GeoStory-Pack/engine/env3d/env.js",
+  "line": 8,
+  "end": 8,
+  "name": "seed",
+  "args": "v",
+  "kind": "JS/TS",
+  "hash": "6f95f41d1fe4e5f787879ca5e053572b7550e9ff011ce535182ada19535fb845"
+ },
+ {
+  "file": "geo-story/GeoStory-Pack/engine/env3d/env.js",
+  "line": 9,
+  "end": 9,
+  "name": "hash",
+  "args": "x, y",
+  "kind": "JS/TS",
+  "hash": "1e9b2f8a36353c6ef2d5019dec5f466533d9a35f317c1fd8214117211427fe08"
+ },
+ {
+  "file": "geo-story/GeoStory-Pack/engine/env3d/env.js",
+  "line": 10,
+  "end": 10,
+  "name": "vnoise",
+  "args": "x, y",
+  "kind": "JS/TS",
+  "hash": "2315260947acef8bf62aa680e32214101b4aa96d726e77596be3a13d41189ab0"
+ },
+ {
+  "file": "geo-story/GeoStory-Pack/engine/env3d/env.js",
+  "line": 11,
+  "end": 11,
+  "name": "fbm",
+  "args": "x, y, o = 5",
+  "kind": "JS/TS",
+  "hash": "0ce60d187912951bc28a7f0f0521db51b2789a4a615934c8b6ceaeefcd313096"
+ },
+ {
+  "file": "geo-story/GeoStory-Pack/engine/env3d/env.js",
+  "line": 12,
+  "end": 16,
+  "name": "canvasTex",
+  "args": "size, fn, repeat = [1, 1], srgb = true",
+  "kind": "JS/TS",
+  "hash": "57979309f149bb8cab52596b8b9620a9e17081a673adb2c70fbd298c82ef768c"
+ },
+ {
+  "file": "geo-story/GeoStory-Pack/engine/env3d/env.js",
+  "line": 17,
+  "end": 17,
+  "name": "mix",
+  "args": "a, b, t",
+  "kind": "JS/TS",
+  "hash": "d5b2a3896dd9a498153db166c2bd0b5a6933c323581dd0357104b052079be51d"
+ },
+ {
+  "file": "geo-story/GeoStory-Pack/engine/env3d/env.js",
+  "line": 17,
+  "end": 17,
+  "name": "hex",
+  "args": "h",
+  "kind": "JS/TS",
+  "hash": "545d904feacbb4f0ad97e9608723c313abd59a5b01b7bc68634f08e260fdba7e"
+ },
+ {
+  "file": "geo-story/GeoStory-Pack/engine/env3d/env.js",
+  "line": 35,
+  "end": 40,
+  "name": "M",
+  "args": "kind, color, opt = {}",
+  "kind": "JS/TS",
+  "hash": "7ef4f5490db07dd67b0bfaad93bc2aab3fae96a4479f29566ba01de5df9633be"
+ },
+ {
+  "file": "geo-story/GeoStory-Pack/engine/env3d/env.js",
+  "line": 41,
+  "end": 41,
+  "name": "plain",
+  "args": "color, o = {}",
+  "kind": "JS/TS",
+  "hash": "d3036571e27a770a31992942cf7dbf8852c7640a0717955024eec4bf5bbd7d41"
+ },
+ {
+  "file": "geo-story/GeoStory-Pack/engine/env3d/env.js",
+  "line": 42,
+  "end": 42,
+  "name": "GOLD",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "1d3810e37676495eb8982042c9f5d4e2d2e3fc16354cb808c41561f62758fd8f"
+ },
+ {
+  "file": "geo-story/GeoStory-Pack/engine/env3d/env.js",
+  "line": 42,
+  "end": 42,
+  "name": "IRON",
+  "args": "",
+  "kind": "JS/TS",
+  "hash": "576b9036e4f2d00b71ad71df9a5eaf31b8237e0b7bb2b7b2974fdce2a423fe3b"
+ },
+ {
+  "file": "geo-story/GeoStory-Pack/engine/env3d/env.js",
+  "line": 44,
+  "end": 44,
+  "name": "mesh",
+  "args": "geo, mat, pos = [0, 0, 0], rot = [0, 0, 0], cast = true, recv = true",
+  "kind": "JS/TS",
+  "hash": "8eb193be925c6fbba91afc368c781ba0350060a2449a0ecb3cc773ece379ca39"
+ },
+ {
+  "file": "geo-story/GeoStory-Pack/engine/env3d/env.js",
+  "line": 45,
+  "end": 45,
+  "name": "rbox",
+  "args": "w, h, d, mat, pos, rot, r = .02",
+  "kind": "JS/TS",
+  "hash": "d19e552e25c5ebf836ac5d1db618edf81a9718ab98916a7519614f7352465b1b"
+ },
+ {
+  "file": "geo-story/GeoStory-Pack/engine/env3d/env.js",
+  "line": 46,
+  "end": 46,
+  "name": "box",
+  "args": "w, h, d, mat, pos, rot",
+  "kind": "JS/TS",
+  "hash": "c6ba538630cc28123c899df2bb89112b338d4fb60b9b01a8f35659078c601acd"
+ },
+ {
+  "file": "geo-story/GeoStory-Pack/engine/env3d/env.js",
+  "line": 47,
+  "end": 47,
+  "name": "cyl",
+  "args": "rt, rb, h, mat, pos, seg = 24, rot",
+  "kind": "JS/TS",
+  "hash": "ea0daf9b3a57ebb8a308de3cb2283623336f627f7bccb0ea64bdfd3f26d65250"
+ },
+ {
+  "file": "geo-story/GeoStory-Pack/engine/env3d/env.js",
+  "line": 48,
+  "end": 48,
+  "name": "group",
+  "args": "...children",
+  "kind": "JS/TS",
+  "hash": "f9ec0794b58a57fe280bf65077971b1a25d06ca2c5ce9f133d29d25b9edb0423"
+ },
+ {
+  "file": "geo-story/GeoStory-Pack/engine/env3d/env.js",
+  "line": 49,
+  "end": 52,
+  "name": "fakeAO",
+  "args": "w, d, pos, op = .5, rot = 0",
+  "kind": "JS/TS",
+  "hash": "b6c9fa7c5532767fef5fce5d2444474ebf0f72099ef448672bc977a4169dbdb3"
+ },
+ {
+  "file": "geo-story/GeoStory-Pack/engine/env3d/env.js",
+  "line": 54,
+  "end": 66,
+  "name": "viewTexture",
+  "args": "kind, w = 1024, h = 640",
+  "kind": "JS/TS",
+  "hash": "314a25119e97cf177a5c5cc2a09a2e14c5619589a08570a611f900261b5ed520"
+ },
+ {
+  "file": "geo-story/GeoStory-Pack/engine/env3d/env.js",
+  "line": 58,
+  "end": 58,
+  "name": "layer",
+  "args": "col, base, amp, f, haze",
+  "kind": "JS/TS",
+  "hash": "9dbf32299251738c603120d0f3d17b6c11540ef13bf1bd6cc11b6421e42611a6"
+ },
+ {
+  "file": "geo-story/GeoStory-Pack/engine/env3d/env.js",
+  "line": 99,
+  "end": 117,
+  "name": "buildRoom",
+  "args": "S, spec",
+  "kind": "JS/TS",
+  "hash": "528f3440061d014cdfdb8405f37f66cd4bf99e8f9382a6eabd1e0b24385a2756"
+ },
+ {
+  "file": "geo-story/GeoStory-Pack/engine/env3d/env.js",
+  "line": 107,
+  "end": 109,
+  "name": "wallGeo",
+  "args": "len, holes",
+  "kind": "JS/TS",
+  "hash": "40312db944aa25bd314e3805700c9460c7bbe382bce08994901b854f00341428"
+ },
+ {
+  "file": "geo-story/GeoStory-Pack/engine/env3d/env.js",
+  "line": 119,
+  "end": 119,
+  "name": "sunLight",
+  "args": "S, o",
+  "kind": "JS/TS",
+  "hash": "3c654b1830905669a4b9cfb63ca17936c44d7b36cb4e2b7c16f75225dd4e39b3"
+ },
+ {
+  "file": "geo-story/GeoStory-Pack/engine/env3d/env.js",
+  "line": 120,
+  "end": 123,
+  "name": "skyDome",
+  "args": "S, kind",
+  "kind": "JS/TS",
+  "hash": "b5fe03e190600ae8a2cc72053321a8657b2641517fce6b6bbaabeb7745001e88"
+ },
+ {
+  "file": "geo-story/GeoStory-Pack/engine/env3d/env.js",
+  "line": 124,
+  "end": 124,
+  "name": "heightAt",
+  "args": "o, x, z",
+  "kind": "JS/TS",
+  "hash": "71cebdc8a5ea01c0a4dacd4c32229a0e780c20d280c58e735a8e45bb171a32a4"
+ },
+ {
+  "file": "geo-story/GeoStory-Pack/engine/env3d/env.js",
+  "line": 125,
+  "end": 126,
+  "name": "buildTerrain",
+  "args": "S, o",
+  "kind": "JS/TS",
+  "hash": "f06f81a3b6830bed46d62cdf32eebdb4a28591a937689003215dd98b6dcccef6"
+ },
+ {
+  "file": "geo-story/GeoStory-Pack/engine/env3d/env.js",
+  "line": 127,
+  "end": 127,
+  "name": "smooth",
+  "args": "a, b, x",
+  "kind": "JS/TS",
+  "hash": "bbfd7fb64b8365b008e7f9a5571902bdebe510af0939a7a284510d60dac4566a"
+ },
+ {
+  "file": "geo-story/GeoStory-Pack/engine/env3d/env.js",
+  "line": 127,
+  "end": 127,
+  "name": "lerpClamp",
+  "args": "a, b, t",
+  "kind": "JS/TS",
+  "hash": "4e7623c6fbec48327760f23f7143d61655d517f802422a9863d14ea07689e5a8"
+ },
+ {
+  "file": "geo-story/GeoStory-Pack/engine/env3d/env.js",
+  "line": 128,
+  "end": 129,
+  "name": "water",
+  "args": "S, o",
+  "kind": "JS/TS",
+  "hash": "1ee13a79f96072df1bbc217811f51040a6d33d6fa1fadee7639536400644f201"
+ },
+ {
+  "file": "geo-story/GeoStory-Pack/engine/env3d/env.js",
+  "line": 151,
+  "end": 151,
+  "name": "addProps",
+  "args": "S, list, kit",
+  "kind": "JS/TS",
+  "hash": "8df4fff3cbd48c723f2bf2186e450481a2440933f48beb2adf029dca56e9e68a"
+ }
+]

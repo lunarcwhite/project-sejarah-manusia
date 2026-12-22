@@ -1,0 +1,260 @@
+{
+  "video": [
+    [
+      1920,
+      1080,
+      12,
+      0.4331,
+      0
+    ],
+    [
+      1920,
+      1080,
+      12,
+      0.4325,
+      0
+    ],
+    [
+      1920,
+      1080,
+      12,
+      0.4295,
+      0
+    ]
+  ],
+  "demo": [
+    [
+      "Jejak pada tanah liat",
+      "1.81",
+      390
+    ],
+    [
+      "Kota di tepi sungai",
+      "1.8",
+      390
+    ],
+    [
+      "Saat batu bertemu",
+      "1.8",
+      390
+    ]
+  ],
+  "panel": [
+    [
+      1366,
+      0,
+      0,
+      1351,
+      "1080p layak\ntanpa Blender."
+    ],
+    [
+      1366,
+      1,
+      0,
+      1351,
+      "Demo hasil render"
+    ],
+    [
+      1366,
+      1,
+      1,
+      1351,
+      "Demo hasil render"
+    ],
+    [
+      1366,
+      1,
+      2,
+      1351,
+      "Demo hasil render"
+    ],
+    [
+      1366,
+      2,
+      4,
+      1351,
+      "Berapa lama satu bingkai?"
+    ],
+    [
+      1366,
+      2,
+      1,
+      1351,
+      "Berapa lama satu bingkai?"
+    ],
+    [
+      1366,
+      2,
+      2,
+      1351,
+      "Berapa lama satu bingkai?"
+    ],
+    [
+      1366,
+      2,
+      3,
+      1351,
+      "Berapa lama satu bingkai?"
+    ],
+    [
+      1366,
+      3,
+      0,
+      1351,
+      "Tumpukan teknologi"
+    ],
+    [
+      1366,
+      4,
+      0,
+      1351,
+      "Bukti dan metode"
+    ],
+    [
+      390,
+      0,
+      0,
+      375,
+      "1080p layak\ntanpa Blender."
+    ],
+    [
+      390,
+      1,
+      0,
+      375,
+      "Demo hasil render"
+    ],
+    [
+      390,
+      1,
+      1,
+      375,
+      "Demo hasil render"
+    ],
+    [
+      390,
+      1,
+      2,
+      375,
+      "Demo hasil render"
+    ],
+    [
+      390,
+      2,
+      4,
+      375,
+      "Berapa lama satu bingkai?"
+    ],
+    [
+      390,
+      2,
+      1,
+      375,
+      "Berapa lama satu bingkai?"
+    ],
+    [
+      390,
+      2,
+      2,
+      375,
+      "Berapa lama satu bingkai?"
+    ],
+    [
+      390,
+      2,
+      3,
+      375,
+      "Berapa lama satu bingkai?"
+    ],
+    [
+      390,
+      3,
+      0,
+      375,
+      "Tumpukan teknologi"
+    ],
+    [
+      390,
+      4,
+      0,
+      375,
+      "Bukti dan metode"
+    ]
+  ],
+  "links": [
+    "kota1920.jpg",
+    "demo.html",
+    "gerabah960.jpg",
+    "kota960.jpg",
+    "batu960.jpg",
+    "laporan.md",
+    "../audit-tahap-01/index.html",
+    "gerabah-v2.mp4",
+    "demo.html#gerabah",
+    "gerabah3840.jpg",
+    "gerabah-s0.jpg",
+    "gerabah-s1.jpg",
+    "gerabah-s2.jpg",
+    "kota-v2.mp4",
+    "demo.html#kota",
+    "kota3840.jpg",
+    "kota-s0.jpg",
+    "kota-s1.jpg",
+    "kota-s2.jpg",
+    "batu-v2.mp4",
+    "demo.html#batu",
+    "batu3840.jpg",
+    "batu-s0.jpg",
+    "batu-s1.jpg",
+    "batu-s2.jpg",
+    "geo170.png",
+    "geo186.png",
+    "geo188.png",
+    "gerabah.sculta",
+    "gerabah.glb",
+    "rumah.sculta",
+    "rumah.glb",
+    "ziggurat.sculta",
+    "ziggurat.glb",
+    "batu.sculta",
+    "batu.glb",
+    "inti.sculta",
+    "inti.glb",
+    "serpih.sculta",
+    "serpih.glb",
+    "pukul.sculta",
+    "pukul.glb",
+    "ringkas.jpg",
+    "verifikasi.json",
+    "mesin.json",
+    "gpu.json",
+    "package.json",
+    "package-lock.json",
+    "model.json",
+    "impor.json",
+    "fisika.json",
+    "posisi.json",
+    "ukur.json",
+    "final.json",
+    "cek.json",
+    "geo.json",
+    "skill.json",
+    "model.mjs",
+    "fisika.mjs",
+    "adegan.js",
+    "banding.cjs",
+    "uji.cjs",
+    "cek-v2.py",
+    "https://github.com/wrong-nebula/sculta",
+    "https://github.com/CloudAI-X/threejs-skills/tree/208aaaf983468db1eb9d110ad3cb53afbd0039eb",
+    "https://github.com/mrdoob/three.js",
+    "https://rapier.rs/"
+  ],
+  "resolusi": [
+    960,
+    1280,
+    1920,
+    3840
+  ],
+  "err": []
+}

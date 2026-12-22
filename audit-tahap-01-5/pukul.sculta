@@ -1,0 +1,1 @@
+pukul = icosphere(0.071, subdiv=2) | scale(1.06,0.94,1.14)

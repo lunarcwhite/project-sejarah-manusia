@@ -1,0 +1,249 @@
+{
+ "terekam-sejarah-studio/cloud_check.py": [],
+ "terekam-sejarah-studio/editorial_demo.py": [],
+ "terekam-sejarah-studio/hq_demo.py": [],
+ "terekam-sejarah-studio/ledger_helper.py": [],
+ "terekam-sejarah-studio/narration.py": [],
+ "terekam-sejarah-studio/studio.py": [],
+ "youtube-documentary-studio-v3.1/scripts/anchor_math.py": [
+  "GeoSnapper"
+ ],
+ "youtube-documentary-studio-v3.1/scripts/audio_engine.py": [],
+ "youtube-documentary-studio-v3.1/scripts/finish.py": [],
+ "youtube-documentary-studio-v3.1/scripts/flash_check.py": [],
+ "youtube-documentary-studio-v3.1/scripts/map_engine.py": [
+  "SplineCamera"
+ ],
+ "youtube-documentary-studio-v3.1/scripts/render_env3d.py": [],
+ "youtube-documentary-studio-v3.1/scripts/silent_film.py": [],
+ "youtube-documentary-studio-v3.1/scripts/verify_master.py": [],
+ "youtube-documentary-studio-v3/scripts/anchor_math.py": [
+  "GeoSnapper"
+ ],
+ "youtube-documentary-studio-v3/scripts/audio_engine.py": [],
+ "youtube-documentary-studio-v3/scripts/finish.py": [],
+ "youtube-documentary-studio-v3/scripts/flash_check.py": [],
+ "youtube-documentary-studio-v3/scripts/map_engine.py": [
+  "SplineCamera"
+ ],
+ "youtube-documentary-studio-v3/scripts/render_env3d.py": [],
+ "youtube-documentary-studio-v3/scripts/silent_film.py": [],
+ "youtube-documentary-studio-v3/scripts/verify_master.py": [],
+ "youtube-documentary-studio-v2/scripts/anchor_math.py": [
+  "GeoSnapper"
+ ],
+ "youtube-documentary-studio-v2/scripts/audio_engine.py": [],
+ "youtube-documentary-studio-v2/scripts/finish.py": [],
+ "youtube-documentary-studio-v2/scripts/flash_check.py": [],
+ "youtube-documentary-studio-v2/scripts/map_engine.py": [
+  "SplineCamera"
+ ],
+ "youtube-documentary-studio-v2/scripts/render_env3d.py": [],
+ "youtube-documentary-studio-v2/scripts/silent_film.py": [],
+ "youtube-documentary-studio-v2/scripts/verify_master.py": [],
+ "youtube-documentary-studio/scripts/audio_engine.py": [],
+ "youtube-documentary-studio/scripts/finish.py": [],
+ "youtube-documentary-studio/scripts/flash_check.py": [],
+ "youtube-documentary-studio/scripts/map_engine.py": [
+  "SplineCamera"
+ ],
+ "VintageDossier-Pack/00-setup/tools/contact_sheets.py": [],
+ "VintageDossier-Pack/00-setup/tools/make_map.py": [],
+ "VintageDossier-Pack/00-setup/tools/make_sfx_dossier.py": [],
+ "VintageDossier-Pack/00-setup/tools/make_textures.py": [],
+ "VintageDossier-Pack/00-setup/tools/mix.py": [],
+ "VintageDossier-Pack/00-setup/tools/prep_prints.py": [],
+ "VintageDossier-Pack/00-setup/tools/voice/align.py": [],
+ "VintageDossier-Pack/00-setup/tools/voice/trim.py": [],
+ "terekam-sejarah-studio/engine/__init__.py": [],
+ "terekam-sejarah-studio/geo/build_plate.py": [],
+ "terekam-sejarah-studio/geo/hq.py": [],
+ "terekam-sejarah-studio/geo/proj.py": [
+  "PlateMeta"
+ ],
+ "terekam-sejarah-studio/geo/snap.py": [
+  "GeoSnapper"
+ ],
+ "terekam-sejarah-studio/geo/__init__.py": [],
+ "terekam-sejarah-studio/pipeline/actors.py": [
+  "Cast"
+ ],
+ "terekam-sejarah-studio/pipeline/archive_audio.py": [],
+ "terekam-sejarah-studio/pipeline/atlas.py": [
+  "Atlas"
+ ],
+ "terekam-sejarah-studio/pipeline/board_effects.py": [
+  "Effects"
+ ],
+ "terekam-sejarah-studio/pipeline/board_film.py": [
+  "Transitions",
+  "CameraCues",
+  "Projector"
+ ],
+ "terekam-sejarah-studio/pipeline/board_map.py": [
+  "Artwork",
+  "EraWipe"
+ ],
+ "terekam-sejarah-studio/pipeline/board_map_motion.py": [
+  "Route",
+  "Motion"
+ ],
+ "terekam-sejarah-studio/pipeline/board_sfx.py": [],
+ "terekam-sejarah-studio/pipeline/board_svg.py": [
+  "PolylinePen"
+ ],
+ "terekam-sejarah-studio/pipeline/cache.py": [],
+ "terekam-sejarah-studio/pipeline/camera.py": [
+  "Texture"
+ ],
+ "terekam-sejarah-studio/pipeline/chapter_board.py": [],
+ "terekam-sejarah-studio/pipeline/checks.py": [],
+ "terekam-sejarah-studio/pipeline/delivery.py": [],
+ "terekam-sejarah-studio/pipeline/director.py": [],
+ "terekam-sejarah-studio/pipeline/editorial.py": [
+  "Editorial"
+ ],
+ "terekam-sejarah-studio/pipeline/episodes.py": [],
+ "terekam-sejarah-studio/pipeline/evidence_board.py": [
+  "Panel",
+  "Card",
+  "MapPanel",
+  "EvidenceBoard"
+ ],
+ "terekam-sejarah-studio/pipeline/finishing.py": [
+  "Finish"
+ ],
+ "terekam-sejarah-studio/pipeline/forced_voice.py": [],
+ "terekam-sejarah-studio/pipeline/hq.py": [],
+ "terekam-sejarah-studio/pipeline/hq_render.py": [
+  "HQ"
+ ],
+ "terekam-sejarah-studio/pipeline/inserts.py": [
+  "Inserts"
+ ],
+ "terekam-sejarah-studio/pipeline/labels.py": [
+  "Labels"
+ ],
+ "terekam-sejarah-studio/pipeline/media.py": [],
+ "terekam-sejarah-studio/pipeline/music_transitions.py": [],
+ "terekam-sejarah-studio/pipeline/package.py": [],
+ "terekam-sejarah-studio/pipeline/paper_document.py": [
+  "Page"
+ ],
+ "terekam-sejarah-studio/pipeline/research.py": [],
+ "terekam-sejarah-studio/pipeline/script_engine.py": [],
+ "terekam-sejarah-studio/pipeline/sound.py": [],
+ "terekam-sejarah-studio/pipeline/stage.py": [
+  "Stage"
+ ],
+ "terekam-sejarah-studio/pipeline/tracking.py": [],
+ "terekam-sejarah-studio/pipeline/visual.py": [],
+ "terekam-sejarah-studio/pipeline/voice_trim.py": [],
+ "terekam-sejarah-studio/pipeline/world.py": [
+  "Flight",
+  "World"
+ ],
+ "terekam-sejarah-studio/pipeline/__init__.py": [],
+ "terekam-sejarah-studio/scripts/audio_engine.py": [],
+ "terekam-sejarah-studio/scripts/bench_render.py": [],
+ "terekam-sejarah-studio/scripts/contact_sheets.py": [],
+ "terekam-sejarah-studio/scripts/export_boundaries_svg.py": [],
+ "terekam-sejarah-studio/scripts/extract_sprite.py": [],
+ "terekam-sejarah-studio/scripts/fetch_historical_map.py": [],
+ "terekam-sejarah-studio/scripts/geo_snap.py": [],
+ "terekam-sejarah-studio/scripts/import_map_detail.py": [],
+ "terekam-sejarah-studio/scripts/make_sfx_dossier.py": [],
+ "terekam-sejarah-studio/scripts/make_textures.py": [],
+ "terekam-sejarah-studio/scripts/mix_dossier.py": [],
+ "terekam-sejarah-studio/scripts/prep_prints.py": [],
+ "terekam-sejarah-studio/scripts/score.py": [],
+ "terekam-sejarah-studio/scripts/verify_master.py": [],
+ "terekam-sejarah-studio/tests/test_regression.py": [
+  "StudioRegression"
+ ],
+ "terekam-sejarah-studio/engine/geo/proj.py": [
+  "PlateMeta"
+ ],
+ "terekam-sejarah-studio/engine/geostory/audio.py": [],
+ "terekam-sejarah-studio/engine/geostory/build.py": [],
+ "terekam-sejarah-studio/engine/geostory/clouds.py": [],
+ "terekam-sejarah-studio/engine/geostory/core.py": [
+  "Cam",
+  "Plate"
+ ],
+ "terekam-sejarah-studio/engine/geostory/helpers.py": [
+  "G",
+  "Story"
+ ],
+ "terekam-sejarah-studio/engine/geostory/mapfx.py": [],
+ "terekam-sejarah-studio/engine/geostory/scene.py": [
+  "Workspace",
+  "MapPlate",
+  "Env"
+ ],
+ "terekam-sejarah-studio/engine/geostory/__init__.py": [],
+ "sejarah-manusia/engine/data.py": [
+  "SnapshotPicker"
+ ],
+ "sejarah-manusia/engine/deep_time.py": [],
+ "sejarah-manusia/engine/hud.py": [],
+ "sejarah-manusia/engine/sites.py": [
+  "_Projector"
+ ],
+ "sejarah-manusia/engine/style.py": [],
+ "sejarah-manusia/engine/__init__.py": [],
+ "sejarah-manusia/scripts/linimasa.py": [],
+ "sejarah-manusia/tests/test_engine.py": [
+  "TestCalendar",
+  "TestNormalizers",
+  "TestSnapshotPicker",
+  "TestDeepTime",
+  "TestSitesAndHud"
+ ],
+ "nalarka-documentary-style/scripts/align_timing.py": [],
+ "nalarka-documentary-style/scripts/board_engine.py": [],
+ "nalarka-documentary-style/scripts/silent_film.py": [],
+ "nalarka-documentary-style/scripts/sound_bed.py": [],
+ "nalarka-documentary-style/scripts/vintage_engine.py": [],
+ "historical-map-animation/scripts/engine_25d.py": [],
+ "historical-map-animation/scripts/foley_mixer.py": [],
+ "geo-story/GeoStory-Pack/setup/setup.py": [],
+ "geo-story/GeoStory-Pack/examples/falklands-war/make_scenes.py": [],
+ "geo-story/GeoStory-Pack/examples/poland/geo_hist.py": [],
+ "geo-story/GeoStory-Pack/examples/poland/make_scenes.py": [],
+ "geo-story/GeoStory-Pack/examples/rockall/make_rockc.py": [],
+ "geo-story/GeoStory-Pack/examples/rockall/make_scenes.py": [],
+ "geo-story/GeoStory-Pack/engine/geo/build_plate.py": [],
+ "geo-story/GeoStory-Pack/engine/geo/find_region.py": [],
+ "geo-story/GeoStory-Pack/engine/geo/make_closeup_plate.py": [],
+ "geo-story/GeoStory-Pack/engine/geo/postproc_plate.py": [],
+ "geo-story/GeoStory-Pack/engine/geo/proj.py": [
+  "PlateMeta"
+ ],
+ "geo-story/GeoStory-Pack/engine/geostory/audio.py": [],
+ "geo-story/GeoStory-Pack/engine/geostory/build.py": [],
+ "geo-story/GeoStory-Pack/engine/geostory/clouds.py": [],
+ "geo-story/GeoStory-Pack/engine/geostory/core.py": [
+  "Cam",
+  "Plate"
+ ],
+ "geo-story/GeoStory-Pack/engine/geostory/helpers.py": [
+  "G",
+  "Story"
+ ],
+ "geo-story/GeoStory-Pack/engine/geostory/mapfx.py": [],
+ "geo-story/GeoStory-Pack/engine/geostory/scene.py": [
+  "Workspace",
+  "MapPlate",
+  "Env"
+ ],
+ "geo-story/GeoStory-Pack/engine/geostory/__init__.py": [],
+ "geo-story/GeoStory-Pack/engine/tools/align_words.py": [],
+ "geo-story/GeoStory-Pack/engine/tools/check_frames.py": [],
+ "geo-story/GeoStory-Pack/engine/tools/env_grid.py": [],
+ "geo-story/GeoStory-Pack/engine/tools/qa.py": [],
+ "geo-story/GeoStory-Pack/engine/tools/quick_frames.py": [],
+ "geo-story/GeoStory-Pack/engine/tools/selftest.py": [],
+ "geo-story/GeoStory-Pack/engine/tools/thumbnail.py": [],
+ "geo-story/GeoStory-Pack/engine/tools/time_frame.py": []
+}

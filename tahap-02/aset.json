@@ -1,0 +1,64 @@
+[
+  {
+    "id": "S010",
+    "file": "Orbit-Afrika.html",
+    "sha256": "df1c1ef7b4b7b0aebf54339c0ca56f5d1c0323978057500436f7d997dc5bbeb5",
+    "embedded": [
+      {
+        "type": "image/jpeg",
+        "sha256": "88ab060b6e7d241cfc590c69f528fab2b3247b738d40124cb590999a6fe44abc"
+      },
+      {
+        "type": "image/jpeg",
+        "sha256": "f541e1f887453532d2263150c2b655fc8da10db904c5183736529dea3a2e0f9d"
+      },
+      {
+        "type": "image/jpeg",
+        "sha256": "2cc24d01199cae4a6fbb5a91c99af5c9e140b884b4b5e7ab7dfefc1f8ab9147b"
+      },
+      {
+        "type": "image/jpeg",
+        "sha256": "1c9209456d7215cbdeb75214675374cbcd490024cbd799868ba23831c766f149"
+      }
+    ],
+    "links": [
+      "https://www.solarsystemscope.com/textures/",
+      "https://creativecommons.org/licenses/by/4.0/",
+      "https://registry.opendata.aws/terrain-tiles/",
+      "https://github.com/tilezen/joerd/blob/master/docs/attribution.md"
+    ],
+    "rights": "Tertahan untuk publikasi",
+    "evidence": "Orientasi visual. Solar System Scope dan Mapzen. Periksa atribusi tiap sumber elevasi.",
+    "reviewed": false
+  },
+  {
+    "id": "S020",
+    "file": "Ledi-Geraru.html",
+    "sha256": "49f151847cef9db83f1bd3ef5f00d2b5033965c50fbefa7b266f8e67410f1e36",
+    "embedded": [
+      {
+        "type": "image/jpeg",
+        "sha256": "103cd9d10289e7c759ace35dc2f35ad11c951c6e3c4c76046a2203555c6c91c5"
+      },
+      {
+        "type": "image/png",
+        "sha256": "2d16aa05e57451dbc70f457d91a30a7198f8181a23e4ec37a72f259c7f875c8b"
+      },
+      {
+        "type": "image/jpeg",
+        "sha256": "3c5e730d5e06d6e57a5468b68dd8ab5b0026d9982e17e5735c3384206f0bfbba"
+      }
+    ],
+    "links": [
+      "https://commons.wikimedia.org/wiki/File:LD_350-1_mandible.jpg",
+      "https://creativecommons.org/licenses/by/4.0/",
+      "https://news.asu.edu/20150304-asu-human-fossil-discovery",
+      "https://phys.org/news/2015-03-fossil-jaw-early-homo.html",
+      "https://pubmed.ncbi.nlm.nih.gov/25739410/",
+      "https://pubmed.ncbi.nlm.nih.gov/25739409/"
+    ],
+    "rights": "Tertahan untuk publikasi",
+    "evidence": "Foto LD 350-1, Brian Villmoare. Periksa versi, kredit, pemotongan dan validitas posisi lima penanda.",
+    "reviewed": false
+  }
+]

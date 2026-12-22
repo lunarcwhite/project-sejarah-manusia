@@ -1,0 +1,43 @@
+{
+  "name": "Dunia Para Manusia",
+  "file": "../../Dunia-Para-Manusia.html",
+  "offset": 16,
+  "frames": 420,
+  "mode": "canvas",
+  "poster": 120,
+  "id": "S05",
+  "count": 420,
+  "start": 1080,
+  "layout": [
+    1920,
+    1080,
+    1920,
+    1080
+  ],
+  "key": "b558690f6f68eadd1cb4732dc0ccf96ca296a10c12b690d648299657944fc57e",
+  "fallback": 0,
+  "before": {
+    "rss": 75632640,
+    "heap": 8716368
+  },
+  "sameSeek": true,
+  "refs": {
+    "0": "246cc73c75a759a922876cc73bdf830b7691a5faa75b32157a4bbea85861991f",
+    "120": "923ca6a1d122b0afcaa2e5f34cb8e8448d1eea5d04c996f27d11fdf79e406586",
+    "419": "ca453ba3f5a12ae198d8442a49752a363e8715b9890fd16ee60d4554d0e30b91"
+  },
+  "captureMs": 28191.4363,
+  "after": {
+    "rss": 114057216,
+    "heap": 9558964
+  },
+  "unique": 420,
+  "release": {
+    "rss": 76668928,
+    "heap": 664444
+  },
+  "encodeMs": 6563.9087,
+  "video": "92eabec79828df09274417b191e0c461af8a429a1a1062b54b8e57eec0f04367",
+  "pass": true,
+  "totalMs": 36408.0423
+}

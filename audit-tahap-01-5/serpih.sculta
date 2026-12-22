@@ -1,0 +1,1 @@
+serpih = icosphere(0.116, subdiv=1) | scale(1.17,0.83,0.88) | rot(11,15,20) | move(0,0,0.105) | intersect(box(0.4,0.4,0.36) | rot(0,-22,0) | move(0.275,0,0.164))

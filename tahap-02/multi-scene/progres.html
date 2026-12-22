@@ -1,0 +1,12 @@
+<!doctype html><html lang=id><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Progres · Delapan adegan</title><style>
+body{margin:7vh auto;max-width:780px;background:#091319;color:#ebdfc9;font:16px/1.5 system-ui;padding:0 6%}h1{font:clamp(32px,5vw,50px) Georgia;margin:18px 0}small,a,b{color:#efc483}section{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid #283d46}progress{width:100%;height:16px;accent-color:#efc483}p{color:#b7c7cc}strong{font-size:24px}#s{color:#eab973}</style>
+<small>JEJAK PERTAMA　 /　 TAHAP 02</small><h1>Integrasi delapan adegan</h1><strong id=s>Menunggu data…</strong><progress max=2580 value=0 id=bar></progress><p id=n></p><div id=list></div><p id=jam></p><a id=link hidden href=index.html>Buka evaluasi ↗</a>
+<script>
+function show(x){
+document.querySelector('#s').textContent=x.state
+bar.value=x.done;n.textContent=x.done.toLocaleString('id-ID')+' / 2.580 frame · '+(x.done/25.8).toFixed(1).replace('.',',')+'% gambar'
+list.innerHTML=x.scenes.map((o,i)=>'<section><span>0'+(i+1)+'　'+o.name+'</span><b>'+(o.pass?'✓ Dikodekan':o.count+' / '+o.frames)+'</b></section>').join('')
+jam.textContent='Pembaruan terakhir '+new Date(x.at).toLocaleTimeString('id-ID')+' · '+(x.final?'Pemeriksaan selesai':'Diperiksa setiap 5 detik')
+link.hidden=!x.final
+}
+function refresh(){let t=document.createElement('script');t.src='live.js?'+Date.now();t.onload=()=>t.remove();document.body.append(t)}refresh();setInterval(refresh,5000)</script>

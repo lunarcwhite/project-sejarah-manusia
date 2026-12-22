@@ -1,0 +1,20 @@
+[
+  {
+    "name": "standar",
+    "ms": 5709.581499999999,
+    "hash": "613019c3ab2ec9da65ef11d2dba8448f7d5c4a7f1e34f983e50ac77138cd4310",
+    "base": "613019c3ab2ec9da65ef11d2dba8448f7d5c4a7f1e34f983e50ac77138cd4310"
+  },
+  {
+    "name": "hemat",
+    "ms": 5832.9369,
+    "hash": "613019c3ab2ec9da65ef11d2dba8448f7d5c4a7f1e34f983e50ac77138cd4310",
+    "base": "613019c3ab2ec9da65ef11d2dba8448f7d5c4a7f1e34f983e50ac77138cd4310"
+  },
+  {
+    "name": "ringan",
+    "ms": 5875.472,
+    "hash": "613019c3ab2ec9da65ef11d2dba8448f7d5c4a7f1e34f983e50ac77138cd4310",
+    "base": "613019c3ab2ec9da65ef11d2dba8448f7d5c4a7f1e34f983e50ac77138cd4310"
+  }
+]

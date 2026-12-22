@@ -1,0 +1,54 @@
+{
+ "gerabah": {
+  "codec_name": "h264",
+  "width": 1920,
+  "height": 1080,
+  "pix_fmt": "yuv420p",
+  "color_space": "bt709",
+  "r_frame_rate": "30/1",
+  "duration": "12.000000",
+  "nb_read_frames": "360",
+  "side_data_list": [
+   {}
+  ],
+  "bytes": 7514369
+ },
+ "kota": {
+  "codec_name": "h264",
+  "width": 1920,
+  "height": 1080,
+  "pix_fmt": "yuv420p",
+  "color_space": "bt709",
+  "r_frame_rate": "30/1",
+  "duration": "12.000000",
+  "nb_read_frames": "360",
+  "side_data_list": [
+   {}
+  ],
+  "bytes": 17879137
+ },
+ "batu": {
+  "codec_name": "h264",
+  "width": 1920,
+  "height": 1080,
+  "pix_fmt": "yuv420p",
+  "color_space": "bt709",
+  "r_frame_rate": "30/1",
+  "duration": "12.000000",
+  "nb_read_frames": "360",
+  "side_data_list": [
+   {}
+  ],
+  "bytes": 6066245
+ },
+ "186": [
+  3.5396961805555556,
+  3.7157118055555554,
+  5.1505078125
+ ],
+ "188": [
+  5.490021701388889,
+  4.216015625,
+  7.721961805555556
+ ]
+}

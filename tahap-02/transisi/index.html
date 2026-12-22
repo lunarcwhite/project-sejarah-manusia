@@ -1,0 +1,49 @@
+<!doctype html><html lang=id><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Jejak Pertama · Tinjau transisi</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1390px;padding:26px 4% 60px;background:#081117;color:#f8edda;font:15px/1.58 system-ui}header,footer,nav,.row{display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap}header{padding-bottom:18px;border-bottom:1px solid #293941}small,a,em{color:#efbf7a}small{font:600 11px system-ui;letter-spacing:.17em}h1,h2,h3{font:normal clamp(34px,5vw,56px)/1.12 Georgia;margin:24px 0 10px}h2{font-size:29px}h3{font-size:25px}p{color:#b5c5cb;max-width:80ch}main{display:grid;grid-template-columns:2.25fr 1fr;gap:22px;margin-top:24px}main>div{min-width:0}article{position:relative;background:black;aspect-ratio:16/9;border-radius:9px;overflow:hidden}video,article input{position:absolute;inset:0;width:100%;height:100%}article input{opacity:0;margin:0;cursor:ew-resize}article span{position:absolute;top:4%;background:#080f16cb;border-radius:4px;padding:5px 11px;font-size:12px}article i{position:absolute;height:100%;border-left:2px solid #efbf7a;pointer-events:none}button{background:#14222a;border:1px solid #30444f;color:inherit;font:inherit;cursor:pointer;padding:8px 12px;border-radius:6px}button:hover,button.on,button:focus-visible{border-color:#efbf7a;color:#efbf7a}input{accent-color:#efbf7a}#seek{width:100%;margin:15px 0}#play{color:#091419;background:#efbf7a;min-width:100px}nav,footer{justify-content:flex-start;gap:7px}output{margin-left:auto;font-variant-numeric:tabular-nums}aside{padding:22px;background:#101f27;border-radius:10px}aside h3{margin-top:14px}.num{font:30px Georgia;color:#efbf7a}.tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:18px 0}.tabs button{text-align:left}.tabs span{display:block;color:#95b1bc;font-size:12px;margin-bottom:6px}.data{display:grid;grid-template-columns:1.3fr 1fr;gap:30px}figure{margin:0}img{display:block;width:100%;border-radius:7px}.track{display:flex;flex-direction:column;gap:4px;margin:6px 0 14px}.track div{height:6px;background:#648da0;border-radius:5px}.track div+div{background:#efbf7a}.label{font-size:13px}.label b{font-weight:500;color:#d8e5e9}footer{margin-top:26px;gap:20px}a{text-underline-offset:4px}#line{left:50%}#new{clip-path:inset(0 0 0 50%)}@media(max-width:920px){main,.data{grid-template-columns:1fr}.tabs{grid-template-columns:repeat(2,1fr)}}@media(max-width:500px){body{font-size:14px}button{font-size:13px;padding:8px}.tabs{gap:7px}aside{padding:17px}output{margin-left:0}}
+</style>
+<header><small>JEJAK PERTAMA　 /　 UJI 02</small><a href=progres.html>Status render ↗</a></header>
+<h1>Transisi dan ritme visual</h1><p>Geser garis untuk membandingkan video awal di kiri dengan revisi di kanan. Pilih satu versi untuk menonton tanpa garis. Jeda untuk membandingkan posisi frame yang sama. Kedua video berdurasi 86 detik, 1080p, 30 fps, tanpa suara.</p>
+<main><div><article id=stage>
+<video id=old muted playsinline preload=auto src="../multi-scene/delapan-adegan.mp4"></video><video id=new muted playsinline preload=auto src="sinematik.mp4"></video>
+<span id=before style="left:3%">Awal</span><span id=after style="right:3%">Revisi</span><i id=line></i><input id=split type=range min=0 max=100 value=50 aria-label="Pemisah perbandingan"></article>
+<input id=seek type=range min=0 max=2579 step=1 value=0 aria-label="Posisi video">
+<nav><button id=play>▶ Putar</button><button id=prev>−1 frame</button><button id=next>+1 frame</button><output id=time></output></nav>
+<nav style="margin-top:9px"><button data-pos=100>Awal</button><button data-pos=50 class=on>Bandingkan</button><button data-pos=0>Revisi</button><button id=full>Layar penuh</button></nav>
+</div><aside><small id=which></small><h3 id=title></h3><p id=note></p><div id=score></div><button id=replay>↻ Putar cuplikan</button></aside></main>
+<h2>Tujuh sambungan dan dua revisi</h2><div class=tabs id=tabs></div>
+<div class=data><div><h2>Perubahan terang antargambar</h2><p>Batang biru menunjukkan versi awal dan <em>emas</em> menunjukkan revisi. Angka yang lebih kecil berarti perubahan kecerahan antargambar lebih bertahap. Nilai ini tidak mengukur ketepatan cerita atau ketajaman gambar.</p><div id=chart></div></div>
+<div><h2>Acuan Jejak Pertama</h2><a href="../../Jejak-Pertama.html"><img src="acuan.jpg" alt="Empat gambar acuan dari Jejak Pertama"></a>
+<p>Cuplikan asli pada detik 10, 18, 33, dan 58. Acuan menggunakan judul serif, aksen emas, bayangan kebiruan dan pergantian gambar yang melambat di kedua ujung.</p><p>Perhatikan sambungan Paparan Sunda ke kota. Perpindahan tempat dan zaman tetap memerlukan konteks naratif.</p>
+<a href="sambungan.jpg">Lihat tujuh perbandingan ↗</a></div></div>
+<footer><a href="sinematik.mp4">MP4 revisi</a><a href="../multi-scene/delapan-adegan.mp4">MP4 awal</a><a href="laporan.md">Laporan</a><a href="metrik.json">Hasil pengukuran</a><a href="ritme.jpg">Detail judul dan peta</a></footer>
+<script>
+const $=s=>document.getElementById(s),a=$('old'),b=$('new'),x=$('split'),t=$('seek'),p=$('play'),fmt=n=>n.toFixed(2).replace('.',',')
+const labels=['Orbit → Turkana','Turkana → Fosil','Fosil → Migrasi','Migrasi → Pohon','Linimasa → Sunda','Sunda → Kota','Kota → Akkad','Pohon → Linimasa','Kamera Akkad']
+const notes=['Bentuk benua perlahan digantikan relief Danau Turkana. Ini perpaduan dua bidikan, tanpa klaim jalur kamera geografis yang bersambung.','Foto rahang muncul saat panorama danau menghilang. Narasi perlu membedakan lokasi keduanya.','Latar meredup ke biru gelap agar nomor gigi tidak bersaing dengan jalur di peta.','Judul pohon masuk belakangan agar judul migrasi sempat menghilang.','Teks rentang fosil meredup sebelum keterangan muka laut tampil.','Peredupan selama 1,2 detik memisahkan dua wilayah dan periode. Periksa apakah pergantian warnanya terasa wajar.','Peta muncul di atas siluet kota. Judul baru menyusul saat bangunan memudar.','Judul pohon selesai memudar pada detik 43, lalu judul linimasa muncul. Tidak ada judul ganda.','Gerakan menuju wilayah Akkad dan gerakan berikutnya saling menyusul pada detik 74–75. Judul perdagangan memudar ketika periode berubah.']
+let end=null,selection=0,raf=0,requested=0
+function setSplit(n){x.value=n;b.style.clipPath='inset(0 0 0 '+n+'%)';$('line').style.left=n+'%';$('line').hidden=$('before').hidden=$('after').hidden=n==0||n==100;document.querySelectorAll('[data-pos]').forEach(q=>q.classList.toggle('on',q.dataset.pos==n))}
+x.oninput=()=>setSplit(+x.value)
+document.querySelectorAll('[data-pos]').forEach(q=>q.onclick=()=>setSplit(+q.dataset.pos))
+function pause(){a.playbackRate=1;a.pause();b.pause();p.textContent='▶ Putar';cancelAnimationFrame(raf);end=null}
+function stamp(n){t.value=n;$('time').value=String(Math.floor(n/1800)).padStart(2,'0')+':'+String(Math.floor(n/30)%60).padStart(2,'0')+' · '+String(n%30).padStart(2,'0')}
+function go(n){pause();requested=Math.max(0,Math.min(2579,Math.round(n)));a.currentTime=b.currentTime=(requested+.08)/30;stamp(requested)}
+function tick(){requested=Math.min(2579,Math.floor(b.currentTime*30));stamp(requested);if(end!==null&&b.currentTime>=end){go(end*30);return}if(!a.seeking&&!b.seeking&&a.readyState>2&&b.readyState>2){let lag=b.currentTime-a.currentTime;if(Math.abs(lag)>.14)a.currentTime=b.currentTime;else a.playbackRate=Math.max(.9,Math.min(1.1,1+lag*1.8))}if(!b.paused)raf=requestAnimationFrame(tick)}
+async function play(){if(requested>=2579)go(0);try{
+const waiting=movie=>new Promise(resolve=>{if(!movie.seeking)return resolve();movie.addEventListener('seeked',resolve,{once:true});setTimeout(resolve,1800)})
+await Promise.all([waiting(a),waiting(b)]);await Promise.all([a.play(),b.play()]);p.textContent='Ⅱ Jeda';tick()}catch{pause()}}
+p.onclick=()=>b.paused?play():go(requested);b.onended=pause;t.oninput=()=>go(+t.value);$('prev').onclick=()=>go(requested-1);$('next').onclick=()=>go(requested+1)
+$('full').onclick=()=>document.fullscreenElement?document.exitFullscreen():$('stage').requestFullscreen()
+function init(data){
+ const intervals=[...data.limits,[42,44],[74,75]],cards=[]
+ function select(j,run=true){selection=j;let [lo,hi]=intervals[j];cards.forEach((e,k)=>e.classList.toggle('on',j===k))
+ $('which').textContent=(j<7?'SAMBUNGAN 0'+(j+1):'REVISI ADEGAN')+'　 /　 '+lo+'–'+hi+' dtk';$('title').textContent=labels[j];$('note').textContent=notes[j]
+ $('score').innerHTML=j<7?'<small>PUNCAK PERUBAHAN TERANG</small><p class=num>'+fmt(data.awal[j])+' → '+fmt(data.baru[j])+'</p>':''
+ if(run){go((lo-1.1)*30);end=hi+1.1;play();$('stage').scrollIntoView({block:'nearest'})}else go((lo+hi)*15)
+ }
+ labels.forEach((l,j)=>{let el=document.createElement('button');el.innerHTML='<span>'+intervals[j][0]+' dtk</span>'+l;el.onclick=()=>select(j);cards.push(el);$('tabs').append(el)
+ if(j<7)$('chart').innerHTML+='<div class="row label"><b>'+l+'</b><span>'+fmt(data.awal[j])+' → '+fmt(data.baru[j])+'</span></div><div class=track><div style="width:'+data.awal[j]*1.25+'%"></div><div style="width:'+data.baru[j]*1.25+'%"></div></div>'
+ })
+ $('replay').onclick=()=>select(selection);select(0,false)
+}
+</script><script src=data.js></script></html>

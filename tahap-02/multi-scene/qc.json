@@ -1,0 +1,51 @@
+{
+  "dark": "",
+  "verified": true,
+  "width": 1920,
+  "height": 1080,
+  "duration": "86.000000",
+  "frames": 2580,
+  "pts": 2580,
+  "compared": 2580,
+  "diff": [],
+  "repeats": [],
+  "cuts": [
+    {
+      "frame": 240,
+      "sec": 8,
+      "changed": true
+    },
+    {
+      "frame": 510,
+      "sec": 17,
+      "changed": true
+    },
+    {
+      "frame": 750,
+      "sec": 25,
+      "changed": true
+    },
+    {
+      "frame": 1080,
+      "sec": 36,
+      "changed": true
+    },
+    {
+      "frame": 1500,
+      "sec": 50,
+      "changed": true
+    },
+    {
+      "frame": 1800,
+      "sec": 60,
+      "changed": true
+    },
+    {
+      "frame": 2160,
+      "sec": 72,
+      "changed": true
+    }
+  ],
+  "sha256": "d5a9a750524fcd5a8684e326bd9fdde5df84e322254a7eaea9873efcdd41ccc4",
+  "bytes": 137229491
+}

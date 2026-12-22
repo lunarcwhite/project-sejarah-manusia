@@ -1,0 +1,22 @@
+<!doctype html><html lang=id><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>02 · Dari fosil ke peta</title>
+<style>body{max-width:1080px;margin:4vh auto;background:#081318;color:#f4ebdc;font:16px/1.55 system-ui;padding:0 4%}a,small{color:#e9bd7d}h1{font:normal clamp(28px,5vw,48px) Georgia;margin:14px 0}video{width:100%;max-height:65vh;background:black;display:block;border-radius:8px}button{border:1px solid #596466;background:#15262d;color:inherit;border-radius:30px;padding:10px 16px;cursor:pointer;margin:5px 4px 12px 0}button.on{background:#f1c88d;color:#111}p{color:#bdcbce}img{width:100%}</style>
+<a href=index.html>← Evaluasi awal</a>　<small>02　/　REVISI 2</small>
+<h1>Dari fosil ke peta</h1>
+<button class=on id=v2>Revisi · Fokus bertahap</button><button id=v1>Sebelumnya · Potongan langsung</button><button id=ulang>Putar dari detik 3</button>
+<video controls playsinline preload=auto id=film src="tanda-v2.mp4"></video>
+<p>Ganti versi untuk membandingkan pada waktu yang sama. Perhatikan bagaimana tekstur gigi memudar dan relief Afrika muncul antara detik 3,45 dan 6,55.</p>
+<small>PENGUKURAN　/　DETIK 4–6</small>
+<p>Puncak perubahan piksel turun dari 20,628 ke 2,072. Lonjakan kecerahan turun dari 2,472 ke 0,858. Pengukuran memakai frame abu-abu 160 × 90 dengan skala 0–255. Kaitan antara fosil dan rute masih perlu dijelaskan lewat narasi.</p>
+<a href="tanda-v2.mp4">Video revisi</a>　<a href="ukur-lembut.json">Data per frame</a>
+<details><summary>Urutan gambar tiap setengah detik</summary><img src=lembut.jpg alt="Perpindahan dari fosil ke peta"></details>
+<script>
+const player=document.querySelector('video')
+for(const b of document.querySelectorAll('#v1,#v2'))b.onclick=()=>{
+if(b.classList.contains('on'))return
+const t=player.currentTime,go=!player.paused
+document.querySelector('.on').classList.remove('on');b.classList.add('on')
+player.onloadedmetadata=()=>{player.currentTime=t;if(go)player.play().catch(e=>{if(e.name!=='AbortError')console.warn(e)})}
+player.src=b.id==='v1'?'tanda-final.mp4':'tanda-v2.mp4'}
+document.querySelector('#ulang').onclick=()=>{player.currentTime=3;player.play().catch(e=>{if(e.name!=='AbortError')console.warn(e)})}
+</script></html>
+

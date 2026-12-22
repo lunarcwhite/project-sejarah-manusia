@@ -1,0 +1,16 @@
+<!doctype html><html lang=id><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><title>Perbandingan lanskap · Kota di tepi sungai</title>
+<style>*{box-sizing:border-box}body{max-width:1220px;margin:auto;padding:3%;background:#0b1418;color:#f2e4ce;font:16px/1.55 system-ui}a,small{color:#efc582;text-decoration:none}small{letter-spacing:2px}h1{font:clamp(30px,4vw,48px) Georgia;margin:16px 0}p{color:#bfd0cf}article{position:relative;overflow:hidden;border-radius:12px;aspect-ratio:16/9}video{width:100%;position:absolute;inset:0}#baru{clip-path:inset(0 0 0 50%)}i{position:absolute;left:50%;height:100%;border-left:2px solid #ffdba3;pointer-events:none}b{position:absolute;top:4%;background:#0b1418dc;padding:5px 11px;border-radius:6px;font-size:13px}input{accent-color:#e8bb78;flex:1;min-width:70px}label,footer{display:flex;align-items:center;gap:14px;margin:16px 0}button{border:0;border-radius:6px;padding:11px 18px;background:#efc582;color:#15222a;font-weight:bold;cursor:pointer}footer{flex-wrap:wrap}article input{position:absolute;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize}</style>
+<small>DEMO 02 &nbsp; / &nbsp; REVISI LANSKAP</small><h1>Kota di tepi sungai</h1><p>Geser garis untuk membandingkan sungai, tanah, dan vegetasi pada sudut kamera yang sama.</p>
+<article><video muted playsinline preload=auto id=lama src=kota-v3.mp4></video><video muted playsinline preload=auto id=baru src=kota-v4.mp4></video><i id=garis></i><b style="left:3%">V3</b><b style="right:3%">V4</b><input id=geser type=range aria-label="Batas perbandingan" value=50></article>
+<label><button id=putar>▶ Putar</button><input type=range id=waktu aria-label="Posisi video" min=0 max=11.96 step=.01 value=2.4><span id=jam>2,4 dtk</span></label>
+<footer><a href=kota-v4.mp4>Video revisi ↗</a><a href="demo-v4.html#kota">Demo WebGL ↗</a><a href=index.html>Dashboard awal ↗</a></footer>
+<script>
+const a=document.getElementById('lama'),b=document.getElementById('baru'),s=document.getElementById('geser'),t=document.getElementById('waktu'),p=document.getElementById('putar')
+for(const v of [a,b])v.onloadedmetadata=()=>v.currentTime=+t.value
+s.oninput=()=>{b.style.clipPath='inset(0 0 0 '+s.value+'%)';document.getElementById('garis').style.left=s.value+'%'}
+function label(){document.getElementById('jam').textContent=(+t.value).toFixed(1).replace('.',',')+' dtk'}
+function stop(){a.pause();b.pause();p.textContent='▶ Putar'}
+t.oninput=()=>{stop();a.currentTime=b.currentTime=+t.value;label()}
+a.ontimeupdate=()=>{if(!a.paused){t.value=a.currentTime;label();if(Math.abs(a.currentTime-b.currentTime)>.065)b.currentTime=a.currentTime}}
+a.onended=stop;p.onclick=()=>{if(!a.paused)return stop();if(a.currentTime>10.7)a.currentTime=b.currentTime=0;Promise.all([a.play(),b.play()]).then(()=>p.textContent='Ⅱ Jeda').catch(stop)}
+</script></html>

@@ -1,0 +1,29 @@
+<!doctype html><html lang="id"><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1">
+<title>Jejak Pertama · Ruang tinjau 02</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1280px;padding:32px 5%;background:#091117;color:#eee8dc;font:16px/1.55 system-ui}header,footer,nav,.row{display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap}header{padding-bottom:20px;border-bottom:1px solid #334048}small,.gold,a{color:#dfb978}small{letter-spacing:.16em;font-weight:600;font-size:11px}h1,h2{font:normal clamp(32px,5vw,58px)/1.1 Georgia;margin:32px 0 14px}h2{font-size:30px}p{color:#b7c5cc;max-width:78ch}video{display:block;width:100%;border-radius:8px;background:black;aspect-ratio:16/9}main{display:grid;grid-template-columns:2fr 1fr;gap:28px;margin:32px 0}aside{border-top:1px solid #b49057;padding-top:15px}button{color:inherit;cursor:pointer;background:#142129;border:1px solid #30404a;border-radius:5px;padding:13px;font:inherit}button:hover,button:focus{border-color:#dfb978}aside button{display:block;width:100%;text-align:left;margin-top:12px}button span{float:right;color:#dfb978}nav{margin-top:14px;justify-content:flex-start}output{font-variant-numeric:tabular-nums}a{text-underline-offset:4px}.row{padding:14px 0;border-bottom:1px solid #293942}.row span{color:#b7c5cc}footer{margin-top:36px;justify-content:flex-start}#sub{height:32px;text-align:center;color:#dfb978}summary{cursor:pointer} @media(max-width:780px){main{grid-template-columns:1fr}body{padding:20px 4%}}
+</style>
+<header><small>JEJAK PERTAMA &nbsp; / &nbsp; TAHAP 02</small><span>Uji teknis · Internal</span></header>
+<h1>Orbit dan lima gigi</h1><p>Uji komposisi WebGL, teks dan anotasi selama 10 detik. Kedua cuplikan dipilih untuk menguji render. Urutan cerita pilot masih terbuka.</p>
+<main><div><video controls playsinline preload=auto poster="S010.png" src="uji.mp4" id="v"></video>
+<nav><button id="prev" aria-label="Frame sebelumnya">−1 frame</button><button id="next" aria-label="Frame berikutnya">+1 frame</button><output id="pos">00:00 · S010</output></nav></div>
+<aside><small>TITIK PEMERIKSAAN</small>
+<button data-f="60"><span>00:02</span>Judul di atas globe</button>
+<button data-f="150"><span>00:05</span>Potongan ke foto</button>
+<button data-f="270"><span>00:09</span>Lima penanda gigi</button>
+<p>Untuk meminta revisi, sebutkan waktu dan perubahan yang Anda inginkan. Tombol langkah memindahkan posisi video sekitar satu frame.</p>
+<a href="uji.mp4">Buka MP4 tanpa suara ↗</a></aside></main>
+<h2>Hasil pemeriksaan</h2>
+<div id="hasil">Lihat <a href="qc.json">laporan pengujian</a>.</div>
+<p>Uji 24, 25 dan 60 fps memeriksa perhitungan waktu. Video dirender pada 30 fps. Teks uji memakai waktu contoh. Charon, musik dan efek suara belum terpasang.</p>
+<details><summary>Yang masih perlu ditinjau</summary><p>Atribusi tekstur Bumi, sumber elevasi dan izin penggunaan foto. Kesesuaian ilmiah posisi penanda perlu ditinjau terpisah. Detail geologi dan vegetasi jarak dekat ditunda. <a href="../audit-tahap-01-5/banding-v5.html">Buka versi kota terakhir</a>.</p></details>
+<footer><a href="laporan.md">Catatan tahap</a><a href="aset.json">Aset dan sumber</a><a href="timeline.json">Adegan</a><a href="teks-uji.srt">SRT uji</a><a href="qc.json">QC</a><a href="bukti.json">Verifikasi</a></footer>
+<script>
+const v=document.querySelector('video'),pos=document.querySelector('output')
+function frame(){return Math.min(299,Math.floor(v.currentTime*30+.0001))}
+function jump(i){v.pause();v.currentTime=(Math.min(299,Math.max(0,i))+.15)/30}
+for(let b of document.querySelectorAll('[data-f]'))b.onclick=()=>jump(+b.dataset.f)
+document.querySelector('#prev').onclick=()=>jump(frame()-1)
+document.querySelector('#next').onclick=()=>jump(frame()+1)
+v.ontimeupdate=()=>{let f=frame();pos.value=(f/30).toFixed(2).replace('.',',')+' dtk · '+(f<150?'S010':'S020')+' · '+f%150}
+</script><script src="hasil.js"></script></html>

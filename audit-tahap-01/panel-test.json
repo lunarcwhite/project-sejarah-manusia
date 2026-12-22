@@ -1,0 +1,95 @@
+{
+ "390": [
+  375,
+  375,
+  375,
+  375,
+  375,
+  375,
+  375,
+  375,
+  375
+ ],
+ "1280": [
+  1265,
+  1265,
+  1265,
+  1265,
+  1265,
+  1265,
+  1265,
+  1265,
+  1265
+ ],
+ "awal": [
+  "Sejarah Manusia · Audit produksi",
+  9,
+  1265,
+  6
+ ],
+ "engine": 10,
+ "semua": 230,
+ "cari": "1 dari 230 definisi",
+ "filter": "2 dari 230 definisi",
+ "matriks": [
+  29,
+  22
+ ],
+ "sel": "5 dari 230 definisi",
+ "visual": [
+  15,
+  true
+ ],
+ "laporan": [
+  [
+   "00-ringkasan-eksekutif.md",
+   3368
+  ],
+  [
+   "01-inventaris-engine.md",
+   12430
+  ],
+  [
+   "02-katalog-fungsi-animasi.md",
+   114638
+  ],
+  [
+   "03-matriks-reuse-merge-refactor.md",
+   24724
+  ],
+  [
+   "04-audit-duplikasi-dan-kompatibilitas.md",
+   5971
+  ],
+  [
+   "05-evaluasi-kualitas-visual.md",
+   8016
+  ],
+  [
+   "06-audit-kesiapan-produksi.md",
+   6742
+  ],
+  [
+   "07-audit-dataset-dan-lisensi.md",
+   7300
+  ],
+  [
+   "08-gap-analysis.md",
+   4178
+  ],
+  [
+   "09-rekomendasi-arsitektur.md",
+   6593
+  ],
+  [
+   "10-roadmap-pengembangan.md",
+   3528
+  ]
+ ],
+ "gap": 17,
+ "arsitektur": 2,
+ "roadmap": 12,
+ "indexAll": "4 hasil\n\nNAMA\tSUMBER\tKELOMPOK\tTINDAKAN\nL_marker\tterekam-sejara",
+ "reset": "Sejarah Manusia\nRUANG TINJAU   /   TAHAP 01\nRingkasan\nEngine\nFungsi\nMatriks\nVisual\nKesenjangan\nArsitektur\nRoadmap\nLapora",
+ "err": []
+}

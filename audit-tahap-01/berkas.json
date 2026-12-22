@@ -1,0 +1,3246 @@
+{
+ "100-ide-judul-video-sejarah.md": [
+  9304,
+  "94c5b4e594e48399a2155c4117d9bf4ac6771131eff5101d80eef3cafc9a7f8d"
+ ],
+ "100-ide-topik-konten.md": [
+  7220,
+  "86859d4521339a09c8d35882ce40a05a5a85492caf06d4f8b2dea2ffad12e0ef"
+ ],
+ "Batu-dan-Serpih.html": [
+  11652485,
+  "2ca39cc7a4784f1ace67feb51be8e35a5c66732289bb95e5b1151c659bec1e17"
+ ],
+ "Dunia-Para-Manusia.html": [
+  9520988,
+  "48734f175e05df148f332cb8d57bc2d8bad512449a69c82d06021d40dfa7d253"
+ ],
+ "Dunia-Zaman-Es.html": [
+  20082031,
+  "7e65be5b26fa2ef0bff730be698680d3a032a34f5519b54fb7c801ff2d32e177"
+ ],
+ "Evaluasi-10-Prototipe.html": [
+  2257166,
+  "d1287ad03da6c5861eb189b5429e32a7861a2f764d41ed05a0db219186c3f5b0"
+ ],
+ "Jejak-Pertama.html": [
+  16842744,
+  "a4311ea9ad781bcb745531b7dc45ee0ef67f06ff81ce031a3488169ab194a1d9"
+ ],
+ "kelemahan_dan_batasan_gemini.md": [
+  12970,
+  "32d20491326c9c2d555e1bb168020b4a9f96ebe7fd2a1d3c288456aed34ffcf8"
+ ],
+ "Lahirnya-Peradaban.html": [
+  20066893,
+  "535a77e356b3a3de50b97b3104c2a867fd85ae36de0d2f27920500d201597b51"
+ ],
+ "Ledi-Geraru.html": [
+  11601861,
+  "49f151847cef9db83f1bd3ef5f00d2b5033965c50fbefa7b266f8e67410f1e36"
+ ],
+ "Melampaui-Afrika.html": [
+  17667533,
+  "a1a62ce2bef70ccc3458a009bd7b18ac10cc29bfa8d44b37d6212d97c28e2610"
+ ],
+ "Orbit-Afrika.html": [
+  17197559,
+  "df1c1ef7b4b7b0aebf54339c0ca56f5d1c0323978057500436f7d997dc5bbeb5"
+ ],
+ "Revolusi-Kognitif.html": [
+  11092226,
+  "2de41cc05b263ab1919d38da41c232181bde1f0d462312508a6f90460339f5e0"
+ ],
+ "Revolusi-Pertanian.html": [
+  11961315,
+  "22ecea924a1e5279709333deb24ecc6fa52185de8da5432c192130c54aec4f53"
+ ],
+ "Sejarah-Manusia-Demo.mp4": [
+  662407,
+  "98d54fca7b6d4b29e5cb9d4c7c215cd451fe03519ac1f27448f9ce56e3cd7c38"
+ ],
+ "timeline-opening.jpg": [
+  27151,
+  "e7ab8a719478026710147c05a0197c6b5eaebeed50f3966a673b6faa629c3906"
+ ],
+ "Turkana-Purba.html": [
+  13854881,
+  "f0678d7933602f72e2d9180295d3369d82ac2eec2b2e22e27bb80c461241c821"
+ ],
+ "geo-story/GeoStory-Demo.html": [
+  21298170,
+  "3d237aa0c47305f0063bc105a9a594b236c222ef8e4b456c99361a70b764a5b0"
+ ],
+ "geo-story/GeoStory-MASTER-PROMPT-v2.2.md": [
+  14069,
+  "7a7acb46e3d4392d2bad399cb24cb99fd5dc1dcb20c0474289cd8a7d1f1dd950"
+ ],
+ "historical-map-animation/Historical-Map-Demo.html": [
+  15646519,
+  "8fe16f39fc755d9c113f2a50fd5c6ae8d2b6c4d342538de70fa8cd0fbf056cfb"
+ ],
+ "historical-map-animation/SKILL.md": [
+  6427,
+  "37cccf81ce9080ac5b3afc33833441bc1255b560980936bec6ed523a8e3efb7c"
+ ],
+ "nalarka-documentary-style/Nalarka-Demo.html": [
+  28648215,
+  "387d76cf486d61dc82a2333a456aa73afb56cac4bdbe56e9b14a633a48260fba"
+ ],
+ "nalarka-documentary-style/SKILL.md": [
+  18760,
+  "641394875c95efa034836f1411a3beabb5552a2fc4292f48b127c7b9c50fffae"
+ ],
+ "sejarah-manusia/SKILL.md": [
+  5071,
+  "c23eb2237d8a78645e567738f82850c1ee0863e46df1a96bca26648d524edfaa"
+ ],
+ "terekam-sejarah-studio/cloud_check.py": [
+  4394,
+  "0b3f32017efe0ba88029d9924fe5e466f9a5085b90c51006efa4ee074651c063"
+ ],
+ "terekam-sejarah-studio/editorial_demo.py": [
+  1182,
+  "cb26863ad7a2e524aa0e0d62a092398748480956a825699cd0913af0578472f8"
+ ],
+ "terekam-sejarah-studio/hq_demo.py": [
+  2098,
+  "b049cd1228262373704783dd74216a66c3529ef3238d98f59a1ecd05d1b74705"
+ ],
+ "terekam-sejarah-studio/ledger_helper.py": [
+  3696,
+  "be194e7594256890d91972aa969c7fe9423e2ff8793e802f06d09d37382ed792"
+ ],
+ "terekam-sejarah-studio/narration.py": [
+  18100,
+  "67c39001bc1bad4547153d20377f03ab83f56565706143d8c54f1e897ce4bf89"
+ ],
+ "terekam-sejarah-studio/requirements.txt": [
+  150,
+  "f4ffc2f804ceac18ef00f84ef448df0338eac7dc540e263a68695313ea0ff1a5"
+ ],
+ "terekam-sejarah-studio/SKILL.md": [
+  10445,
+  "7e169e7b034cd127a0b134550361b058e5d29fa2fd3fc40f13dfe1e22ccc1cb9"
+ ],
+ "terekam-sejarah-studio/studio.py": [
+  15337,
+  "79b29b7c7d745ef414924cd3d3e85baed955881e890ea2341ac5c4f78592fd2f"
+ ],
+ "terekam-sejarah-studio/Terekam-Sejarah-Demo.html": [
+  18117303,
+  "dde53ebda75cac2f7b4dec4d7b969a1c8b62470131aa2dd92cf8be2eb8efa7ea"
+ ],
+ "VintageDossier-Pack/CLAUDE.md": [
+  868,
+  "35ee36e829ac6c48ef55cfa61872b2d496c086dcdc9fa2af3a8c4a10bde72c83"
+ ],
+ "VintageDossier-Pack/MASTER-PROMPT.md": [
+  15751,
+  "44fae5d3079e2c0a85fa5eeb86553eb348fb4634aec256102c6b9cb1ede770fa"
+ ],
+ "VintageDossier-Pack/START-HERE.md": [
+  1942,
+  "7ffa4629ae0f79ef9b7710b8feb91f1387746b8ae7923c14b238c0d91a7139e0"
+ ],
+ "youtube-documentary-studio/SKILL.md": [
+  10966,
+  "4d60c9195f34c78d5189d8fdfc25953dc2b2ff1b3f788f009eacad512059d7df"
+ ],
+ "youtube-documentary-studio-v2/SKILL.md": [
+  25653,
+  "0ca1f9e7256ae4d80ff34f2496c7c311c190adccea94683f88bfa3f3ccbe3c42"
+ ],
+ "youtube-documentary-studio-v3/SKILL.md": [
+  19376,
+  "799148ce7deffda4fd515266a349b18d20a1d04b8368be54845b7746591bbf77"
+ ],
+ "youtube-documentary-studio-v3.1/SKILL.md": [
+  21556,
+  "a93db6dc20a0dff6ba5a607c75bc1a2c7476e04605e0bde519b537b7ba40ee89"
+ ],
+ "youtube-documentary-studio-v3.1/assets/depthshot.js": [
+  12239,
+  "c68e4cb208632e3692937674592a292b437815a60d5fbe4173a1999035ce441c"
+ ],
+ "youtube-documentary-studio-v3.1/assets/env3d.js": [
+  41349,
+  "389301ae049359e83e773c1c0d6143234427f429d9da5258694252d82c73e46b"
+ ],
+ "youtube-documentary-studio-v3.1/references/channel-brand-bible.md": [
+  15898,
+  "b536713289339fce38f214c3c60e87e9b2191a1f91056a27c925095de3322a3a"
+ ],
+ "youtube-documentary-studio-v3.1/references/engine-c-historical-atlas.md": [
+  11423,
+  "5ed9f1f1dd217713dbda066e381b11cb35cabe3d3bd9b9c0614de06b980fb402"
+ ],
+ "youtube-documentary-studio-v3.1/references/engine-d-dark-archival-collage.md": [
+  7927,
+  "70a96bdfa44ec9c9cf50b386bf911157d3a44424f773f2f31e994527e7df9937"
+ ],
+ "youtube-documentary-studio-v3.1/references/engine-e-newsroom-and-reenactment.md": [
+  8332,
+  "51a5293a1a21f3c241f4d70aaae82effb1fc93028456b4070a4ee30bc7ba76af"
+ ],
+ "youtube-documentary-studio-v3.1/references/engine-g-threejs-3d.md": [
+  2603,
+  "f11cafc37c5cdf76d42c6f5883ef36ad681c28f8f0df6c2319c1e4ed933bc561"
+ ],
+ "youtube-documentary-studio-v3.1/references/reference-archetypes.md": [
+  14413,
+  "9ef634afa326d45e0c1dd2ce6a09e2c31e025b568311bb3cc7e15216265c73af"
+ ],
+ "youtube-documentary-studio-v3.1/references/script-and-direction.md": [
+  17884,
+  "7646a3529d39f028ada53ae225538b8981ca00346493fcb117ee335474ae8043"
+ ],
+ "youtube-documentary-studio-v3.1/references/shot-patterns.md": [
+  3563,
+  "6d2db739fdf961c5c6a59b1de837a86b1ce93feb248b9d3e2b2789143a684aaf"
+ ],
+ "youtube-documentary-studio-v3.1/scripts/anchor_math.py": [
+  6105,
+  "a8e7dbf610441bdea5d55709177e776e78d51305e309d8936b2858056ffa2180"
+ ],
+ "youtube-documentary-studio-v3.1/scripts/audio_engine.py": [
+  30767,
+  "5292cf2ae44ddb13f77f8083670aeff51fddc0070d30e8b0f3f7d972be8df6a9"
+ ],
+ "youtube-documentary-studio-v3.1/scripts/finish.py": [
+  4693,
+  "d70017027f76675f3694691998bc76c79709ba0bbc4064309d48700704151bc8"
+ ],
+ "youtube-documentary-studio-v3.1/scripts/flash_check.py": [
+  2738,
+  "f75f89f9d8ed7b66d5f8fff09016ca64ab831dbab03c57f0b65c2ecbeaf2dbd0"
+ ],
+ "youtube-documentary-studio-v3.1/scripts/map_engine.py": [
+  10878,
+  "a83c64f21d0b2ae707adad25d9019bb2aa92bff78182ee990be95847bbfd59bc"
+ ],
+ "youtube-documentary-studio-v3.1/scripts/render_env3d.py": [
+  8357,
+  "9cf91ca7c8d7518620aeca1c051e1220603728fee9288a280b99b099467593ab"
+ ],
+ "youtube-documentary-studio-v3.1/scripts/silent_film.py": [
+  40852,
+  "ee7e88429b38b46d2b42bdee4e4ed8ad18b3a3c6f976555ba3493a9cbb56a6c9"
+ ],
+ "youtube-documentary-studio-v3.1/scripts/verify_master.py": [
+  9249,
+  "f283eafe09fad9a8cbc1c71f2d199869b6ae1be69b6667a8805efcbe4f8bc780"
+ ],
+ "youtube-documentary-studio-v3/assets/depthshot.js": [
+  12239,
+  "c68e4cb208632e3692937674592a292b437815a60d5fbe4173a1999035ce441c"
+ ],
+ "youtube-documentary-studio-v3/assets/env3d.js": [
+  41349,
+  "389301ae049359e83e773c1c0d6143234427f429d9da5258694252d82c73e46b"
+ ],
+ "youtube-documentary-studio-v3/references/channel-brand-bible.md": [
+  15898,
+  "b536713289339fce38f214c3c60e87e9b2191a1f91056a27c925095de3322a3a"
+ ],
+ "youtube-documentary-studio-v3/references/engine-c-historical-atlas.md": [
+  11423,
+  "5ed9f1f1dd217713dbda066e381b11cb35cabe3d3bd9b9c0614de06b980fb402"
+ ],
+ "youtube-documentary-studio-v3/references/engine-d-dark-archival-collage.md": [
+  7927,
+  "70a96bdfa44ec9c9cf50b386bf911157d3a44424f773f2f31e994527e7df9937"
+ ],
+ "youtube-documentary-studio-v3/references/engine-e-newsroom-and-reenactment.md": [
+  8332,
+  "51a5293a1a21f3c241f4d70aaae82effb1fc93028456b4070a4ee30bc7ba76af"
+ ],
+ "youtube-documentary-studio-v3/references/engine-g-threejs-3d.md": [
+  2603,
+  "f11cafc37c5cdf76d42c6f5883ef36ad681c28f8f0df6c2319c1e4ed933bc561"
+ ],
+ "youtube-documentary-studio-v3/references/reference-archetypes.md": [
+  14413,
+  "9ef634afa326d45e0c1dd2ce6a09e2c31e025b568311bb3cc7e15216265c73af"
+ ],
+ "youtube-documentary-studio-v3/references/script-and-direction.md": [
+  17884,
+  "7646a3529d39f028ada53ae225538b8981ca00346493fcb117ee335474ae8043"
+ ],
+ "youtube-documentary-studio-v3/references/shot-patterns.md": [
+  3563,
+  "6d2db739fdf961c5c6a59b1de837a86b1ce93feb248b9d3e2b2789143a684aaf"
+ ],
+ "youtube-documentary-studio-v3/scripts/anchor_math.py": [
+  6105,
+  "a8e7dbf610441bdea5d55709177e776e78d51305e309d8936b2858056ffa2180"
+ ],
+ "youtube-documentary-studio-v3/scripts/audio_engine.py": [
+  30767,
+  "5292cf2ae44ddb13f77f8083670aeff51fddc0070d30e8b0f3f7d972be8df6a9"
+ ],
+ "youtube-documentary-studio-v3/scripts/finish.py": [
+  4693,
+  "d70017027f76675f3694691998bc76c79709ba0bbc4064309d48700704151bc8"
+ ],
+ "youtube-documentary-studio-v3/scripts/flash_check.py": [
+  2738,
+  "f75f89f9d8ed7b66d5f8fff09016ca64ab831dbab03c57f0b65c2ecbeaf2dbd0"
+ ],
+ "youtube-documentary-studio-v3/scripts/map_engine.py": [
+  10878,
+  "a83c64f21d0b2ae707adad25d9019bb2aa92bff78182ee990be95847bbfd59bc"
+ ],
+ "youtube-documentary-studio-v3/scripts/render_env3d.py": [
+  8357,
+  "9cf91ca7c8d7518620aeca1c051e1220603728fee9288a280b99b099467593ab"
+ ],
+ "youtube-documentary-studio-v3/scripts/silent_film.py": [
+  40852,
+  "ee7e88429b38b46d2b42bdee4e4ed8ad18b3a3c6f976555ba3493a9cbb56a6c9"
+ ],
+ "youtube-documentary-studio-v3/scripts/verify_master.py": [
+  9249,
+  "f283eafe09fad9a8cbc1c71f2d199869b6ae1be69b6667a8805efcbe4f8bc780"
+ ],
+ "youtube-documentary-studio-v2/assets/depthshot.js": [
+  12239,
+  "c68e4cb208632e3692937674592a292b437815a60d5fbe4173a1999035ce441c"
+ ],
+ "youtube-documentary-studio-v2/assets/env3d.js": [
+  41349,
+  "389301ae049359e83e773c1c0d6143234427f429d9da5258694252d82c73e46b"
+ ],
+ "youtube-documentary-studio-v2/references/channel-brand-bible.md": [
+  13231,
+  "67b6a84a688aefdeadc129fa8f1b96b1821306fb67f871f50aa3dd5b535306cd"
+ ],
+ "youtube-documentary-studio-v2/references/engine-c-historical-atlas.md": [
+  8937,
+  "9b30b6718db1013cadf3d37afeec5c95d43b8a4b6458444457609ae957431136"
+ ],
+ "youtube-documentary-studio-v2/references/engine-d-dark-archival-collage.md": [
+  7927,
+  "70a96bdfa44ec9c9cf50b386bf911157d3a44424f773f2f31e994527e7df9937"
+ ],
+ "youtube-documentary-studio-v2/references/engine-e-newsroom-and-reenactment.md": [
+  8332,
+  "51a5293a1a21f3c241f4d70aaae82effb1fc93028456b4070a4ee30bc7ba76af"
+ ],
+ "youtube-documentary-studio-v2/references/engine-g-threejs-3d.md": [
+  2603,
+  "f11cafc37c5cdf76d42c6f5883ef36ad681c28f8f0df6c2319c1e4ed933bc561"
+ ],
+ "youtube-documentary-studio-v2/references/reference-archetypes.md": [
+  14413,
+  "9ef634afa326d45e0c1dd2ce6a09e2c31e025b568311bb3cc7e15216265c73af"
+ ],
+ "youtube-documentary-studio-v2/references/script-and-direction.md": [
+  17884,
+  "7646a3529d39f028ada53ae225538b8981ca00346493fcb117ee335474ae8043"
+ ],
+ "youtube-documentary-studio-v2/references/shot-patterns.md": [
+  3563,
+  "6d2db739fdf961c5c6a59b1de837a86b1ce93feb248b9d3e2b2789143a684aaf"
+ ],
+ "youtube-documentary-studio-v2/scripts/anchor_math.py": [
+  6105,
+  "a8e7dbf610441bdea5d55709177e776e78d51305e309d8936b2858056ffa2180"
+ ],
+ "youtube-documentary-studio-v2/scripts/audio_engine.py": [
+  31375,
+  "85426f425c0bb02919f3d306f1596ffb371029719ea1b8e597da6b3000e310c5"
+ ],
+ "youtube-documentary-studio-v2/scripts/finish.py": [
+  4693,
+  "d70017027f76675f3694691998bc76c79709ba0bbc4064309d48700704151bc8"
+ ],
+ "youtube-documentary-studio-v2/scripts/flash_check.py": [
+  2738,
+  "f75f89f9d8ed7b66d5f8fff09016ca64ab831dbab03c57f0b65c2ecbeaf2dbd0"
+ ],
+ "youtube-documentary-studio-v2/scripts/map_engine.py": [
+  10878,
+  "a83c64f21d0b2ae707adad25d9019bb2aa92bff78182ee990be95847bbfd59bc"
+ ],
+ "youtube-documentary-studio-v2/scripts/render_env3d.py": [
+  8357,
+  "9cf91ca7c8d7518620aeca1c051e1220603728fee9288a280b99b099467593ab"
+ ],
+ "youtube-documentary-studio-v2/scripts/silent_film.py": [
+  40852,
+  "ee7e88429b38b46d2b42bdee4e4ed8ad18b3a3c6f976555ba3493a9cbb56a6c9"
+ ],
+ "youtube-documentary-studio-v2/scripts/verify_master.py": [
+  9249,
+  "f283eafe09fad9a8cbc1c71f2d199869b6ae1be69b6667a8805efcbe4f8bc780"
+ ],
+ "youtube-documentary-studio/assets/depthshot.js": [
+  12239,
+  "c68e4cb208632e3692937674592a292b437815a60d5fbe4173a1999035ce441c"
+ ],
+ "youtube-documentary-studio/references/shot-patterns.md": [
+  3563,
+  "6d2db739fdf961c5c6a59b1de837a86b1ce93feb248b9d3e2b2789143a684aaf"
+ ],
+ "youtube-documentary-studio/scripts/audio_engine.py": [
+  19982,
+  "49f5dc03697a1ed0a6f7a0e6412ed7dd38fc8c90d676ecb2879926fea44d5814"
+ ],
+ "youtube-documentary-studio/scripts/finish.py": [
+  4693,
+  "d70017027f76675f3694691998bc76c79709ba0bbc4064309d48700704151bc8"
+ ],
+ "youtube-documentary-studio/scripts/flash_check.py": [
+  2738,
+  "f75f89f9d8ed7b66d5f8fff09016ca64ab831dbab03c57f0b65c2ecbeaf2dbd0"
+ ],
+ "youtube-documentary-studio/scripts/map_engine.py": [
+  10878,
+  "a83c64f21d0b2ae707adad25d9019bb2aa92bff78182ee990be95847bbfd59bc"
+ ],
+ "VintageDossier-Pack/00-setup/setup.sh": [
+  2836,
+  "3cd9fe8f0bbce0174d2975ff9056dd1c5362aa972c86cb1a28dff2c638fae0ed"
+ ],
+ "VintageDossier-Pack/01-assets/.keep": [
+  0,
+  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+ ],
+ "VintageDossier-Pack/02-videos/_ledger.md": [
+  1125,
+  "adc40f284d602725a2d265ec03c8daad4c7aa7130535d094f796ac19066eb28a"
+ ],
+ "VintageDossier-Pack/99-exports/.keep": [
+  0,
+  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+ ],
+ "VintageDossier-Pack/02-videos/_example-ww2/README.md": [
+  1004,
+  "79f5f650d7264de1ae04f1e6c1c4d160a9f3b8a33e9669ded83a08c72fade94a"
+ ],
+ "VintageDossier-Pack/02-videos/_example-ww2/timeline.json": [
+  4461,
+  "78ca0a9dbd04d08ebf43f540998010fa1541d8bea057472b07ff89d8500d8d81"
+ ],
+ "VintageDossier-Pack/02-videos/_example-ww2/words.json": [
+  1851,
+  "db40575b17ae5f173f5e4bb77103e4e71bf12e1c195efc0aad55bf6c28504dc4"
+ ],
+ "VintageDossier-Pack/02-videos/_example-ww2/World.tsx": [
+  12396,
+  "261beb969d8b20e8df2230a781f387431ce44a0192e1bd41275897624f0a8c17"
+ ],
+ "VintageDossier-Pack/00-setup/engine/package.json": [
+  406,
+  "e3811e47ae597337cea85d6fb0f726ad773a87d23806c147fa7be7ef7a68673c"
+ ],
+ "VintageDossier-Pack/00-setup/engine/remotion.config.ts": [
+  718,
+  "02816aa4b22da980dde3238e21a7b190ef6ce35e38c1bdc988af4c58584fb53b"
+ ],
+ "VintageDossier-Pack/00-setup/engine/tsconfig.json": [
+  234,
+  "075aac4f3e780a14a91fd458e2f2d1e674c4db63c83141d07540f67419117880"
+ ],
+ "VintageDossier-Pack/00-setup/tools/bench_render.sh": [
+  530,
+  "a99c2bb7a827eae78941bf2a904f7fb59c2fb6b459c940b3c584a91f67900468"
+ ],
+ "VintageDossier-Pack/00-setup/tools/contact_sheets.py": [
+  1723,
+  "451e49253f0f4191d1722c4cf185ba715cf3e5de14f633e64dd6df01bf644cf6"
+ ],
+ "VintageDossier-Pack/00-setup/tools/env_report.sh": [
+  1348,
+  "0f06f41a22541cf3458b7ccd5c8c245aa973bfe77aeaf3aae196ba94483e88e1"
+ ],
+ "VintageDossier-Pack/00-setup/tools/fetch_basemap.sh": [
+  749,
+  "820eed275f663d4cdefdff5c2378dcd2a7c3b00f8e604e3b828f29404fac3cc3"
+ ],
+ "VintageDossier-Pack/00-setup/tools/make_map.py": [
+  1985,
+  "5d0b7e50252db0ca187d3c7c9cc24aa04d6efa1c80afff8f193d2f5266f9ea2a"
+ ],
+ "VintageDossier-Pack/00-setup/tools/make_sfx_dossier.py": [
+  4778,
+  "941bb093a1cf82f1a355474d8898645582092de329316a597575b4c5d9ffbe4d"
+ ],
+ "VintageDossier-Pack/00-setup/tools/make_textures.py": [
+  1749,
+  "db8d17e758c3571d7f8944740a89ca2511443866f21d0cc861de5634c56b5049"
+ ],
+ "VintageDossier-Pack/00-setup/tools/mix.py": [
+  2180,
+  "a0995c69a2bf1500a3c2a21a112fbce440edae8e8daf365441d7c01b85c405a6"
+ ],
+ "VintageDossier-Pack/00-setup/tools/prep_prints.py": [
+  1488,
+  "906d59de7aadd896cf7b1861b8d124252709cf1844e2672320f8ca4cffe74c83"
+ ],
+ "VintageDossier-Pack/00-setup/tools/README.md": [
+  629,
+  "e134ba73a56d5579b49968aa0ea201ffd3a4128de0957a892a59ef93491684c9"
+ ],
+ "VintageDossier-Pack/00-setup/tools/render_long.sh": [
+  1233,
+  "604d9b3501cf45ac262023a9cbea7101eacc63146c68deb99a64aa9b395e7916"
+ ],
+ "VintageDossier-Pack/00-setup/tools/voice/align.py": [
+  2102,
+  "46f7075efe256bc2b3280552b66564a603978774da40ee375c621565722340c2"
+ ],
+ "VintageDossier-Pack/00-setup/tools/voice/trim.py": [
+  2349,
+  "b736d169c77862011b00bc002f3393787a085f6c9e115493053c641e9b087a0f"
+ ],
+ "VintageDossier-Pack/00-setup/engine/src/index.ts": [
+  92,
+  "b9900e8f2d9dd0508919db76ded7f60ef532157750339d786c3c395643fc6675"
+ ],
+ "VintageDossier-Pack/00-setup/engine/src/Root.tsx": [
+  392,
+  "9fcd7864f80bbc318044307fdad12bcc15da064ca0b3a3a358148b681358d5ba"
+ ],
+ "VintageDossier-Pack/00-setup/engine/src/selftest/SelfTest.tsx": [
+  1742,
+  "51afe878a88d504f329445e5ae15922f26eee4b8d0f8662acb6d2be9602e7004"
+ ],
+ "VintageDossier-Pack/00-setup/engine/src/styles/dossier/kit.tsx": [
+  29662,
+  "e87512f78ff71ccda1543e2a41a837b4e64d3337a4420be42ba6aaf31f2d9731"
+ ],
+ "VintageDossier-Pack/00-setup/engine/src/styles/dossier/tokens.ts": [
+  1089,
+  "b685a7d0fd94e9007b8eff4615d7ca9a43d95edc68aec5a0cf7e225e1529ed6f"
+ ],
+ "VintageDossier-Pack/.claude/skills/dossier-creative-toolkit/SKILL.md": [
+  3449,
+  "b867fd43b8537a2ddf33219e3e153c0b8da8582e4c81e7c7bdc4b2585a23a014"
+ ],
+ "VintageDossier-Pack/.claude/skills/dossier-pipeline/SKILL.md": [
+  5786,
+  "81675feef54afd4a48ff56e747e4f4d7dfa1f1c839ef6a00438e8347a5f1d4a5"
+ ],
+ "VintageDossier-Pack/.claude/skills/dossier-script/SKILL.md": [
+  2915,
+  "93cb9d75ddeb8440bad09acfd26420c503834c4c211ae175ec769c07fc7c4e66"
+ ],
+ "VintageDossier-Pack/.claude/skills/dossier-style/SKILL.md": [
+  1399,
+  "c2d6eb134504ced08cd9fd7426ed91a113e84cb6b9b24bc85e58366482786e2c"
+ ],
+ "VintageDossier-Pack/.claude/skills/dossier-voice-sync/SKILL.md": [
+  1312,
+  "ad47ce1361fa9c598a6f76af686cd5fce1908913a3f75ea8444a908598111d88"
+ ],
+ "terekam-sejarah-studio/config/channel.json": [
+  1703,
+  "1fcf1564e3faa291535a3ab09f6ad85d4eb7ed4a25c48983e3f633b82cd2bfda"
+ ],
+ "terekam-sejarah-studio/engine/__init__.py": [
+  31,
+  "45cf23530a39a34cd75a1b69172066a075f29b2f46f7e5301da608a6a75221e6"
+ ],
+ "terekam-sejarah-studio/geo/build_plate.py": [
+  15611,
+  "efab9ff87a5f1be2004fad04c077922d0f9c8ae3554e3fb2e9437fcc9e33d66e"
+ ],
+ "terekam-sejarah-studio/geo/hq.py": [
+  6493,
+  "eb7e24a882538ad3863caabd70d7cd94d9987af9646e731baa1ed4bd97791439"
+ ],
+ "terekam-sejarah-studio/geo/proj.py": [
+  1216,
+  "8a103a428e631c731c9565fabbf35accd9acaf5b80b28ad73b904757a5e5114c"
+ ],
+ "terekam-sejarah-studio/geo/snap.py": [
+  2796,
+  "608b3083569f7b8d80c4c4e8402e5350789dc0c928055067868048b2408fdc4d"
+ ],
+ "terekam-sejarah-studio/geo/__init__.py": [
+  43,
+  "4135cf0900678ceb6c4b70c239d0f604548e69908fac153be879dfe1023e1424"
+ ],
+ "terekam-sejarah-studio/pipeline/actors.py": [
+  3177,
+  "7f68624be9c75186a2fab7bc4a8a3bec215200163260b839ab106bbe01133cab"
+ ],
+ "terekam-sejarah-studio/pipeline/archive_audio.py": [
+  3777,
+  "b13a03a5bc322f4efedfbe1fc9f2f8e0af445265b36152977b5b440b9559e848"
+ ],
+ "terekam-sejarah-studio/pipeline/atlas.py": [
+  14930,
+  "06fe8908b14a7fcc098d2f55d35ac4f48003f0a27482d6c5059381154990699b"
+ ],
+ "terekam-sejarah-studio/pipeline/board_effects.py": [
+  14317,
+  "b5feb3ad181d4f0666096ac82507b4420b31167b701252f5aa91026e0565968a"
+ ],
+ "terekam-sejarah-studio/pipeline/board_film.py": [
+  7246,
+  "70dc53f3b3f079ee534918c766eaae065f7665e9e1473810c8432d049a967b15"
+ ],
+ "terekam-sejarah-studio/pipeline/board_map.py": [
+  19538,
+  "2f3d9a09ee1fc4f8b4ddd344199374692da1e3bf9a0ed4ff6e1ff469cbc81ebf"
+ ],
+ "terekam-sejarah-studio/pipeline/board_map_motion.py": [
+  16548,
+  "84ddd7b9abc9fae5fbf140d4124a1b05056eb43f432bf8601ea983b797204acb"
+ ],
+ "terekam-sejarah-studio/pipeline/board_sfx.py": [
+  8485,
+  "bee619f06ee2f6c28744496d1cc319e30eac4253a0fb30b03497478470a7d7d3"
+ ],
+ "terekam-sejarah-studio/pipeline/board_svg.py": [
+  2302,
+  "42ee04f44427137eb98a52494349c40b654e24580c22440a3c0784e7f53b929c"
+ ],
+ "terekam-sejarah-studio/pipeline/cache.py": [
+  1263,
+  "e7318291eafc6890423ed32af152a354f43dd78c8ab2e4994e46c22bd7a86b73"
+ ],
+ "terekam-sejarah-studio/pipeline/camera.py": [
+  6103,
+  "8b1a5efeaf2b8d802ca4b1f83348819109f44acb799e9daf49389c7809b74a28"
+ ],
+ "terekam-sejarah-studio/pipeline/chapter_board.py": [
+  3077,
+  "6028fbaf73440ec4ade368c8f23823783f696f20f12bc987b21c1559d19b1abd"
+ ],
+ "terekam-sejarah-studio/pipeline/checks.py": [
+  7697,
+  "1196f5b0c40cf4f8090d3069bc373fb7ebc1f240add948ca4fd39a59cb74e1ff"
+ ],
+ "terekam-sejarah-studio/pipeline/delivery.py": [
+  8999,
+  "194ed612587280b9e3ca1362a77532572b1f736cec06f30acbd1430b8e7872c6"
+ ],
+ "terekam-sejarah-studio/pipeline/director.py": [
+  14707,
+  "5d061b54cfe6c6e4c387ec34b49a71fe961629fe9b787f7bca836f6777461de5"
+ ],
+ "terekam-sejarah-studio/pipeline/editorial.py": [
+  26013,
+  "927bcec8e7542cf4e6f99074893c8d1c1ce56e1cee82c7e45adaac2b090a37c1"
+ ],
+ "terekam-sejarah-studio/pipeline/episodes.py": [
+  6805,
+  "d33176f863afbf0301afa5084442d281260a0787ba86fc6e4aaf386823d61172"
+ ],
+ "terekam-sejarah-studio/pipeline/evidence_board.py": [
+  23921,
+  "bc8acaa197b808a12f88c03b2f204268eb1c96e987b940c6251bdca0a3928090"
+ ],
+ "terekam-sejarah-studio/pipeline/finishing.py": [
+  4122,
+  "bbe9cac5da8cc3bfe1c99c0ef477ded898d2f4a7a396a316caff5fd9350b521d"
+ ],
+ "terekam-sejarah-studio/pipeline/forced_voice.py": [
+  2463,
+  "39c1e97d183724e7937bb48fed3ce17b3e233b111adfb2e66c56ae845ce0342d"
+ ],
+ "terekam-sejarah-studio/pipeline/hq.py": [
+  5637,
+  "2cbd1bc0998101a288055ed3f66d4a601db4ea1ace06c66a3cdfcbe6a04857c9"
+ ],
+ "terekam-sejarah-studio/pipeline/hq_render.py": [
+  5334,
+  "cadbff9412e86a73a7617f6a67acec70846ec25edb3a6a14558b00f5ab739f6f"
+ ],
+ "terekam-sejarah-studio/pipeline/inserts.py": [
+  5479,
+  "a17c02da843fcd7c15f6a16407994c0eb7d99664b28c7d64c0df4f020121736d"
+ ],
+ "terekam-sejarah-studio/pipeline/labels.py": [
+  4798,
+  "f910625da8b7857f6ca7156ce77b610d1c98845316d0072bbdc62a3589ef874f"
+ ],
+ "terekam-sejarah-studio/pipeline/media.py": [
+  8488,
+  "66ea90a6d063fee43fe9db7756a90ab7ba843141cf058ec95d48c79559bff182"
+ ],
+ "terekam-sejarah-studio/pipeline/music_transitions.py": [
+  3264,
+  "7ac0a6f58bdc692d35fd482d5a260febf0ea21ef4c00e6dc33040472a78527ee"
+ ],
+ "terekam-sejarah-studio/pipeline/package.py": [
+  21270,
+  "f83c391eaa6f4a263e9cf4d3e7c5447d4e0284a06825ffcb9e315bad4de8221c"
+ ],
+ "terekam-sejarah-studio/pipeline/paper_document.py": [
+  6483,
+  "9b1758890af806956ee480dc8f9b2b1b87cb844512e9964e61cb5a42f4114d14"
+ ],
+ "terekam-sejarah-studio/pipeline/research.py": [
+  2265,
+  "5767771d9b8ac04723200e7624a6247dc62a305d03dd8b4aa66c6555a01f8b26"
+ ],
+ "terekam-sejarah-studio/pipeline/script_engine.py": [
+  4990,
+  "d88b458bfa6f3fd48764989fdad87cd6fef218d09ed554a95383fe560bc2b57f"
+ ],
+ "terekam-sejarah-studio/pipeline/sound.py": [
+  13967,
+  "fc951a6db290f7a18946bdf9156ae8bff8f99ad26d8a1841ffa528fd5d1b49e1"
+ ],
+ "terekam-sejarah-studio/pipeline/stage.py": [
+  10172,
+  "ab371a618c1adf844e172bbbb28179e7fed986c8b88f56b34f6884a8157dd690"
+ ],
+ "terekam-sejarah-studio/pipeline/tracking.py": [
+  10365,
+  "cfb9c10f916464853f95513fcd9b9a4b681a57ddbc842cb8f81b3569741003b9"
+ ],
+ "terekam-sejarah-studio/pipeline/visual.py": [
+  28629,
+  "6d9e719a1ac73ea68998ea1518d9118c63798560fdb310718523acb035571073"
+ ],
+ "terekam-sejarah-studio/pipeline/voice_trim.py": [
+  3893,
+  "3c20b32822140017e7313920aa2f3f57d799d121a05edf2f8539921cc64c4538"
+ ],
+ "terekam-sejarah-studio/pipeline/world.py": [
+  24422,
+  "c44bdf34046b68f695426716544cc30377e2072813da08cd41618ca3a86cf673"
+ ],
+ "terekam-sejarah-studio/pipeline/__init__.py": [
+  35,
+  "a06ab0a513b134c4b072d7334170b33df3dec7724aff378a54afa6311e6df650"
+ ],
+ "terekam-sejarah-studio/references/adaptive.md": [
+  30637,
+  "0b744d2709416beae5513d99ec813bc0c32489512ab4989f1e332cf7e3dfe77b"
+ ],
+ "terekam-sejarah-studio/references/channel-brand-bible.md": [
+  9344,
+  "aeb09541df0eef3ae7c024db0490eb7e2a949940fe2f6cb0949f0f25bd945a6e"
+ ],
+ "terekam-sejarah-studio/references/geostory-ref.md": [
+  42923,
+  "eeaf88bf98536beb928d3760b92f814f37b34ddddabe924e14e7d1294ada49f8"
+ ],
+ "terekam-sejarah-studio/references/hq.md": [
+  5239,
+  "68dd93672037accdc0a17b0dbe2a4237a2af674f0c826c90fa988d8097ec1830"
+ ],
+ "terekam-sejarah-studio/references/hybrid-narrator.md": [
+  3870,
+  "52b122d2c9284380649eba1ff747866e03e1a0585ac4fbe5c1da84f810de800f"
+ ],
+ "terekam-sejarah-studio/references/map-first.md": [
+  7861,
+  "e08433df11a094babca1d5c0007cf6240b64b99a99a44b57bac9ea80ebc427bb"
+ ],
+ "terekam-sejarah-studio/references/media.md": [
+  3263,
+  "257550f0632152391ce2ea73a9a692735aa9c88840c06f8d1b2a01ea29de458b"
+ ],
+ "terekam-sejarah-studio/references/production-v5.md": [
+  21473,
+  "091503f43b5715447ebf769720072b3dfcaeae8e508c45a412fbe2b6968e3563"
+ ],
+ "terekam-sejarah-studio/references/reference-archetypes.md": [
+  11238,
+  "53843faa45c9a70c4605d1fdb3c10a7f398a3024e4209bdbaa1a96a072f13e3f"
+ ],
+ "terekam-sejarah-studio/references/script-and-direction.md": [
+  13476,
+  "498da326215ac22685eacb6bd75455a4f37cee93068ea16e5f6b6a0533d6894d"
+ ],
+ "terekam-sejarah-studio/references/v6.md": [
+  3454,
+  "fccef8f4858c84fdabafa63280db39da469591000e396f626b9eb53075821cad"
+ ],
+ "terekam-sejarah-studio/references/v61.md": [
+  6596,
+  "4ba9e22d87b16cfd3f1e0f8a6c5aee46ec99cefa151be3637466f12df9a0875f"
+ ],
+ "terekam-sejarah-studio/references/voice-master.md": [
+  6253,
+  "aee9fd36752d18c9fe9903905c40ecc49606eb246d95ccb6cc6c9c06c25a551a"
+ ],
+ "terekam-sejarah-studio/references/world-tour.md": [
+  3929,
+  "353976a82e132b12e4d7e4c8a0d8d51e581053cf4e4e0c804a1bd7c9e8f618bf"
+ ],
+ "terekam-sejarah-studio/scripts/audio_engine.py": [
+  1761,
+  "9713e8991821743d25422db58dc039429b414f580b8458f704e0af97f8d2b831"
+ ],
+ "terekam-sejarah-studio/scripts/bench_render.py": [
+  3762,
+  "2583a045739235257c99460bd9e6973fe0e6cf15cdacc7bd99042fc0272e17a2"
+ ],
+ "terekam-sejarah-studio/scripts/contact_sheets.py": [
+  5174,
+  "6c64a58f63bfcb6e6c8c69928aa8771507e37a41934d86d964e7e26c848ca94d"
+ ],
+ "terekam-sejarah-studio/scripts/export_boundaries_svg.py": [
+  3432,
+  "f651d9823b68d73c7f732bd5e4c2124076eea8e06f59898cb3a29222d241a1e6"
+ ],
+ "terekam-sejarah-studio/scripts/extract_sprite.py": [
+  3781,
+  "e3e3194ca71a7948dd7770d764eedb9236c1d7029f322d1f5935b4e7ed337151"
+ ],
+ "terekam-sejarah-studio/scripts/fetch_historical_map.py": [
+  5971,
+  "27ee9056bced0b15d7fa6285b46b81163d2b42a39ca882856552f88a2093bc8e"
+ ],
+ "terekam-sejarah-studio/scripts/geo_snap.py": [
+  974,
+  "483d930e2965f1b614428222dd5cf1510d6df7c36cbc13422617789ccdb1b8ab"
+ ],
+ "terekam-sejarah-studio/scripts/import_map_detail.py": [
+  9531,
+  "4b7ebae1d373d302d3b3d3e971fa498a7a221cbe9f28868f3add38f456474d89"
+ ],
+ "terekam-sejarah-studio/scripts/make_sfx_dossier.py": [
+  1338,
+  "bb45c5acd94c56c15f737d43f746e4b82fe614791a3fa6aa988be6117212d399"
+ ],
+ "terekam-sejarah-studio/scripts/make_textures.py": [
+  2225,
+  "7c287c59062d7ef47f4c43a0bfcfb68a6bb948d7bb4210c9e7608040b27b292f"
+ ],
+ "terekam-sejarah-studio/scripts/mix_dossier.py": [
+  4773,
+  "9bae487e123c02492d6df012ac02bc9a5fb941a55b6033543dfd30a7d38e0882"
+ ],
+ "terekam-sejarah-studio/scripts/prep_prints.py": [
+  2517,
+  "a1cda2a88ece3f7888bd6f56be4de1fe865952daf0949033495d683eea5e3f1d"
+ ],
+ "terekam-sejarah-studio/scripts/score.py": [
+  1239,
+  "998aff100c1ee8cff80ebd7460787d6a443d105b085db5d19591e525525c410d"
+ ],
+ "terekam-sejarah-studio/scripts/verify_master.py": [
+  13360,
+  "2aab20d5a75ff1726f6aae2b5c8f05bb744df2c8808cca0737d104bb30c5e0aa"
+ ],
+ "terekam-sejarah-studio/templates/arsip-sinematik.json": [
+  1770,
+  "006d97903a68f5672628f41e7178ab1a81ebd5224a3ba16a751b2d940d8f32ac"
+ ],
+ "terekam-sejarah-studio/templates/editorial.json": [
+  2178,
+  "65b2defec60432d680c2506d40a73b13e98f32a22b98d1315ca72c2f4da23a84"
+ ],
+ "terekam-sejarah-studio/templates/flight-v6.json": [
+  3840,
+  "432eb60d8574252b69de97b02bc6e0dba1f14eab56692ab5c6505d636e5d737b"
+ ],
+ "terekam-sejarah-studio/templates/laut-jawa-hq.json": [
+  5081,
+  "674e5b348f1e8c0973c3461c597c768b261d930b33396e602c675ba3614a2e04"
+ ],
+ "terekam-sejarah-studio/templates/pacific.json": [
+  3144,
+  "a37e058f5c0bb547476cdf1edbaf480328cbc6382d35472f4d3939982379538b"
+ ],
+ "terekam-sejarah-studio/tests/test_regression.py": [
+  8125,
+  "26926b8df11c3a6c901562892c4ae0ed2d7d7d8e5502a0b5dd01e7b0c420f8f1"
+ ],
+ "terekam-sejarah-studio/templates/dossier-cable/atlantic.geojson": [
+  1812,
+  "1bc451037d29956605fba9ffbec0680c2703136bdab298006f7cf79a8c960b35"
+ ],
+ "terekam-sejarah-studio/templates/dossier-cable/cable.png": [
+  11032,
+  "090d34a18ad57138b5f4f811c90acdab4d4129a695ae5a905a8f8945c39fe8af"
+ ],
+ "terekam-sejarah-studio/templates/dossier-cable/document.png": [
+  26869,
+  "1e7114a60ffa948f6b24069a5de53a2d9e968deb91fa968a5d4abf0b1f4ae307"
+ ],
+ "terekam-sejarah-studio/templates/dossier-cable/mix-timeline.json": [
+  405,
+  "945244052f07cc0218bf8e4bc773477e099799057ecd0290bb2968ab52d7c331"
+ ],
+ "terekam-sejarah-studio/templates/dossier-cable/project.json": [
+  3952,
+  "b0995bb1dd02a4f300ab4c01ab9c81fced97da2e8d1e34e9686275c5693769e3"
+ ],
+ "terekam-sejarah-studio/templates/dossier-cable/README.md": [
+  1549,
+  "d8275118268384a5b9270ef90dea88e5bbba59d6929354fe0237322cb3fccab3"
+ ],
+ "terekam-sejarah-studio/templates/overlay/japan.jpg": [
+  61058,
+  "3ef49a052196d96e8134e760213fda54181efc65f92218dcc6c768524e5fec1e"
+ ],
+ "terekam-sejarah-studio/templates/overlay/project.json": [
+  2651,
+  "0866405c77abe077ca1e83357332dfbb8032be8d4285d178f08176b0a456130d"
+ ],
+ "terekam-sejarah-studio/templates/dossier-cable/voice/line1.json": [
+  710,
+  "53fa1e7b2ee27ec93321dfa4fdf528fa61bcf26ce94c0d51978c18df0f1d6cf2"
+ ],
+ "terekam-sejarah-studio/templates/dossier-cable/voice/line1.wav": [
+  238570,
+  "99f7cba5a1eec88ca187222b3ef030a8c59320e023bd9d9dc071394bc04eb2fa"
+ ],
+ "terekam-sejarah-studio/templates/dossier-cable/voice/line2.json": [
+  774,
+  "c419122e79dc49befbb070e252c04a83923d10cb14e5eee469636e2987c396ff"
+ ],
+ "terekam-sejarah-studio/templates/dossier-cable/voice/line2.wav": [
+  212546,
+  "eeb637d2a84854e2521a84370662861ba8f7a4564f055e2d17759aa8aa4ab08a"
+ ],
+ "terekam-sejarah-studio/templates/dossier-cable/voice/spoken.json": [
+  4,
+  "e3566b3a06430868d71e9287dfd6c6c520a3da027aabea01951d407ee131dc2f"
+ ],
+ "terekam-sejarah-studio/scripts/__pycache__/audio_engine.cpython-313.pyc": [
+  3217,
+  "410ca36fc499d2facd9d35e1d391db216dab83c513b39946b8df4c6cd13c709b"
+ ],
+ "terekam-sejarah-studio/scripts/__pycache__/score.cpython-313.pyc": [
+  2781,
+  "a7a43c5a17d37f0ec2e1240f061f4f992fef3fe6b26d2eb4ae3a3d3b370c5a6f"
+ ],
+ "terekam-sejarah-studio/pipeline/__pycache__/actors.cpython-313.pyc": [
+  6757,
+  "af1626f10cc12984f374b04b0cd5c19d72251dc198ba5f1ff12cc4ca06cfe598"
+ ],
+ "terekam-sejarah-studio/pipeline/__pycache__/archive_audio.cpython-313.pyc": [
+  6850,
+  "9a6a577740f9b73c74ad7c095bd17b24d0bb7d86ce4bccd043cb9da0649dabd6"
+ ],
+ "terekam-sejarah-studio/pipeline/__pycache__/atlas.cpython-313.pyc": [
+  26167,
+  "493aad11c35c296341b573cecfb9ff02b26502aa3ce9fff3b0f9129bb8bff7fb"
+ ],
+ "terekam-sejarah-studio/pipeline/__pycache__/board_effects.cpython-313.pyc": [
+  23064,
+  "cfa111d71594c91d921639963ae1655b00a352e9dab48d47d49f7c88e071d3ac"
+ ],
+ "terekam-sejarah-studio/pipeline/__pycache__/board_film.cpython-313.pyc": [
+  14788,
+  "65b9fab45ee954f4ad0f38511397ea04098974238a9f119e4d4b188e16ebf620"
+ ],
+ "terekam-sejarah-studio/pipeline/__pycache__/board_map.cpython-313.pyc": [
+  33692,
+  "5a794c032561e9a5be56d7233b846184563f390d4da9f406b4a248c8d39f6167"
+ ],
+ "terekam-sejarah-studio/pipeline/__pycache__/board_map_motion.cpython-313.pyc": [
+  27852,
+  "6f9a25261c1a74e3777a7f564dc13d11b3c6ef80d1eb956b1f0b66fdafbe9e17"
+ ],
+ "terekam-sejarah-studio/pipeline/__pycache__/board_sfx.cpython-313.pyc": [
+  16168,
+  "7242d65be22fb1e63f017d26b557cd66619cf59aaf3dc4a799bd0d353dc5ec06"
+ ],
+ "terekam-sejarah-studio/pipeline/__pycache__/board_svg.cpython-313.pyc": [
+  5918,
+  "cb4d1948839a6bfb866f299a2eceffc42c602442eeae0aeb818f4ddcbb352b7e"
+ ],
+ "terekam-sejarah-studio/pipeline/__pycache__/camera.cpython-313.pyc": [
+  11338,
+  "fe852539e5fede02b6fb336f8f886512f7d089ba2109019a67e07b722f3b1624"
+ ],
+ "terekam-sejarah-studio/pipeline/__pycache__/chapter_board.cpython-313.pyc": [
+  5495,
+  "67a5e182bc924227aaab6b396553eedf279ca9b91850165b55427dc510f536cc"
+ ],
+ "terekam-sejarah-studio/pipeline/__pycache__/director.cpython-313.pyc": [
+  24168,
+  "3df857c003c2fc40df4a5342517781820f7a433ae9e7adc5806fdb6a5f5d20dc"
+ ],
+ "terekam-sejarah-studio/pipeline/__pycache__/editorial.cpython-313.pyc": [
+  51193,
+  "68f3d87e64fe4af44e7d5cfad8fbaa8168c0771e08e88bc00bbee465baab23fc"
+ ],
+ "terekam-sejarah-studio/pipeline/__pycache__/evidence_board.cpython-313.pyc": [
+  40772,
+  "a5b83dcc03eb94da7bddac887b0d21ddb1d3f8e36999cc729e241031d3401af7"
+ ],
+ "terekam-sejarah-studio/pipeline/__pycache__/finishing.cpython-313.pyc": [
+  8694,
+  "22d63f4d4aecf27ef73312a240da83a05d8a2d75814aad0f520921fcdcd1d957"
+ ],
+ "terekam-sejarah-studio/pipeline/__pycache__/inserts.cpython-313.pyc": [
+  11668,
+  "0a994e324c9aae7251c83d60ecaea20777e73bb61e8c7bfd8f2a3582ca89c27e"
+ ],
+ "terekam-sejarah-studio/pipeline/__pycache__/labels.cpython-313.pyc": [
+  7820,
+  "7b984bf922a9e2fa0554b8f00da963a784079d942ef3d7f671860b6104d9e834"
+ ],
+ "terekam-sejarah-studio/pipeline/__pycache__/media.cpython-313.pyc": [
+  13631,
+  "02a7c79ac4e37a484ca831f4a01e0226890399c062c001fd78f1ed7dbfabe33b"
+ ],
+ "terekam-sejarah-studio/pipeline/__pycache__/music_transitions.cpython-313.pyc": [
+  5783,
+  "a92111357d8086f94a958f5d6f74ecb1156cbb47c30020651628b988a6b4af6a"
+ ],
+ "terekam-sejarah-studio/pipeline/__pycache__/paper_document.cpython-313.pyc": [
+  12393,
+  "ea30c001a6f3c2ffc56c1de6c3d24d34dffc841a7618c12fb8eee7e47dd317de"
+ ],
+ "terekam-sejarah-studio/pipeline/__pycache__/sound.cpython-313.pyc": [
+  25828,
+  "b52917a78cb798d094343b0c0a8ccc2b33189c1a9d1fffe9239b603f9d807a80"
+ ],
+ "terekam-sejarah-studio/pipeline/__pycache__/visual.cpython-313.pyc": [
+  49889,
+  "88a2e07817d42e19eb9b5c00823c8b08047dde8021164ed97aaf8384595897ca"
+ ],
+ "terekam-sejarah-studio/pipeline/__pycache__/world.cpython-313.pyc": [
+  44849,
+  "29fbb1843d6b1efa719f8ab0912d25b7c66fbe4f61cab8523b8ad70e773ea3ef"
+ ],
+ "terekam-sejarah-studio/pipeline/__pycache__/__init__.cpython-313.pyc": [
+  234,
+  "80a496c905eb27173ec891199b4d2d06f4fa6c34a24f4986690a062df46c43b2"
+ ],
+ "terekam-sejarah-studio/geo/__pycache__/proj.cpython-313.pyc": [
+  3935,
+  "64b2c826747a28d20aa67c7053f417063dcf7208ce3eb07489474ad2db8e5af3"
+ ],
+ "terekam-sejarah-studio/geo/__pycache__/__init__.cpython-313.pyc": [
+  237,
+  "b609c4b1d23fd360fcd2bb4a11b72ff46a2afe6ba904b69a76f3d1091c07c7bb"
+ ],
+ "terekam-sejarah-studio/engine/geo/proj.py": [
+  1200,
+  "a226acc56217568ab02d26d572f666394ec7fae791f185906a2d4e527e5e61a6"
+ ],
+ "terekam-sejarah-studio/engine/geostory/audio.py": [
+  14306,
+  "5c81ef8d47de25018301d69a256bcdbf6db4629a25070b2ac8227252b6081e00"
+ ],
+ "terekam-sejarah-studio/engine/geostory/build.py": [
+  5322,
+  "5377c349e135beb06e243a0c2e3185998f4e12ec3eb440354b67841b168cbcf2"
+ ],
+ "terekam-sejarah-studio/engine/geostory/clouds.py": [
+  3194,
+  "9ddfac7f7de1ab9af5a8ad4b73dcd213c8132433318c547e66cd3304c4513c95"
+ ],
+ "terekam-sejarah-studio/engine/geostory/core.py": [
+  19309,
+  "4b3be9b4629140154f4a942bd6292f9563ec91d39f77a165ffa74a4cc94154a8"
+ ],
+ "terekam-sejarah-studio/engine/geostory/helpers.py": [
+  5116,
+  "f223cc68a6c7a98a4ddd0005f45167b58c3de5c990f48495333df3e378525720"
+ ],
+ "terekam-sejarah-studio/engine/geostory/mapfx.py": [
+  34936,
+  "bdb6829b288577f8573c52313bf7fce12f82c71a463720e14650241dc7393803"
+ ],
+ "terekam-sejarah-studio/engine/geostory/scene.py": [
+  55561,
+  "7e8c639cea5e54659d631b9ef0e5cad21a0875c6c4a2212718684807e5350473"
+ ],
+ "terekam-sejarah-studio/engine/geostory/__init__.py": [
+  101,
+  "67f3497bff5663569173f087d7cea97aee6491ec14aedfc3e17dccef1d747b12"
+ ],
+ "terekam-sejarah-studio/engine/geostory/assets/ballot.png": [
+  1335,
+  "8b6ea8bad00576a0dd4bc9027b36de302a99d9a1852ff666fb49099debf4b4ca"
+ ],
+ "terekam-sejarah-studio/engine/geostory/assets/ballotbox.png": [
+  29176,
+  "818e1344b691a0248afa2b1ac64ca1a2611e8771f3d191b2b2762e6dc97c9ec9"
+ ],
+ "terekam-sejarah-studio/engine/geostory/assets/boat.png": [
+  9197,
+  "8cab30b6dfd4e4d1a35b9ad6ffdbed60080c3408af87f929edfa52834f9e6d43"
+ ],
+ "terekam-sejarah-studio/engine/geostory/assets/cargo.png": [
+  37974,
+  "fc14502944aeaffd653739f4627da86de3643b186bd72684e00b0b28a11cc788"
+ ],
+ "terekam-sejarah-studio/engine/geostory/assets/carrier.png": [
+  33509,
+  "a89f7cee166102cdf54ec88580cc5e658b63d1037d04e7f1a688c5fbdad7c759"
+ ],
+ "terekam-sejarah-studio/engine/geostory/assets/crate.png": [
+  17284,
+  "2f8ef5fca20b775c09398db73cf7679095b4c8a9952830bab9fb0e197bcd6f84"
+ ],
+ "terekam-sejarah-studio/engine/geostory/assets/heli.png": [
+  28809,
+  "379d4894c3293e5ac8578e0881865e8fe957c424b3d55cf5a68f926851dfd5db"
+ ],
+ "terekam-sejarah-studio/engine/geostory/assets/jet.png": [
+  30725,
+  "7f020203d92a78f961bada8d329818b1f3ac7e6878c64a506a6333336db1366a"
+ ],
+ "terekam-sejarah-studio/engine/geostory/assets/missile.png": [
+  4753,
+  "4f221041dc569123cb4703f4491af7f1881c6f3ab50096fb017f29f28a0c8fa8"
+ ],
+ "terekam-sejarah-studio/engine/geostory/assets/plane.png": [
+  39180,
+  "dde9e861f76a4a8912b0c5a57d9a80a4fbe347060740ff89e6ee357f554a69be"
+ ],
+ "terekam-sejarah-studio/engine/geostory/assets/plaque.png": [
+  9462,
+  "176feb96ee6ee198408866b026dad3eaa0c58fa0068741d79bc6df7cee80f8aa"
+ ],
+ "terekam-sejarah-studio/engine/geostory/assets/pod.png": [
+  21792,
+  "f6d25302066e434d1f870272c911223e02a06a8a86bd4d2932c03da08b6b9d40"
+ ],
+ "terekam-sejarah-studio/engine/geostory/assets/sheep_walk.png": [
+  91585,
+  "8d72fe28774aab5d59ab5123370cf3642ad33ec33557570fb5333cd17f2225b2"
+ ],
+ "terekam-sejarah-studio/engine/geostory/assets/ship.png": [
+  37974,
+  "fc14502944aeaffd653739f4627da86de3643b186bd72684e00b0b28a11cc788"
+ ],
+ "terekam-sejarah-studio/engine/geostory/assets/sub.png": [
+  30495,
+  "6fadb7d9820f34cfd5b4ad4bf5f8cb2751e6dee1648bd4b717893308b1a0666a"
+ ],
+ "terekam-sejarah-studio/engine/geostory/assets/trawler.png": [
+  31505,
+  "1236507164bd8cc170de9c8e13556071bf628a9f358e452326242fdc7b0a535b"
+ ],
+ "terekam-sejarah-studio/engine/geostory/assets/warship.png": [
+  51741,
+  "d829db5f25a0cba39d9db89e8bf9a30abda75b94b805366b5ac07376b6fd6f65"
+ ],
+ "terekam-sejarah-studio/assets/world/bmng.jpg": [
+  2311548,
+  "10f5389b365d7ece89f68a73ce5653fb5692145fde181fc64596d0d87cb89bb8"
+ ],
+ "terekam-sejarah-studio/assets/world/countries.json": [
+  21602292,
+  "4eaf0b7d020e33cf7ca3b7c456580a19ea8f69343643824c026076f24180b30d"
+ ],
+ "terekam-sejarah-studio/assets/world/credits.txt": [
+  271,
+  "0b2e3eb8eb2b9faf19391d1b0824c63969bfe8532ce6d1a2c1612a1170c47208"
+ ],
+ "terekam-sejarah-studio/assets/world/geoworld.json": [
+  238,
+  "6822128b0ccc8a321f6502bc63a4dd91bf8d2fea9f86bbaf4003c1e95781b396"
+ ],
+ "terekam-sejarah-studio/assets/world/geoworld.png": [
+  2995787,
+  "3e4ac79e8790418843e60399d8c74fab1583eb7e4dd39f6b76731e773d95efdb"
+ ],
+ "terekam-sejarah-studio/assets/world/geoworld_land.png": [
+  98769,
+  "1705ce41566885b07feff3b17002c69db787d633b179614338c46557c42859d1"
+ ],
+ "terekam-sejarah-studio/assets/world/LICENSE.basemap.txt": [
+  1060,
+  "c2b3d5f8d1a092d1a288186741251b066f9148e68bbf8c01680a84f487cb30b1"
+ ],
+ "sejarah-manusia/agents/openai.yaml": [
+  226,
+  "a6c7728d530ba802d330ae3aaca615bd3268a16f4d2e34ebffc89a2cdca20031"
+ ],
+ "sejarah-manusia/engine/data.py": [
+  4739,
+  "bbc402e38e261c122075c30a7648c0fa236ec3c25fbd6725f224086ac3314e9d"
+ ],
+ "sejarah-manusia/engine/deep_time.py": [
+  9276,
+  "6460d91a403aaf7fedf74595c82b513bacf9b2f2786dbaff284d39527bec0ecf"
+ ],
+ "sejarah-manusia/engine/hud.py": [
+  3688,
+  "8bd30348b542269a0e97b92090d28ccf8a8d625518d7248848626bcf4fac3d0e"
+ ],
+ "sejarah-manusia/engine/README.md": [
+  3912,
+  "6770614cd424d397793e4ada4963f3d4e1f2f23269f415084a4566d70d7e51d5"
+ ],
+ "sejarah-manusia/engine/sites.py": [
+  12649,
+  "16191211873ea1bc5d055b534ecddb28032402ae36e5f10576d49e17ceed8705"
+ ],
+ "sejarah-manusia/engine/style.py": [
+  2446,
+  "47a0300b8eae45cd3a0bb26e3e4d1cd5cb30967b391b9ed4b24a93fe7c3d734e"
+ ],
+ "sejarah-manusia/engine/__init__.py": [
+  447,
+  "6cbba2d7505c7306a0f92b11552183b0e9f88493ef285b7492499e70c5ec2cde"
+ ],
+ "sejarah-manusia/hasil-prototipe/opening-homo.mp4": [
+  249068,
+  "1fe4b970243290bb270d965dd274585a1ff88d3b4b5e3fed6964d87bbd93d687"
+ ],
+ "sejarah-manusia/hasil-prototipe/qa-opening-akhir.jpg": [
+  38263,
+  "c4860a30f0c1c73c92ca039807ff5fbeae4fb414812669edfe901d7650fe4e75"
+ ],
+ "sejarah-manusia/hasil-prototipe/qa-opening-awal.jpg": [
+  35848,
+  "434b2dbe1d6bbed6efe63c61c0f693dec6345275635d5d14647630dcf47b58db"
+ ],
+ "sejarah-manusia/hasil-prototipe/qa-situs-akhir.jpg": [
+  41001,
+  "f17edbd96171164d27701e4c7112d8a2a541991f31d22b333e5aca9ccc5a8a30"
+ ],
+ "sejarah-manusia/hasil-prototipe/qa-situs-tengah.jpg": [
+  35587,
+  "8b3812906c31eb2d8948c0991bb68ba8a4a0a51250d060651b5c7a1318d1ab9a"
+ ],
+ "sejarah-manusia/hasil-prototipe/situs-afrika.mp4": [
+  138522,
+  "24da811c671a5f7901a7b32181cace2826bfd18848608fc089d3e942ce54d553"
+ ],
+ "sejarah-manusia/references/contoh-homo.json": [
+  1820,
+  "781bfdf5cd35256b1068247fbd194401fb36452ad0b14a132ceaeb979c6a377d"
+ ],
+ "sejarah-manusia/references/contoh-situs-afrika.json": [
+  3261,
+  "205bd3de139b5d55c51d06aacf173033b24452701bb8638b03d38de51105c752"
+ ],
+ "sejarah-manusia/references/contoh.json": [
+  1261,
+  "1c16a669579075f58d506cba192b38d2576dca62be28eb43afd019002e34dd47"
+ ],
+ "sejarah-manusia/references/serial.md": [
+  4557,
+  "537337c97cc86f00f61579e7700e472deb65476b9e3d4e7bea9ec636403cbd59"
+ ],
+ "sejarah-manusia/scripts/linimasa.py": [
+  4211,
+  "9bdf0e7f5a697334adbfb726a78834f3a4e02bd1265923beb9575701e8b6819b"
+ ],
+ "sejarah-manusia/tests/test_engine.py": [
+  4528,
+  "9a414a76b70c02b51029bece8a52ec8ca41ae7f1b539a8b7e95714e05f5532ef"
+ ],
+ "sejarah-manusia/tests/__pycache__/test_engine.cpython-313.pyc": [
+  8862,
+  "c10d778972739aa2758b956b8760880db4403a034e82cfc53f6e76d9188ad460"
+ ],
+ "sejarah-manusia/engine/__pycache__/data.cpython-313.pyc": [
+  7104,
+  "e76348e4bba66e978d80caef922eab7041adab2d5d62e0803440bf5c7eecd5a5"
+ ],
+ "sejarah-manusia/engine/__pycache__/deep_time.cpython-313.pyc": [
+  14909,
+  "3fb21d48c9e1b0cc02994d62b19ab5543159f684b54df697aa898f5ac91a4364"
+ ],
+ "sejarah-manusia/engine/__pycache__/hud.cpython-313.pyc": [
+  5525,
+  "8105e24ab887b6292d98ac797638dda97d624c8e0f4c55b47f0fa9a3fc7284bd"
+ ],
+ "sejarah-manusia/engine/__pycache__/sites.cpython-313.pyc": [
+  21415,
+  "2f2a4dc46f2e583246c87f1b5a2f15f0f0475cd55784f14752011313e722a9f4"
+ ],
+ "sejarah-manusia/engine/__pycache__/style.cpython-313.pyc": [
+  3759,
+  "d2fb58c852147a873c2b4c6a441410ee6b446337bb9542556e8f70a5b4762566"
+ ],
+ "sejarah-manusia/engine/__pycache__/__init__.cpython-313.pyc": [
+  581,
+  "a224de28eee4e1d97f3e23eaa0e9b6634c61eda1682081bc100c8c3d8738e569"
+ ],
+ "nalarka-documentary-style/references/engine-guide.md": [
+  6788,
+  "a26cb711705a3e852a4e077cccdcf99581bbf324f4e35b5a6ffd38e1f7ac47e3"
+ ],
+ "nalarka-documentary-style/references/panduan-visual.md": [
+  6347,
+  "ef3a0b07b6ea2b5546e3175df28253d156d3d6114479e6ca90593cb4f6c99434"
+ ],
+ "nalarka-documentary-style/references/render-dan-verifikasi.md": [
+  7761,
+  "b178e535fdeb35edb409277829eb257506ec0d915cb522cfd3dcc0694fa5d12d"
+ ],
+ "nalarka-documentary-style/references/sumber-aset.md": [
+  3756,
+  "843afaa27edeaa0f472293b345a4eef362ed1228306ea4cb6ce920e1e76511ad"
+ ],
+ "nalarka-documentary-style/references/template-nalarka-documentary.md": [
+  8718,
+  "71f37a62cd1cc9fdf792eebb52bac8df1f0d4752e4bb4aaed95b771a297ea968"
+ ],
+ "nalarka-documentary-style/scripts/align_timing.py": [
+  2441,
+  "74404741524f9c6346f71540f7a2ac5463ee521262940efb1277e079a5e932a8"
+ ],
+ "nalarka-documentary-style/scripts/board_engine.py": [
+  22430,
+  "78b9b4b7289ae13b4231caea1a65e76de2b73ca0796d4ae8d1e3aa718180e0e5"
+ ],
+ "nalarka-documentary-style/scripts/mix_and_mux.sh": [
+  2641,
+  "b7cc2f3d901d7d834a92e898c37e7cd842524d8017bb8a1dc3b5fe4154fa487a"
+ ],
+ "nalarka-documentary-style/scripts/prep_clip.sh": [
+  1238,
+  "905db1e7cd6ab8197cafc183d80c2a35b930b15ab9cdf3f5bcb1f724fe985c02"
+ ],
+ "nalarka-documentary-style/scripts/silent_film.py": [
+  40601,
+  "26cf200f83f36ec55f8d889cd8c657ab41f08019ed35e6ee83fee9977d4e0781"
+ ],
+ "nalarka-documentary-style/scripts/sound_bed.py": [
+  3792,
+  "dd5c8e5bf172906135dd31f8c4f1330c9d052591bc2dd7278687603f6077f878"
+ ],
+ "nalarka-documentary-style/scripts/splice.sh": [
+  445,
+  "ca9b9c6f7a60077bdc3df85248e89018beedf53c8c23bfd34ce98fd9fe8213af"
+ ],
+ "nalarka-documentary-style/scripts/verify.sh": [
+  1575,
+  "16c542b3412746b073d286ecd31f97a88c020ac9d6f75ad55ca45e3284e86134"
+ ],
+ "nalarka-documentary-style/scripts/vintage_engine.py": [
+  14653,
+  "2afce30bf34e75a5b6a7a8bf9c79d4663586f401ef682c3a4cfd53d9e38ed37e"
+ ],
+ "nalarka-documentary-style/examples/rengasdengklok-1945/silent_film.json": [
+  2940,
+  "2a9f730d4f6e9a916522a4dffb89ad586d3b1692fe7210b4ae749c1f174defcd"
+ ],
+ "nalarka-documentary-style/examples/sarajevo-1914/script.txt": [
+  1559,
+  "d33b4993675583f1038eeaffc9ab74228f168a23bf6c4fe55bc70f1cca22d9b4"
+ ],
+ "historical-map-animation/assets/scene_config_example.json": [
+  1156,
+  "0d2f10d6d40c0942e4c8c0ea0e42d2d6f5a722a7cf8560a4e3692d1e4c00ee04"
+ ],
+ "historical-map-animation/references/prompt_templates.md": [
+  1488,
+  "0d7a244c8593ea3c0cca62e3e54620e8c3a6307f793ae19cdca9f891cbb66910"
+ ],
+ "historical-map-animation/references/style_sheet.md": [
+  11101,
+  "3dc3ee42cd622f0dda7a8bbca095e22e2bb4afe14df91f0044d9c60ee42e41f5"
+ ],
+ "historical-map-animation/scripts/engine_25d.py": [
+  6194,
+  "6d141b0755b014162f3dce3a6b139f6e95160439f32a0915d90c87ae0a2fb08f"
+ ],
+ "historical-map-animation/scripts/foley_mixer.py": [
+  7619,
+  "612b3fdcd2a03f6b7d25439b319a852e7d01c17629cbc5cc1ba536020a780072"
+ ],
+ "historical-map-animation/scripts/__pycache__/engine_25d.cpython-313.pyc": [
+  10922,
+  "97ce13ae8b545d61e5dc2d3f9afd218993104f73a60f1ba3b6929f2e0aa18491"
+ ],
+ "historical-map-animation/scripts/__pycache__/foley_mixer.cpython-313.pyc": [
+  19515,
+  "f5b2a8190e49542bde13691e421349317090086313e78ad8bcf051de4841b06d"
+ ],
+ "hasil/Contoh_Kabel_Atlantik/atlantic.geojson": [
+  1812,
+  "1bc451037d29956605fba9ffbec0680c2703136bdab298006f7cf79a8c960b35"
+ ],
+ "hasil/Contoh_Kabel_Atlantik/cable.png": [
+  11032,
+  "090d34a18ad57138b5f4f811c90acdab4d4129a695ae5a905a8f8945c39fe8af"
+ ],
+ "hasil/Contoh_Kabel_Atlantik/document.png": [
+  26869,
+  "1e7114a60ffa948f6b24069a5de53a2d9e968deb91fa968a5d4abf0b1f4ae307"
+ ],
+ "hasil/Contoh_Kabel_Atlantik/mix-timeline.json": [
+  405,
+  "945244052f07cc0218bf8e4bc773477e099799057ecd0290bb2968ab52d7c331"
+ ],
+ "hasil/Contoh_Kabel_Atlantik/project.json": [
+  3952,
+  "b0995bb1dd02a4f300ab4c01ab9c81fced97da2e8d1e34e9686275c5693769e3"
+ ],
+ "hasil/Contoh_Kabel_Atlantik/README.md": [
+  1549,
+  "d8275118268384a5b9270ef90dea88e5bbba59d6929354fe0237322cb3fccab3"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/atlantic.geojson": [
+  1812,
+  "1bc451037d29956605fba9ffbec0680c2703136bdab298006f7cf79a8c960b35"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cable.png": [
+  11032,
+  "090d34a18ad57138b5f4f811c90acdab4d4129a695ae5a905a8f8945c39fe8af"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/document.png": [
+  26869,
+  "1e7114a60ffa948f6b24069a5de53a2d9e968deb91fa968a5d4abf0b1f4ae307"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/mix-timeline.json": [
+  405,
+  "945244052f07cc0218bf8e4bc773477e099799057ecd0290bb2968ab52d7c331"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/project.json": [
+  11704,
+  "43f95538b4b8a9b34c48a71f814d48633c557878bc11b4b04a2fed79dc4366d9"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/README.md": [
+  348,
+  "6235e127a239c7bf4926295b1772be4eb6a21fff2efa7a88a0d347eba3ef492a"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/atlantic.geojson": [
+  1812,
+  "1bc451037d29956605fba9ffbec0680c2703136bdab298006f7cf79a8c960b35"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/cable.png": [
+  11032,
+  "090d34a18ad57138b5f4f811c90acdab4d4129a695ae5a905a8f8945c39fe8af"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/document.png": [
+  26869,
+  "1e7114a60ffa948f6b24069a5de53a2d9e968deb91fa968a5d4abf0b1f4ae307"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/errors.log": [
+  1592,
+  "ea16fef28f9f423bf5f27b49845f4b33df760be80f7861325fa7bedfb1952499"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/project.json": [
+  16086,
+  "71ac392a3fa98a08e7457e4bbda14a67802b11b94f0b3c2b82ee581c5d9b9732"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/README.md": [
+  359,
+  "d11cfa15e53d8d7bf4cc7187035fd71bce07690a110d684a268043ead3cbef78"
+ ],
+ "hasil/EP10_Sawit_QA_Per_Bab_dan_Project/chapter_1_qa.jpg": [
+  491175,
+  "9045f470729a39c1eb65edc01b2186b74805af847daf8a936df913f82fc3fa28"
+ ],
+ "hasil/EP10_Sawit_QA_Per_Bab_dan_Project/chapter_1_qa.json": [
+  3543,
+  "778141c6e10f814b598021ea4beaf4b3e29c5937be7b075f002b37fb36c5f1e7"
+ ],
+ "hasil/EP10_Sawit_QA_Per_Bab_dan_Project/chapter_2_qa.jpg": [
+  635100,
+  "7eac93e0763b23dcc888c3b81aeae4341cc9bb4c18635529d21f509a8433666d"
+ ],
+ "hasil/EP10_Sawit_QA_Per_Bab_dan_Project/chapter_2_qa.json": [
+  3790,
+  "fa1919fcbf6f99e67525f04c897f35168cbf5e70899b64067ea65e8283a68771"
+ ],
+ "hasil/EP10_Sawit_QA_Per_Bab_dan_Project/chapter_3_qa.jpg": [
+  629835,
+  "bc63fb1a239f7eabe36a8c7ec30239415a4d1a9f60fa1273b573cc8ea6d8b7cd"
+ ],
+ "hasil/EP10_Sawit_QA_Per_Bab_dan_Project/chapter_3_qa.json": [
+  3218,
+  "26f6d33d5643d00f51b25a06d5d621eaf7232eef198d141abd328de7dc450664"
+ ],
+ "hasil/EP10_Sawit_QA_Per_Bab_dan_Project/chapter_4_qa.jpg": [
+  631055,
+  "3a51588618e27f7a70e74b10cef0c7615c56ad9eacbb8b658508be8f5035e46a"
+ ],
+ "hasil/EP10_Sawit_QA_Per_Bab_dan_Project/chapter_4_qa.json": [
+  6525,
+  "7049ffe34a61d2ca70ed47a0861aad8b208e1162a0dbb119909391c3149a618d"
+ ],
+ "hasil/EP10_Sawit_QA_Per_Bab_dan_Project/chapter_5_qa.jpg": [
+  589088,
+  "5c5626588de7e046d3f30f920b4adebe12745667c1f721743d652f7181cc4760"
+ ],
+ "hasil/EP10_Sawit_QA_Per_Bab_dan_Project/chapter_5_qa.json": [
+  3532,
+  "018c6538c3916c78726cfeb217aeb79c586c6c25005276e195493777b5ec3b08"
+ ],
+ "hasil/EP10_Sawit_QA_Per_Bab_dan_Project/chapter_6_qa.jpg": [
+  567225,
+  "a2aaed0a81c7c1cb40b61a8640050642a45258e861bc0450967c7556dd17d393"
+ ],
+ "hasil/EP10_Sawit_QA_Per_Bab_dan_Project/chapter_6_qa.json": [
+  4186,
+  "bc6f2aa1f1bdf543640585e4940aeab4edf97ac1ab0dfd4734db400cd2ca4ff3"
+ ],
+ "hasil/EP10_Sawit_QA_Per_Bab_dan_Project/chapter_7_qa.jpg": [
+  546413,
+  "53feb873b7b1d4cd8b4802c0ea53f5a5549e5d79c64265805c2e8f103eb6399a"
+ ],
+ "hasil/EP10_Sawit_QA_Per_Bab_dan_Project/chapter_7_qa.json": [
+  2901,
+  "4fdc2c7a32be479345350c8b3c80f6b669099601d65df741b3cebd5547485f22"
+ ],
+ "hasil/EP10_Sawit_QA_Per_Bab_dan_Project/project.json": [
+  52705,
+  "4268c998ba915e36b2639dbaa4fd58cd5c7760ccfe2e598e3593f6c306fab11f"
+ ],
+ "hasil/EP10_Sawit_QA_Per_Bab_dan_Project/qa_final_master.jpg": [
+  718882,
+  "a44e0fa4785c301435da91120a7188849dabf1e0b48d8873a061e05dd61782c0"
+ ],
+ "hasil/ep4/palette_comparison_terekamsejarah.png": [
+  284418,
+  "49d87a13d6e2d0971a08b1929a4e3a0664160fa5646a40d3748501be28ac5458"
+ ],
+ "hasil/ep4/qa_full_3x3.jpg": [
+  380335,
+  "8d3d243611835691f31a90183048bb48b60a5cb330aa54de969ddfb046a612b2"
+ ],
+ "hasil/ep5/atlas_base_5400.jpg": [
+  2724868,
+  "700c57d8d0475bfe6cb6d4349dbf3cd5a86c39bac77674bfe676191868e89564"
+ ],
+ "hasil/ep5/qa_master_final.jpg": [
+  671548,
+  "928d30961506855a7e15a27d7f966512483c1fafca430de281c8aa89aeee7006"
+ ],
+ "hasil/ep6/atlas_base_5400x2700.jpg": [
+  1668205,
+  "af87843d816c61e6439a73f4d40b8de760dc288156798048c9665a6327e06a67"
+ ],
+ "hasil/ep6/AUDIO_CREDITS.docx": [
+  7075,
+  "c628aee6690642bdb03732464a1d95a5b19b9999ea5bbebfa7992a6582e18b96"
+ ],
+ "hasil/ep6/bgm_original_lyria.mp3": [
+  3894476,
+  "77f880673ad29f64ec79f2c608345dd89376ce5223249438a589af5e3dd2a539"
+ ],
+ "hasil/ep6/qa_final_master.jpg": [
+  641017,
+  "2656bd12f68fd635674a205b8f7e46198f330826d50e1b88a40308ed0f338661"
+ ],
+ "hasil/ep6/qa_shorts_3up.jpg": [
+  318867,
+  "321703db0fcba9de6d887d7990351d2156e94af3112bc65e5dac836f219e1514"
+ ],
+ "hasil/TerekamSejarah_Dunia_Lain_Di_Bawah_Kaki_Manusia_Kuno_Publikasi_dan_QA_v2/01_Master_16x9/Dunia_Lain_Di_Bawah_Kaki_Manusia_Kuno_FULL.srt": [
+  20352,
+  "51bec5d6863eae07af1b813420db50cb2f30bac0ea2158a71db6e604647901bc"
+ ],
+ "hasil/TerekamSejarah_Dunia_Lain_Di_Bawah_Kaki_Manusia_Kuno_Publikasi_dan_QA_v2/03_Publikasi/01_Publish_Package_YouTube_LongForm.md": [
+  1966,
+  "f137fc8ef62bee8577e81f01661f7d9962be9be46bb64ec3d34570750bf05d86"
+ ],
+ "hasil/TerekamSejarah_Dunia_Lain_Di_Bawah_Kaki_Manusia_Kuno_Publikasi_dan_QA_v2/03_Publikasi/02_Publish_Package_YouTube_Shorts.md": [
+  1691,
+  "4ad62f78227a939e2ffc80cb89dcc740d6398fb066f8a2b8b498c787f1d84d22"
+ ],
+ "hasil/TerekamSejarah_Dunia_Lain_Di_Bawah_Kaki_Manusia_Kuno_Publikasi_dan_QA_v2/03_Publikasi/brief.md": [
+  9308,
+  "61496485022d51ffc2b43642b81e8c5050f9c2e4bf7b0044ecaf2c38f462d626"
+ ],
+ "hasil/TerekamSejarah_Dunia_Lain_Di_Bawah_Kaki_Manusia_Kuno_Publikasi_dan_QA_v2/03_Publikasi/naskah_lengkap.md": [
+  10745,
+  "8038fdc7c6b48bc84a506d859ec79e866e53d556c36ca6a5fd426528ac79503c"
+ ],
+ "hasil/TerekamSejarah_Dunia_Lain_Di_Bawah_Kaki_Manusia_Kuno_Publikasi_dan_QA_v2/04_Aset/infografik_co2_hierapolis.jpg": [
+  277881,
+  "6bb140cf0fc57467eaa5a4d7c60ea309bfd33b226b95ba483b4c1672d4e0d209"
+ ],
+ "hasil/TerekamSejarah_Dunia_Lain_Di_Bawah_Kaki_Manusia_Kuno_Publikasi_dan_QA_v2/04_Aset/infografik_derinkuyu_85m.jpg": [
+  268760,
+  "aa4dd19d690ad6e1b59b552609e7d742824e218569c73244b3925696d6ba350d"
+ ],
+ "hasil/TerekamSejarah_Dunia_Lain_Di_Bawah_Kaki_Manusia_Kuno_Publikasi_dan_QA_v2/04_Aset/wikimedia_credits.json": [
+  2457,
+  "f12a78147ffced5bc5fbb283aee69b262f96ac28d07e1a8e20fe7f6bd6ec2798"
+ ],
+ "hasil/TerekamSejarah_Dunia_Lain_Di_Bawah_Kaki_Manusia_Kuno_Publikasi_dan_QA_v2/04_QA/chapters_audit.json": [
+  1464,
+  "8f6799e0724bbfe978216e5b7e8c28a7bda9fef44787cf701517e5a270d62d9d"
+ ],
+ "hasil/TerekamSejarah_Dunia_Lain_Di_Bawah_Kaki_Manusia_Kuno_Publikasi_dan_QA_v2/04_QA/qa_ch01_3x3.jpg": [
+  815723,
+  "8ae5a7ef4b6ad4c5c624a3085aaafd99b4a4f0f5e1cf33e355df6a287b666122"
+ ],
+ "hasil/TerekamSejarah_Dunia_Lain_Di_Bawah_Kaki_Manusia_Kuno_Publikasi_dan_QA_v2/04_QA/qa_ch02_3x3.jpg": [
+  593915,
+  "6d7b7df522b2e0d98de4851ee512f0a086fac6f74018d6575bb9708d8a817f53"
+ ],
+ "hasil/TerekamSejarah_Dunia_Lain_Di_Bawah_Kaki_Manusia_Kuno_Publikasi_dan_QA_v2/04_QA/qa_ch03_3x3.jpg": [
+  573361,
+  "03943eac0c0f98aa01db8cd34167b25b70afe98b0830a62b775e35e121e1e484"
+ ],
+ "hasil/TerekamSejarah_Dunia_Lain_Di_Bawah_Kaki_Manusia_Kuno_Publikasi_dan_QA_v2/04_QA/qa_ch04_3x3.jpg": [
+  684169,
+  "8dd8b5f3e09305f70b1dd8b57498629a306cd6bbe5d1b35f252652a454bcb6d1"
+ ],
+ "hasil/TerekamSejarah_Dunia_Lain_Di_Bawah_Kaki_Manusia_Kuno_Publikasi_dan_QA_v2/04_QA/qa_ch05_3x3.jpg": [
+  735844,
+  "14a7822d58276716cd7483470b4f843e0d58a2ed3e28f78dd79f3ea0ffc57628"
+ ],
+ "hasil/TerekamSejarah_Dunia_Lain_Di_Bawah_Kaki_Manusia_Kuno_Publikasi_dan_QA_v2/04_QA/qa_ch06_3x3.jpg": [
+  545163,
+  "17b961994ec9c6e926368c1040e23dd71791723481d1e898daa024feea4af6d7"
+ ],
+ "hasil/TerekamSejarah_Dunia_Lain_Di_Bawah_Kaki_Manusia_Kuno_Publikasi_dan_QA_v2/04_QA/qa_ch07_3x3.jpg": [
+  453809,
+  "45a26dea26e38114c865e2f148a8600c351d7e596ffc1fd22a4440d9a0af32a6"
+ ],
+ "hasil/TerekamSejarah_Dunia_Lain_Di_Bawah_Kaki_Manusia_Kuno_Publikasi_dan_QA_v2/04_QA/qa_ch08_3x3.jpg": [
+  793498,
+  "e1d06357b906972e524d60976208c5fd393b80a790071dacbd58a85e01425291"
+ ],
+ "hasil/TerekamSejarah_Dunia_Lain_Di_Bawah_Kaki_Manusia_Kuno_Publikasi_dan_QA_v2/04_QA/qa_final.jpg": [
+  489080,
+  "915ab0d77bed0f7644c8c36e78dbaaecb15671e22972e3f7b9a856dd11a60148"
+ ],
+ "hasil/TerekamSejarah_Dunia_Lain_Di_Bawah_Kaki_Manusia_Kuno_Publikasi_dan_QA_v2/01_Master_16x9/thumbnails/Thumbnail_A_Dunia_Bawah_Manusia_Kuno_16x9.jpg": [
+  349896,
+  "577f5a36d0c95d0a853a064a1f5b61c4a015fe6c622a6a8a647b62a68ca782c1"
+ ],
+ "hasil/TerekamSejarah_Dunia_Lain_Di_Bawah_Kaki_Manusia_Kuno_Publikasi_dan_QA_v2/01_Master_16x9/thumbnails/Thumbnail_B_Gerbang_Dunia_Bawah_16x9.jpg": [
+  365025,
+  "ccbeb7dae2c45bd495f3017e917d7d752f19ca5b9bbd83d11d60548133779916"
+ ],
+ "hasil/TerekamSejarah_Dunia_Lain_Di_Bawah_Kaki_Manusia_Kuno_Publikasi_dan_QA_v2/01_Master_16x9/thumbnails/Thumbnail_C_Bumi_Yang_Berongga_16x9.jpg": [
+  452331,
+  "5d072cb493d01e26860bc7eb41c8bfc05cd163c2577a2d02ed49862bb47d49f6"
+ ],
+ "hasil/TerekamSejarah_Benda_Terbang_Misterius_V2_Publikasi_dan_QA/01_Master_16x9/qa_final.jpg": [
+  486806,
+  "9a026160613a1db51758731a97f8297e5e1f2455c1a7718c3da8c0ec15121cd3"
+ ],
+ "hasil/TerekamSejarah_Benda_Terbang_Misterius_V2_Publikasi_dan_QA/01_Master_16x9/subtitles_id.srt": [
+  9415,
+  "a807b4439dad48e8ba42de04b7de77706c0aaf5c37bd604ca5c591c274fc4bd8"
+ ],
+ "hasil/TerekamSejarah_Benda_Terbang_Misterius_V2_Publikasi_dan_QA/01_Master_16x9/thumbnail_A.jpg": [
+  196817,
+  "0ef20dc25c497493dbe97906f39d97f38a76297adf85146aaafc5bec9b82cd53"
+ ],
+ "hasil/TerekamSejarah_Benda_Terbang_Misterius_V2_Publikasi_dan_QA/01_Master_16x9/thumbnail_B.jpg": [
+  197100,
+  "0ae4f9c979f19e686ceacdc418f8dcc6d81de144bddca59506efa33111443689"
+ ],
+ "hasil/TerekamSejarah_Benda_Terbang_Misterius_V2_Publikasi_dan_QA/01_Master_16x9/thumbnail_C.jpg": [
+  99639,
+  "4398baceef7f0e80076d2daa3e8a3713053a0ad236a5ab9556d6e56009a2a3e7"
+ ],
+ "hasil/TerekamSejarah_Benda_Terbang_Misterius_V2_Publikasi_dan_QA/02_Shorts_9x16/short02_qa.jpg": [
+  539142,
+  "5c89414945a53525a5b635443837795619db67ee68dd0c3463f28255fe6c4cc7"
+ ],
+ "hasil/TerekamSejarah_Benda_Terbang_Misterius_V2_Publikasi_dan_QA/02_Shorts_9x16/short03_qa.jpg": [
+  479118,
+  "b5d7375b4b7af85cc6a1581bca81cfa56604c4cc29f85ed47bff6ceb4776e56e"
+ ],
+ "hasil/TerekamSejarah_Benda_Terbang_Misterius_V2_Publikasi_dan_QA/02_Shorts_9x16/short_qa.jpg": [
+  471448,
+  "43405f4a7ecd8888de6b0323a13651ee940289a3b11f92df881b6e3bf64db542"
+ ],
+ "hasil/TerekamSejarah_Benda_Terbang_Misterius_V2_Publikasi_dan_QA/03_Publikasi/asset_credits.md": [
+  1926,
+  "d0a20325ac3d92fc42051f5d9c0beed00b1aff4cb9a983c54891fef83111a422"
+ ],
+ "hasil/TerekamSejarah_Benda_Terbang_Misterius_V2_Publikasi_dan_QA/03_Publikasi/chapters.txt": [
+  350,
+  "d82836ed23622d533e2ffa17ef268fe3941c16f09b8ec3de095d60045c41426e"
+ ],
+ "hasil/TerekamSejarah_Benda_Terbang_Misterius_V2_Publikasi_dan_QA/03_Publikasi/metadata_shorts.md": [
+  1436,
+  "042db201fd44633ce3ffe46ffcc97059a0013e2d70caa1aa5386920352e1405a"
+ ],
+ "hasil/TerekamSejarah_Benda_Terbang_Misterius_V2_Publikasi_dan_QA/03_Publikasi/metadata_youtube.md": [
+  1528,
+  "9f6adf13900ba20bc48d64c8fd1c1e7d8d90531529f3003228faaa381a91b5c4"
+ ],
+ "hasil/TerekamSejarah_Benda_Terbang_Misterius_V2_Publikasi_dan_QA/03_Publikasi/sources.md": [
+  3320,
+  "47eaa9d7fdeb8a4e71400f2ba41d7ba9b6adee0448d52c2d58d8f76efe15bc23"
+ ],
+ "hasil/ep7/03_Audio_Peta_dan_QA/qa_final.jpg": [
+  516226,
+  "191b08e2a2f3d29afeb98eb2d99e6e2ff14d2082bfd48a918e9506b8c9ae890f"
+ ],
+ "hasil/ep7/03_Audio_Peta_dan_QA/quality_report.json": [
+  30571,
+  "6949b6a8ce2693b7a6300115b05d026c783b6e19abc63c18beeabcace9ea832d"
+ ],
+ "hasil/EP11_Publikasi_dan_QA_TerekamSejarah/03_Publikasi/asset_credits.md": [
+  2759,
+  "5529bb8192178eeca119358f3662f49edbc522f047e4dd2d4baf6ae4b8348f64"
+ ],
+ "hasil/EP11_Publikasi_dan_QA_TerekamSejarah/03_Publikasi/chapters.txt": [
+  372,
+  "e34b95b84c6907dc667dfd2d3ebe77ccdf5ad7d9d698f51dfca2a1170d761d08"
+ ],
+ "hasil/EP11_Publikasi_dan_QA_TerekamSejarah/03_Publikasi/description.md": [
+  803,
+  "abd2cfd84accfb9f11363e985b89330c59952e6bb150574b3c4c589a9e924e16"
+ ],
+ "hasil/EP11_Publikasi_dan_QA_TerekamSejarah/03_Publikasi/sources.md": [
+  3074,
+  "f6361b19d60f6ddd6fb55912f8479435db35751956063a17927a33a65d15e936"
+ ],
+ "hasil/EP11_Publikasi_dan_QA_TerekamSejarah/03_Publikasi/subtitles_id.srt": [
+  17745,
+  "ebd2ac169adbb956336ef88c946e83fbecc349eb11a3dcc547dddc3f5fe7ddb6"
+ ],
+ "hasil/EP11_Publikasi_dan_QA_TerekamSejarah/03_Publikasi/thumbnail_A.jpg": [
+  297228,
+  "dc167c36400ebbbd8469a7e2e1c8cb5659564004e297d43fd81df8fc8625e806"
+ ],
+ "hasil/EP11_Publikasi_dan_QA_TerekamSejarah/03_Publikasi/thumbnail_B.jpg": [
+  276100,
+  "b12fbcf530ce7aec7b74c40316f911e3172a5f06352ad957dda17cf068bb308c"
+ ],
+ "hasil/EP11_Publikasi_dan_QA_TerekamSejarah/03_Publikasi/thumbnail_C.jpg": [
+  467577,
+  "65f61150c4033ae62b7e17c389b38ca7c0c52fbdacb85ef8a316fa50bc039dc4"
+ ],
+ "hasil/EP11_Publikasi_dan_QA_TerekamSejarah/03_Publikasi/titles.md": [
+  277,
+  "d11f12a73e73caddcedb75aece4ac214df4d6a8d044ba46c42a76bd53368074d"
+ ],
+ "hasil/EP11_Publikasi_dan_QA_TerekamSejarah/04_Aset_dan_Peta/levels.json": [
+  7092,
+  "ce6911016ba7ae70959f17d72f36ec1bd0947b2fcbe7ee563a535a4346dcdadf"
+ ],
+ "hasil/EP11_Publikasi_dan_QA_TerekamSejarah/04_Aset_dan_Peta/qa_final.jpg": [
+  208869,
+  "7e0f3b8a64d5df5cad4a9761d4a2942b9d433e8ddb1fba21a2a8e7ae45e178a6"
+ ],
+ "hasil/EP11_Publikasi_dan_QA_TerekamSejarah/04_Aset_dan_Peta/qa_shorts.jpg": [
+  96967,
+  "099a318b0da914c0d23f6a80b83fdfd3cee9f9d7a495c11269d85cb1532cc299"
+ ],
+ "hasil/EP11_Publikasi_dan_QA_TerekamSejarah/04_Aset_dan_Peta/quality_report.json": [
+  3972,
+  "ecca97637bc6a7edbfb1e1b7d669d317a552216ed69d9761f910061bf5f53092"
+ ],
+ "hasil/EP11_Publikasi_dan_QA_TerekamSejarah/04_Aset_dan_Peta/screen-time.json": [
+  217,
+  "6be3d4a0aafda3ffef81cb49d60f22c5640d781bad7ba6ea7fdae5473ea7d128"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/cache/list.txt": [
+  273,
+  "742c6c80f304ecd2e2052ebd0b9f06f5cbf412d63d908ad9294ced7dbebb83ab"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/cache/scene-042e2ddbca5eedb14a1c-0-264.json": [
+  47,
+  "f654389403627c52b5c62fb168da42ee9337fe0e636dc24ac58893d32c3cb892"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/cache/scene-042e2ddbca5eedb14a1c-0-264.png": [
+  242199,
+  "93d40f2603177538c0523ee2d456fae32babd846f28a0cee72801b0fa1f08f91"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/cache/scene-042e2ddbca5eedb14a1c.mp4": [
+  3831347,
+  "3df875b8f7e2c9e5832d8ef290c4e6d5152c75a3e5eb7a7ff5826d3767863f95"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/cache/scene-042e2ddbca5eedb14a1c.png": [
+  242199,
+  "93d40f2603177538c0523ee2d456fae32babd846f28a0cee72801b0fa1f08f91"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/cache/scene-30135c32e152f7935b1d-0-126.json": [
+  45,
+  "a323fd780bc60a3883556d57f5e165ac4d25545333b88bbf157f1c4c430614a4"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/cache/scene-30135c32e152f7935b1d-0-126.png": [
+  37220,
+  "da4194e8c33bf95ca08f992ad4cf8178713ea999e9419cd2a79df7a4dc30550f"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/cache/scene-30135c32e152f7935b1d.mp4": [
+  35741,
+  "aca08343faf7f5fe6ad676bfbc8835ba7f9fe0c96f5d786858f2396e5d8cd93e"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/cache/scene-30135c32e152f7935b1d.png": [
+  37220,
+  "da4194e8c33bf95ca08f992ad4cf8178713ea999e9419cd2a79df7a4dc30550f"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/cache/scene-75be491e71a8b9398b74-0-300.json": [
+  47,
+  "ccf179141265ed9a64569f2cb31845eba829e5772f11ada1d9f4903054274e6c"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/cache/scene-75be491e71a8b9398b74-0-300.mp4": [
+  1590831,
+  "46c0daee263a572fe10f303e43ed98c8c6db5ecf11502bd434dc87bfaa2657df"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/cache/scene-75be491e71a8b9398b74-0-300.png": [
+  122758,
+  "21f63549ddc5e0dc9f02f47a8a16a32aa2130789e56c8ab973c6c370e078b911"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/cache/scene-75be491e71a8b9398b74-300-336.json": [
+  45,
+  "762d59d1d85c8280d4f3e691243a7e7df756c36df08a516d4c9bc00fe0d37d9f"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/cache/scene-75be491e71a8b9398b74-300-336.mp4": [
+  272795,
+  "589e9fa3474aeb98e5d07f4a26016f08cd74c790379c86b0e70609be42388734"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/cache/scene-75be491e71a8b9398b74-300-336.png": [
+  363987,
+  "085163224a2bcf80b2cfddc59aa1de93e8de650e2cc2a4b39d6e29790598c584"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/cache/scene-75be491e71a8b9398b74.concat.txt": [
+  92,
+  "1619e866e2d52e6cfa71123b734bcff37d16200d2ac9624bed582d65a72c0cc4"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/cache/scene-75be491e71a8b9398b74.mp4": [
+  1862886,
+  "07126a5ea5f99f4eb905bc940222827f82742e71c60c02989252205698f9b5e6"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/cache/scene-75be491e71a8b9398b74.png": [
+  363987,
+  "085163224a2bcf80b2cfddc59aa1de93e8de650e2cc2a4b39d6e29790598c584"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/cache/scene-a4afee06abd0235ab759-0-162.json": [
+  33236,
+  "97b9eb61173a620664f0e390b7029343a26d4d0619d449d1c335ac2f6f137b76"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/cache/scene-a4afee06abd0235ab759-0-162.png": [
+  1525269,
+  "6f3a0ce843977be2b3ac2cc92ea217882a872bcb5a119913b89af19e8cc3fd7e"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/cache/scene-a4afee06abd0235ab759.motion.json": [
+  33191,
+  "6031835b70c30b377b310e64ca96ba428f71b81c11bc85be7b34807c222460e7"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/cache/scene-a4afee06abd0235ab759.mp4": [
+  1937183,
+  "96e45206856ddcfb14b4189d4bb16c2641c429f29f94fcf1191c82286f30c62b"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/cache/scene-a4afee06abd0235ab759.png": [
+  1525269,
+  "6f3a0ce843977be2b3ac2cc92ea217882a872bcb5a119913b89af19e8cc3fd7e"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/cache/scene-beacbf25d96c94b0d81a-0-300.json": [
+  47,
+  "48b580070110d08d56739c5b30567d9126dca704d0ac3a564eafc80c47ce34cc"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/cache/scene-beacbf25d96c94b0d81a-0-300.mp4": [
+  6703459,
+  "4ea5573b0a8f11c4908f9c7758bb339a543648deb1a638f459fc12384740ef84"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/cache/scene-beacbf25d96c94b0d81a-0-300.png": [
+  243059,
+  "39bf290827a4b784da87ddf1be737880237a7630c0b2b9aacfc5c8e66a9c45a8"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/cache/scene-beacbf25d96c94b0d81a-300-324.json": [
+  45,
+  "b74bbe9bba1f5e161aba43a25bc31d20135ee6ef6265423c0d28498bcfdba57a"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/cache/scene-beacbf25d96c94b0d81a-300-324.mp4": [
+  315674,
+  "dea351bf0f6f8b9f67f4bea0aad755d5c4e4ada985148a706c67eb7a4f4908a0"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/cache/scene-beacbf25d96c94b0d81a-300-324.png": [
+  8595,
+  "b7c9200736f0fee7147f6dcdbd6fb0d65cc74bcd4a3f6a90f8086a0ce6908590"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/cache/scene-beacbf25d96c94b0d81a.concat.txt": [
+  92,
+  "82e46794f799613ac3023c4955b6633d3b3db564f6a78060c0343e88a1b21d33"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/cache/scene-beacbf25d96c94b0d81a.mp4": [
+  7018401,
+  "7517ba0c7a3a44d61e7a86e80c45cfae9541db6c58bfba4d8b8ec6abe2cc4041"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/cache/scene-beacbf25d96c94b0d81a.png": [
+  8595,
+  "b7c9200736f0fee7147f6dcdbd6fb0d65cc74bcd4a3f6a90f8086a0ce6908590"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/cache/scene-f725c5fc71e1e14306fd-0-129.json": [
+  46,
+  "ad44bdae882d48bedae294ed26c09eb311f0b84e8b419315dfee31effc6028db"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/cache/scene-f725c5fc71e1e14306fd-0-129.png": [
+  56035,
+  "da426546c961e831b8ce1dcafd2735bdda13c7b5882f77de4c0eee62d5293009"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/cache/scene-f725c5fc71e1e14306fd.mp4": [
+  439071,
+  "04ba7b57df8ccbeb602149cccf4672d73ab6de6938b160e8305034084ee2df4e"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/cache/scene-f725c5fc71e1e14306fd.png": [
+  56035,
+  "da426546c961e831b8ce1dcafd2735bdda13c7b5882f77de4c0eee62d5293009"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/cache/scene-f748cf7a0fb59df8a53f-0-123.json": [
+  45,
+  "9c2df60b7f9f34f0231444decf55effa2d2b118fd7364c4174bcac5a76d8477f"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/cache/scene-f748cf7a0fb59df8a53f-0-123.png": [
+  36974,
+  "4bdb853b814d7fe991d6daa95bf85dff1e24f1d82ae0325be6e0429547b2e300"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/cache/scene-f748cf7a0fb59df8a53f.mp4": [
+  32279,
+  "1cb740157d4c50f35ba784dcfd42e98c8fccc52d46c61edf0cd81aee6862d85e"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/cache/scene-f748cf7a0fb59df8a53f.png": [
+  36974,
+  "4bdb853b814d7fe991d6daa95bf85dff1e24f1d82ae0325be6e0429547b2e300"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/media/atlantic-land.png": [
+  6258,
+  "0f3f21decfcbc595aec271edf56817e188dd6ea8867a21da0165e4b44561d83f"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/media/cable-plate.png": [
+  959484,
+  "5be3af14a6737f20777e264bb6d708a8a7341f35f34f34ca911e65c85c47be06"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/media/cable-subject.png": [
+  124216,
+  "b657b71b48d6d97b85db791a427a7d7a86bd1475c1dfcee2c1e56b7504a6f762"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/media/paper.wav": [
+  36524,
+  "99bd9a1d4456d922e66662a1a4b798e44c51424559762f2e50b9f7f89ab4ec4b"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/media/stamp.wav": [
+  17324,
+  "c4a2cb37fd1cbfdba636394b602d5a2ac3713f1494d8a987ef03facef09aaecf"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/media/string.wav": [
+  36524,
+  "71e90ea6a3eee89f332597ff7a3323e1755a06da4309b57dae992419cfbca94b"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/media/telegraph-reconstruction.wav": [
+  151712,
+  "d0951319e02ed238619c6d0998eb7255d4e8af698f449d2c5d3c0610b5e1c91b"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/media/valentia-coast.geojson": [
+  220640,
+  "206e50dc96c6096f6a32cf1c7711e532f26b7edbac6d2bac76121e74231bb360"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/media/valentia-osm-source.geojson": [
+  34838,
+  "24a13ad6c64a651f45eb99169de3d7e452acd147acebcbdaa8129e227d518bb0"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/preview/assembly.receipt.json": [
+  242,
+  "504fdf92d60efde3a0b5acb86792447a5fb0647b77ddbd05770df152ada35957"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/preview/asset_credits.md": [
+  1566,
+  "492451f9ffcef9270f8a34f1b961beceb16f33fa8456725ffd3ba64f0295b223"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/preview/audio.receipt.json": [
+  652,
+  "5673e6085be25391e7a867bc3e97f9f8960723fbb91d02ef4cdef21d68792520"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/preview/bgm.wav": [
+  9369688,
+  "2153e5ac9fcecf3178878c2b34b044ba25c6f0b1192ef6713a9890a981420aee"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/preview/chapters.txt": [
+  120,
+  "f8796ad526f9fbc17eedafc9614dce90729b0610cdece5a49516d95b224642e3"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/preview/checkpoint.json": [
+  399,
+  "36f19a4c9b45a497de0e53043ee4ef68201680fefb50cccfc8aa826d52d273a1"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/preview/description.md": [
+  167,
+  "b9f590908373bb2738e6774d9ce7bf4f0b3119db48df6aa55a14dfbce39c03aa"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/preview/directing_warnings.json": [
+  2,
+  "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/preview/documentary_clean.mp4": [
+  15943084,
+  "96076206a5dcf9430a04e5332a00c77c6bdac5cbf1d733b882da8d6d8a9d3a0e"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/preview/evidence.json": [
+  2,
+  "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/preview/levels.json": [
+  561,
+  "ea7c5fa6c2b8a694c0d4bd1588b38529b6bccbf14da64156d9d4da4c3a0f9a46"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/preview/mix.wav": [
+  9369688,
+  "462f1207ef29fa6ce3c3761e14d8064a1f47074b599533b31a8d498e4dbb0fdd"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/preview/package.receipt.json": [
+  1089,
+  "6a5abd5304b0762d951fbf58d1a6ce183018f12326132921d5993272d6ddc809"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/preview/qa_final.jpg": [
+  199054,
+  "8d7b1d500fd886756ed106c5a7c3c2e03ce9b63f93007c5f3b5104f0b07ebb0a"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/preview/quality_report.json": [
+  2507,
+  "c76c850f8299d2c9e9ca780f66fa1a5252318ff53578e7f19b3bdd6c44d76ea4"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/preview/render.json": [
+  18832,
+  "9ab60696f964eb3921c5cea99468f38d63d0e66f600f9bbbd0a6e8d15e479077"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/preview/review.json": [
+  374,
+  "1123b290e21d3ae9e5b5028b149b4a9412315daaf7e7182633958c6573e14108"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/preview/screen-time.json": [
+  223,
+  "5498d69e05ca0eabe461b9274c764beb58a78aa37b65e3b986d01eaef37e17bf"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/preview/sources.md": [
+  0,
+  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/preview/subtitles_en.srt": [
+  567,
+  "a5589282f019266169abb6b08d1bc47d030e6216f4818300e93423c5a5b810b1"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/preview/timeline.json": [
+  27021,
+  "19fbe9ef50abb8669732cfac2343301a3ade5db18ee9eef2e827fb65607a4789"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/preview/TITLE.motion.json": [
+  77428,
+  "37fac667bd1ea7e75acec941425b8bae1617c432ea1c7c1f5dba8aeadc570116"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/preview/titles.md": [
+  158,
+  "6300771cf5bc531b813845f5604b0cc4dace97f872aa880566a99275a7655be6"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/preview/voice.wav": [
+  9369688,
+  "96874901c31eec2ff85f93ddd08efa8fd6351a1dc9b2503558cd4e6645b45f1c"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/voice/line1.json": [
+  710,
+  "53fa1e7b2ee27ec93321dfa4fdf528fa61bcf26ce94c0d51978c18df0f1d6cf2"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/voice/line1.wav": [
+  238570,
+  "99f7cba5a1eec88ca187222b3ef030a8c59320e023bd9d9dc071394bc04eb2fa"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/voice/line2.json": [
+  774,
+  "c419122e79dc49befbb070e252c04a83923d10cb14e5eee469636e2987c396ff"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/voice/line2.wav": [
+  212546,
+  "eeb637d2a84854e2521a84370662861ba8f7a4564f055e2d17759aa8aa4ab08a"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/voice/spoken.json": [
+  4,
+  "e3566b3a06430868d71e9287dfd6c6c520a3da027aabea01951d407ee131dc2f"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/preview/shorts/camera.json": [
+  2,
+  "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/media/valentia-detail/board-map-detail.json": [
+  550,
+  "15e3221ec9d0e8122bdcadedfefe215334eb578970f4b8b9d6c444783f1918c6"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/media/valentia-detail/detail.geojson": [
+  26925,
+  "a2b75d89feb51920fad524c483baad397cd49ba24ca550287ee40e900e3bc173"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/list.txt": [
+  234,
+  "be3f21469b22270dc9076d2b9a51ea1a4c97432942c40899662a4e976b39c6ab"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-23c56cc28a86b8f4a8c0-0-123.json": [
+  45,
+  "9c2df60b7f9f34f0231444decf55effa2d2b118fd7364c4174bcac5a76d8477f"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-23c56cc28a86b8f4a8c0-0-123.png": [
+  36974,
+  "4bdb853b814d7fe991d6daa95bf85dff1e24f1d82ae0325be6e0429547b2e300"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-23c56cc28a86b8f4a8c0.mp4": [
+  32279,
+  "1cb740157d4c50f35ba784dcfd42e98c8fccc52d46c61edf0cd81aee6862d85e"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-23c56cc28a86b8f4a8c0.png": [
+  36974,
+  "4bdb853b814d7fe991d6daa95bf85dff1e24f1d82ae0325be6e0429547b2e300"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-2bcd05c7cc7301c8546d-0-162.json": [
+  32647,
+  "62d0c96cc8299074cb1317e17f57611a0b0954941845a19380b9e6573eb19256"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-2bcd05c7cc7301c8546d-0-162.png": [
+  227223,
+  "5fc448eb224179579a86b1f48980698295c29c997da2f43b5823fafa2cea17bc"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-2bcd05c7cc7301c8546d.motion.json": [
+  32603,
+  "4bd3a9173bb53209eff63c7a3d9ca6fb5e3e0f6000a003af589a513edda32d5b"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-2bcd05c7cc7301c8546d.mp4": [
+  160914,
+  "5effc6ec33148e1051975453ce149ddee2c52f3e7cfd183ec1d652dbaf1aebe6"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-2bcd05c7cc7301c8546d.png": [
+  227223,
+  "5fc448eb224179579a86b1f48980698295c29c997da2f43b5823fafa2cea17bc"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-3bd2d2925782aa901a44-0-126.json": [
+  45,
+  "69fbaa6447a4806c6411ef80207a7640b01df2af1d11bb45835bddec6d1e6e5e"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-3bd2d2925782aa901a44-0-126.png": [
+  171101,
+  "c5b4bf8e686089fa6910441354f407cbf55bbef7667af8eddaf46d6b2d8bb336"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-3bd2d2925782aa901a44.mp4": [
+  48391,
+  "235bee925c4205d32261d0d8abd3a70b8e7efcdd3d34056c9c0c178d6f320bf1"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-3bd2d2925782aa901a44.png": [
+  171101,
+  "c5b4bf8e686089fa6910441354f407cbf55bbef7667af8eddaf46d6b2d8bb336"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-545420a6cf24374ac802-0-300.json": [
+  47,
+  "ccf179141265ed9a64569f2cb31845eba829e5772f11ada1d9f4903054274e6c"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-545420a6cf24374ac802-0-300.mp4": [
+  1590831,
+  "46c0daee263a572fe10f303e43ed98c8c6db5ecf11502bd434dc87bfaa2657df"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-545420a6cf24374ac802-0-300.png": [
+  122758,
+  "21f63549ddc5e0dc9f02f47a8a16a32aa2130789e56c8ab973c6c370e078b911"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-545420a6cf24374ac802-300-336.json": [
+  45,
+  "762d59d1d85c8280d4f3e691243a7e7df756c36df08a516d4c9bc00fe0d37d9f"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-545420a6cf24374ac802-300-336.mp4": [
+  272795,
+  "589e9fa3474aeb98e5d07f4a26016f08cd74c790379c86b0e70609be42388734"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-545420a6cf24374ac802-300-336.png": [
+  363987,
+  "085163224a2bcf80b2cfddc59aa1de93e8de650e2cc2a4b39d6e29790598c584"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-545420a6cf24374ac802.concat.txt": [
+  92,
+  "4d69af9eeea4ce52d315b43e3f2b9cc2f66c0cd2d7d76b899be4ad1b53d1378c"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-545420a6cf24374ac802.mp4": [
+  1862886,
+  "07126a5ea5f99f4eb905bc940222827f82742e71c60c02989252205698f9b5e6"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-545420a6cf24374ac802.png": [
+  363987,
+  "085163224a2bcf80b2cfddc59aa1de93e8de650e2cc2a4b39d6e29790598c584"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-6dc9178bce278f851de5-0-162.json": [
+  33236,
+  "97b9eb61173a620664f0e390b7029343a26d4d0619d449d1c335ac2f6f137b76"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-6dc9178bce278f851de5-0-162.png": [
+  1525269,
+  "6f3a0ce843977be2b3ac2cc92ea217882a872bcb5a119913b89af19e8cc3fd7e"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-6dc9178bce278f851de5.motion.json": [
+  33191,
+  "6031835b70c30b377b310e64ca96ba428f71b81c11bc85be7b34807c222460e7"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-6dc9178bce278f851de5.mp4": [
+  1937183,
+  "96e45206856ddcfb14b4189d4bb16c2641c429f29f94fcf1191c82286f30c62b"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-6dc9178bce278f851de5.png": [
+  1525269,
+  "6f3a0ce843977be2b3ac2cc92ea217882a872bcb5a119913b89af19e8cc3fd7e"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-76be620d642e7ecbfd56-0-300.json": [
+  46,
+  "b8eb043d82cedc7e26c274b890d9c28f5a03ec687165730d368b611d2e7128ee"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-76be620d642e7ecbfd56-0-300.mp4": [
+  565470,
+  "7fae0a316c1265d11156d2eb5f9e12e2f8932a703db98c727bb98f596c78c87d"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-76be620d642e7ecbfd56-0-300.png": [
+  180804,
+  "75c24b5c30926279a35ad8a3e2adfffa95150e7460469209a12d36379b120805"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-76be620d642e7ecbfd56-300-336.json": [
+  45,
+  "d26de0f2f60deafbd0e18a4af16051bcfc67a867e361250afbecb19390ca7116"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-76be620d642e7ecbfd56-300-336.mp4": [
+  137062,
+  "acda243f3e8e0674ad14250b74cf443db22d206dd9dc2746020d93370931a68d"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-76be620d642e7ecbfd56-300-336.png": [
+  215024,
+  "3b5172f08dce0ee35e9b36124a09aadec101bc6f69969401617c8b53eb2a6a77"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-76be620d642e7ecbfd56.concat.txt": [
+  92,
+  "e3271ff9561c89dcd7efa044ee631fc82bfd029c971d5da26d4b821d3e982d71"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-76be620d642e7ecbfd56.mp4": [
+  701800,
+  "fe63a6fb3cf5e6515c0472b3d2b73c5ab6bae67b40db95a04215c950890737cf"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-76be620d642e7ecbfd56.png": [
+  215024,
+  "3b5172f08dce0ee35e9b36124a09aadec101bc6f69969401617c8b53eb2a6a77"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-8e1b3de9779c02d82762-0-129.json": [
+  46,
+  "3810ca3e8ea7021234f96be09f026792c58a1fa8cf227aefcfab553afd178cd8"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-8e1b3de9779c02d82762-0-129.png": [
+  177770,
+  "9e91943b13a76fe03d250549ea62668ed1dccaa91cd433c0a1d8f932469865fd"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-8e1b3de9779c02d82762.mp4": [
+  159730,
+  "9e11084b7d89a4337f581027fd0cc4ac582ca2d1e4e49fb4401c033738947b8e"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-8e1b3de9779c02d82762.png": [
+  177770,
+  "9e91943b13a76fe03d250549ea62668ed1dccaa91cd433c0a1d8f932469865fd"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-99e9dfecf781f25e57a1-0-126.json": [
+  45,
+  "a323fd780bc60a3883556d57f5e165ac4d25545333b88bbf157f1c4c430614a4"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-99e9dfecf781f25e57a1-0-126.png": [
+  37220,
+  "da4194e8c33bf95ca08f992ad4cf8178713ea999e9419cd2a79df7a4dc30550f"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-99e9dfecf781f25e57a1.mp4": [
+  35741,
+  "aca08343faf7f5fe6ad676bfbc8835ba7f9fe0c96f5d786858f2396e5d8cd93e"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-99e9dfecf781f25e57a1.png": [
+  37220,
+  "da4194e8c33bf95ca08f992ad4cf8178713ea999e9419cd2a79df7a4dc30550f"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-ae2f063d7424e4acbc31-0-300.json": [
+  47,
+  "48b580070110d08d56739c5b30567d9126dca704d0ac3a564eafc80c47ce34cc"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-ae2f063d7424e4acbc31-0-300.mp4": [
+  6703459,
+  "4ea5573b0a8f11c4908f9c7758bb339a543648deb1a638f459fc12384740ef84"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-ae2f063d7424e4acbc31-0-300.png": [
+  243059,
+  "39bf290827a4b784da87ddf1be737880237a7630c0b2b9aacfc5c8e66a9c45a8"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-ae2f063d7424e4acbc31-300-324.json": [
+  45,
+  "b74bbe9bba1f5e161aba43a25bc31d20135ee6ef6265423c0d28498bcfdba57a"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-ae2f063d7424e4acbc31-300-324.mp4": [
+  315674,
+  "dea351bf0f6f8b9f67f4bea0aad755d5c4e4ada985148a706c67eb7a4f4908a0"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-ae2f063d7424e4acbc31-300-324.png": [
+  8595,
+  "b7c9200736f0fee7147f6dcdbd6fb0d65cc74bcd4a3f6a90f8086a0ce6908590"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-ae2f063d7424e4acbc31.concat.txt": [
+  92,
+  "1e7498a756cc4ce4689118f5370e3a0fd552f2c2747df53ca92c486fa9526c36"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-ae2f063d7424e4acbc31.mp4": [
+  7018401,
+  "7517ba0c7a3a44d61e7a86e80c45cfae9541db6c58bfba4d8b8ec6abe2cc4041"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-ae2f063d7424e4acbc31.png": [
+  8595,
+  "b7c9200736f0fee7147f6dcdbd6fb0d65cc74bcd4a3f6a90f8086a0ce6908590"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-c477c531937d91252fa7-0-123.json": [
+  45,
+  "1f231c0e33948fb3260787beeefd8e6e92c9245687e1485775b06f16d1449bc4"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-c477c531937d91252fa7-0-123.png": [
+  169634,
+  "0bee43521f027a6caa3b958a449a7be2d34cdcfcf9fbb22af84142402599826e"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-c477c531937d91252fa7.mp4": [
+  46362,
+  "43761da291a8fed86b817c09a8452911c57291b54c084dd2f34e06d727377bce"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-c477c531937d91252fa7.png": [
+  169634,
+  "0bee43521f027a6caa3b958a449a7be2d34cdcfcf9fbb22af84142402599826e"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-dc934620fa073f595987-0-300.json": [
+  47,
+  "3e88336d77e3934f123935b96418b57e1e49f23e83fdf533088a73106a7ecedc"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-dc934620fa073f595987-0-300.mp4": [
+  2016097,
+  "97c44307ed88627ee29d8574387f97b7be0d111c32da41543d45ca5cf95535ed"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-dc934620fa073f595987-0-300.png": [
+  203147,
+  "3317fdfcc67e00925471a1d2244017a30e9e3b5bd79ce42b8b26d62b7172ba22"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-dc934620fa073f595987-300-324.json": [
+  44,
+  "a2bcbb046da6230903ba593f286d45bc7666128b211cedd8ceb9dc81abc2cdb3"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-dc934620fa073f595987-300-324.mp4": [
+  78097,
+  "3c0939a19c421d2b8699d04dfb47b48b942bac32452f143a401da0978d2ce4f9"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-dc934620fa073f595987-300-324.png": [
+  155019,
+  "019640a9f4cff7eda6cb1664579e80962fefa5c5713abf88016a2eae5a51a6c9"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-dc934620fa073f595987.concat.txt": [
+  92,
+  "fe92445c24d6de5ff757e89f7a1ca0b5ca3af925b653a4244ca69a557ec99edd"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-dc934620fa073f595987.mp4": [
+  2093470,
+  "a9c3b0e9d5efe4af781cea7d590898a41446ea96953bae9a34c491933710061d"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-dc934620fa073f595987.png": [
+  155019,
+  "019640a9f4cff7eda6cb1664579e80962fefa5c5713abf88016a2eae5a51a6c9"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-eb357c2f045147d891fd-0-129.json": [
+  46,
+  "ad44bdae882d48bedae294ed26c09eb311f0b84e8b419315dfee31effc6028db"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-eb357c2f045147d891fd-0-129.png": [
+  56035,
+  "da426546c961e831b8ce1dcafd2735bdda13c7b5882f77de4c0eee62d5293009"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-eb357c2f045147d891fd.mp4": [
+  439071,
+  "04ba7b57df8ccbeb602149cccf4672d73ab6de6938b160e8305034084ee2df4e"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-eb357c2f045147d891fd.png": [
+  56035,
+  "da426546c961e831b8ce1dcafd2735bdda13c7b5882f77de4c0eee62d5293009"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/draft/assembly.receipt.json": [
+  239,
+  "4b40ef1697aa0d58d57ee5f791bcd98a5ab83a7a05da66480ee32a9144c6b4bc"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/draft/asset_credits.md": [
+  1177,
+  "9a13ee00ead6e2b031abc0c9c762287401d5c103e8769f100dbad9eab26e25fb"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/draft/audio.receipt.json": [
+  644,
+  "6af1caed8502bc9ba973ee02c3505274197f1021d586688b3d66ea50956ee92d"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/draft/bgm.wav": [
+  7680088,
+  "9b494293d75489dd8e891d1456bb4152bca99a897706e129c8a5f3610e216f67"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/draft/chapters.txt": [
+  88,
+  "e39ac69feb2ee741c4643a3d9cff6275493b8e21cfadc234d7c16b01a250effa"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/draft/checkpoint.json": [
+  341,
+  "e943b386fcf2e7fd16b902e70487134b3bbafb11c8772722ad32c6b060ce427e"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/draft/description.md": [
+  135,
+  "15bbd231f801ead6fdfb4290989c866e28db3dd5127d1674e75319e4b365ba16"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/draft/directing_warnings.json": [
+  2,
+  "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/draft/documentary_clean.mp4": [
+  3680292,
+  "e05caa4c96cefc348e07eb58a9e581c2d8da2b9916cb66022aae50a5f7dbfeb7"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/draft/evidence.json": [
+  2,
+  "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/draft/levels.json": [
+  470,
+  "c5d546a4ea34595f13b5c99acf35ac4d7e7db3502addb18c18802823a4fabc2e"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/draft/mix.wav": [
+  7680088,
+  "bd407afc134806cbc16f2d70c2718915697b2a5baf43adfba620f6d1b4d34395"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/draft/package.receipt.json": [
+  1074,
+  "9b185cffc0d9041dcd9d29dede5d7d2ee2d11e51908329fde84c15b00b99a7e9"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/draft/qa_final.jpg": [
+  221489,
+  "9012dc4850f69e7dd9a7547608b44c24df29177c8e88ccb84e03921e6a0633d5"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/draft/quality_report.json": [
+  2328,
+  "de8d39aedeede446895e2da11c8d9376cb3364080004eaf1fce55b2509f0585a"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/draft/render.json": [
+  14474,
+  "07b9859e53b0dc3601d3cdfe5b3d331ada1306c86a0d7e577f5607f4fb8ea8d1"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/draft/review.json": [
+  304,
+  "5f5d493a2a88c6c7ecc39f5a11510d8a9a9d8739eb9185ae0d21b6198233a743"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/draft/screen-time.json": [
+  221,
+  "6af64a3a07645498b3743dcc5ee48630cc2095fcb7c56f1b907c5fcecb961748"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/draft/sources.md": [
+  0,
+  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/draft/subtitles_en.srt": [
+  491,
+  "a85e186088c584824b2945a13b0f228fd0092c6efaa2b5fa5f45a335d95749a9"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/draft/timeline.json": [
+  23740,
+  "4c3f2d011f8e62cfaa05f34fa0e358bbbb9ecac5c87fa67b87e9c3c8fc9dd01a"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/draft/TITLE.motion.json": [
+  76840,
+  "464dc14e623f528d068d3b32ad9d3fc25c2a7023987b94690c07f132b61a97b3"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/draft/titles.md": [
+  158,
+  "6300771cf5bc531b813845f5604b0cc4dace97f872aa880566a99275a7655be6"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/draft/voice.wav": [
+  7680088,
+  "b9b563483adb69f0bfcc1d40bb9c166284e40119fb6326974b6124bcd4f69b27"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/media/atlantic-land.png": [
+  6258,
+  "0f3f21decfcbc595aec271edf56817e188dd6ea8867a21da0165e4b44561d83f"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/media/cable-plate.png": [
+  959484,
+  "5be3af14a6737f20777e264bb6d708a8a7341f35f34f34ca911e65c85c47be06"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/media/cable-subject.png": [
+  124216,
+  "b657b71b48d6d97b85db791a427a7d7a86bd1475c1dfcee2c1e56b7504a6f762"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/media/paper.wav": [
+  36524,
+  "99bd9a1d4456d922e66662a1a4b798e44c51424559762f2e50b9f7f89ab4ec4b"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/media/stamp.wav": [
+  17324,
+  "c4a2cb37fd1cbfdba636394b602d5a2ac3713f1494d8a987ef03facef09aaecf"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/media/string.wav": [
+  36524,
+  "71e90ea6a3eee89f332597ff7a3323e1755a06da4309b57dae992419cfbca94b"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/media/telegraph-reconstruction.wav": [
+  151712,
+  "d0951319e02ed238619c6d0998eb7255d4e8af698f449d2c5d3c0610b5e1c91b"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/preview/assembly.receipt.json": [
+  242,
+  "e081cd6f2117f96f86bafcb323bffc75ead4b736329263079d21a54da5cd72d5"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/preview/asset_credits.md": [
+  1177,
+  "9a13ee00ead6e2b031abc0c9c762287401d5c103e8769f100dbad9eab26e25fb"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/preview/audio.receipt.json": [
+  652,
+  "1fc148b306ee0b66e236eae474b14756d95ba11e4dad8461fab8db4f6c00fbeb"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/preview/bgm.wav": [
+  7680088,
+  "41d7b1603558f4b3d00d7e6ca319862be480688a0bc7ab05f47ecf7ddb573252"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/preview/chapters.txt": [
+  88,
+  "e39ac69feb2ee741c4643a3d9cff6275493b8e21cfadc234d7c16b01a250effa"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/preview/checkpoint.json": [
+  341,
+  "cff75f87e0949024e042bb9bb50e6658c57ac6d1626d07c007cae6793ab04fc3"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/preview/description.md": [
+  135,
+  "15bbd231f801ead6fdfb4290989c866e28db3dd5127d1674e75319e4b365ba16"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/preview/directing_warnings.json": [
+  2,
+  "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/preview/documentary_clean.mp4": [
+  11780700,
+  "1f1a201d91e80777d664be20c6bb93122ae6b2c1b77b15a90fd8a8ae8c089ea1"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/preview/evidence.json": [
+  2,
+  "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/preview/levels.json": [
+  470,
+  "c5d546a4ea34595f13b5c99acf35ac4d7e7db3502addb18c18802823a4fabc2e"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/preview/mix.wav": [
+  7680088,
+  "3a084099d376410ddec65600f7f0f5efed7e7da5b22def46b43a7d2547761259"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/preview/package.receipt.json": [
+  1088,
+  "9076f51e400406c662ad8688f48a2f7a80f36dcd46fe13a3d139b384372851ef"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/preview/qa_final.jpg": [
+  220985,
+  "af5c2613d016bbfcbd476ed5f7b86975c2c8143c5a00d85109ecc299b626d6b6"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/preview/quality_report.json": [
+  2332,
+  "cfd7e73f7d1824d63765578b87dd4d1965930562251e573f5a591718a469093d"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/preview/render.json": [
+  14080,
+  "286091990d389c140dccd93787cb17821e61632ee0ee80c533614d1840723542"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/preview/review.json": [
+  304,
+  "5f5d493a2a88c6c7ecc39f5a11510d8a9a9d8739eb9185ae0d21b6198233a743"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/preview/screen-time.json": [
+  221,
+  "6af64a3a07645498b3743dcc5ee48630cc2095fcb7c56f1b907c5fcecb961748"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/preview/sources.md": [
+  0,
+  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/preview/subtitles_en.srt": [
+  491,
+  "a85e186088c584824b2945a13b0f228fd0092c6efaa2b5fa5f45a335d95749a9"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/preview/timeline.json": [
+  23197,
+  "65827bbc8b9f5f45961c4a4b0c2f638816ce394a89c76fae9a494f01bd1e5288"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/preview/TITLE.motion.json": [
+  77428,
+  "37fac667bd1ea7e75acec941425b8bae1617c432ea1c7c1f5dba8aeadc570116"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/preview/titles.md": [
+  158,
+  "6300771cf5bc531b813845f5604b0cc4dace97f872aa880566a99275a7655be6"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/preview/voice.wav": [
+  7680088,
+  "50e64f7947da87aae7c83c7c43ab90e3112517c2e810ddb73edc63ca067841af"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/voice/line1.json": [
+  710,
+  "53fa1e7b2ee27ec93321dfa4fdf528fa61bcf26ce94c0d51978c18df0f1d6cf2"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/voice/line1.wav": [
+  238570,
+  "99f7cba5a1eec88ca187222b3ef030a8c59320e023bd9d9dc071394bc04eb2fa"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/voice/line2.json": [
+  774,
+  "c419122e79dc49befbb070e252c04a83923d10cb14e5eee469636e2987c396ff"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/voice/line2.wav": [
+  212546,
+  "eeb637d2a84854e2521a84370662861ba8f7a4564f055e2d17759aa8aa4ab08a"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/voice/spoken.json": [
+  4,
+  "e3566b3a06430868d71e9287dfd6c6c520a3da027aabea01951d407ee131dc2f"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/preview/shorts/camera.json": [
+  2,
+  "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/draft/shorts/camera.json": [
+  2,
+  "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+ ],
+ "hasil/Contoh_Kabel_Atlantik/cache/list.txt": [
+  78,
+  "984eceec52cb9b2cf388eb75e2c271cd0f0eb545f8b63780edba610e3bcb681c"
+ ],
+ "hasil/Contoh_Kabel_Atlantik/cache/scene-89f92e45efb2dc0da531-0-300.json": [
+  47,
+  "e4a69275e03ef1f048f7c9a35c1820e96ea2b858ef7b0ced7ae86755cf3e95f8"
+ ],
+ "hasil/Contoh_Kabel_Atlantik/cache/scene-89f92e45efb2dc0da531-0-300.mp4": [
+  6355058,
+  "1790ca2ff67e28b318aa58e80296cc57c683f635d4ddeedfc5701a4ce8b2bb7b"
+ ],
+ "hasil/Contoh_Kabel_Atlantik/cache/scene-89f92e45efb2dc0da531-0-300.png": [
+  241251,
+  "fc3d79dfa231abd4c98f5a1e83aec1498be3c2a16f866c4eccdaa0f86df4353d"
+ ],
+ "hasil/Contoh_Kabel_Atlantik/cache/scene-89f92e45efb2dc0da531-300-324.json": [
+  45,
+  "f7fcbe93465ddb1cc3ff2fab0261f0846a7e6b245dbddae49f2f49d75a893c91"
+ ],
+ "hasil/Contoh_Kabel_Atlantik/cache/scene-89f92e45efb2dc0da531-300-324.mp4": [
+  293449,
+  "f4a8a88a7308b7b2901a2d193b376a5a2f5866dbc486611d199714ef81729938"
+ ],
+ "hasil/Contoh_Kabel_Atlantik/cache/scene-89f92e45efb2dc0da531-300-324.png": [
+  8595,
+  "83588ee4f7ad23e9e4954435a33d6dc3595e88a211546afb51aaa9d96604bef0"
+ ],
+ "hasil/Contoh_Kabel_Atlantik/cache/scene-89f92e45efb2dc0da531.concat.txt": [
+  92,
+  "d901fde6609ab4060f252e18dd217c428b921657b27a2831ccf1712232d54f9e"
+ ],
+ "hasil/Contoh_Kabel_Atlantik/cache/scene-89f92e45efb2dc0da531.mp4": [
+  6647767,
+  "a0051ef655389b70ddfbb774776572f0e56dbabf92d4d25abfa882340774c535"
+ ],
+ "hasil/Contoh_Kabel_Atlantik/cache/scene-89f92e45efb2dc0da531.png": [
+  8595,
+  "83588ee4f7ad23e9e4954435a33d6dc3595e88a211546afb51aaa9d96604bef0"
+ ],
+ "hasil/Contoh_Kabel_Atlantik/cache/scene-d111c5b069f039b38fbd-0-300.json": [
+  47,
+  "79b4ef16ba543efbd5404e96ec627a9b3916dea7fb5b38b98e249c36dafb93bb"
+ ],
+ "hasil/Contoh_Kabel_Atlantik/cache/scene-d111c5b069f039b38fbd-0-300.mp4": [
+  1473097,
+  "0b93289a5f8dc3cb4dba79a4cbf5aa23400a8704d5c26aa8ab89e32a698f2d2c"
+ ],
+ "hasil/Contoh_Kabel_Atlantik/cache/scene-d111c5b069f039b38fbd-0-300.png": [
+  119825,
+  "acbe944452d6039c8ebb3fd5b3622f4250fc7c15a910639244973ba03a894194"
+ ],
+ "hasil/Contoh_Kabel_Atlantik/cache/scene-d111c5b069f039b38fbd-300-336.json": [
+  45,
+  "2d04c85f3bcfef5264c4b1f96dff60aa2de608379d8d401715ed8cb4d0dea880"
+ ],
+ "hasil/Contoh_Kabel_Atlantik/cache/scene-d111c5b069f039b38fbd-300-336.mp4": [
+  245941,
+  "a96a61773338509645efeea11bb749c1a34948f9b388ed5d63ab224eac713854"
+ ],
+ "hasil/Contoh_Kabel_Atlantik/cache/scene-d111c5b069f039b38fbd-300-336.png": [
+  341992,
+  "435778538ff1d0a9ab334b15b686dce41eb4e3e3cbeec2e8b39d3f90b7766277"
+ ],
+ "hasil/Contoh_Kabel_Atlantik/cache/scene-d111c5b069f039b38fbd.concat.txt": [
+  92,
+  "db25f2b228ac7fcbf0bdc09f12df965994ff1d293e29504322e0bfbaf0641471"
+ ],
+ "hasil/Contoh_Kabel_Atlantik/cache/scene-d111c5b069f039b38fbd.mp4": [
+  1718298,
+  "190d378e23195aac25608726361cbde333b583e9892a53f6d048d819002e208d"
+ ],
+ "hasil/Contoh_Kabel_Atlantik/cache/scene-d111c5b069f039b38fbd.png": [
+  341992,
+  "435778538ff1d0a9ab334b15b686dce41eb4e3e3cbeec2e8b39d3f90b7766277"
+ ],
+ "hasil/Contoh_Kabel_Atlantik/voice/line1.json": [
+  710,
+  "53fa1e7b2ee27ec93321dfa4fdf528fa61bcf26ce94c0d51978c18df0f1d6cf2"
+ ],
+ "hasil/Contoh_Kabel_Atlantik/voice/line1.wav": [
+  238570,
+  "99f7cba5a1eec88ca187222b3ef030a8c59320e023bd9d9dc071394bc04eb2fa"
+ ],
+ "hasil/Contoh_Kabel_Atlantik/voice/line2.json": [
+  774,
+  "c419122e79dc49befbb070e252c04a83923d10cb14e5eee469636e2987c396ff"
+ ],
+ "hasil/Contoh_Kabel_Atlantik/voice/line2.wav": [
+  212546,
+  "eeb637d2a84854e2521a84370662861ba8f7a4564f055e2d17759aa8aa4ab08a"
+ ],
+ "hasil/Contoh_Kabel_Atlantik/voice/spoken.json": [
+  4,
+  "e3566b3a06430868d71e9287dfd6c6c520a3da027aabea01951d407ee131dc2f"
+ ],
+ "hasil/Contoh_Kabel_Atlantik/preview/chapter-1/assembly.receipt.json": [
+  249,
+  "288628d29a66b16d90b6dc53f35f8578ae04254087061b419dd58a4440672b14"
+ ],
+ "hasil/Contoh_Kabel_Atlantik/preview/chapter-1/asset_credits.md": [
+  350,
+  "0e53dc72398895683aee47844fbaa530f598ba5b638b71344d46b2fbbcf847f8"
+ ],
+ "hasil/Contoh_Kabel_Atlantik/preview/chapter-1/audio.receipt.json": [
+  684,
+  "5018309d106b5a7ad008d1f70e4405bb650e79e1bba8060a8c11a9f81e243441"
+ ],
+ "hasil/Contoh_Kabel_Atlantik/preview/chapter-1/bgm.wav": [
+  4224088,
+  "cd291c254082dd43d897e993137a989a4079a220764eddad5305c6a7d4815120"
+ ],
+ "hasil/Contoh_Kabel_Atlantik/preview/chapter-1/chapters.txt": [
+  39,
+  "1addbb0212dd62aaf016cb66f221e55d19f5b0df67e4a30197085dd809e35e20"
+ ],
+ "hasil/Contoh_Kabel_Atlantik/preview/chapter-1/checkpoint.json": [
+  145,
+  "293997aedd95d29f6d31c46de8dfe420d6f0b04fb00099aeb20512f09f71ab8f"
+ ],
+ "hasil/Contoh_Kabel_Atlantik/preview/chapter-1/description.md": [
+  130,
+  "69526911d4c16678f8dd0c4cae36b908b626dfa44d113f472fadfc4150c2ad43"
+ ],
+ "hasil/Contoh_Kabel_Atlantik/preview/chapter-1/directing_warnings.json": [
+  2,
+  "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+ ],
+ "hasil/Contoh_Kabel_Atlantik/preview/chapter-1/documentary_clean.mp4": [
+  8716999,
+  "b056afcc5d325329f99132556caae8dd421816a399baf7b33cb643f1268d1ef1"
+ ],
+ "hasil/Contoh_Kabel_Atlantik/preview/chapter-1/evidence.json": [
+  2,
+  "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+ ],
+ "hasil/Contoh_Kabel_Atlantik/preview/chapter-1/levels.json": [
+  162,
+  "80e3ad752362d8b0cf898f2bd1dee4064392c197fae60657a46233422015c466"
+ ],
+ "hasil/Contoh_Kabel_Atlantik/preview/chapter-1/mix.wav": [
+  4224088,
+  "af79746040a86e28f1e064babb45143df9fb5cca475905e63403a9e98f1ee4a2"
+ ],
+ "hasil/Contoh_Kabel_Atlantik/preview/chapter-1/package.receipt.json": [
+  1143,
+  "af7451cbd570a8ceb26957ce02ed0f5427d709f8bbbfdad742f102574e09cf76"
+ ],
+ "hasil/Contoh_Kabel_Atlantik/preview/chapter-1/qa_final.jpg": [
+  175908,
+  "212fac437d172ae11e08aacc5be6d2abd117f15db92755fab2dfa24509c511b9"
+ ],
+ "hasil/Contoh_Kabel_Atlantik/preview/chapter-1/quality_report.json": [
+  1385,
+  "b0fc5ccced634416c755a950993ba75b0b54650ce81236c8bfd9b4ddaf56ef11"
+ ],
+ "hasil/Contoh_Kabel_Atlantik/preview/chapter-1/render.json": [
+  8691,
+  "4c67e80eceed337f64be395729512d6bd3894f0ff3720ed4d746c019df70f92b"
+ ],
+ "hasil/Contoh_Kabel_Atlantik/preview/chapter-1/review.json": [
+  96,
+  "05302b1c58eee2ea01cbcfcc17dcfe7284692a8f192a9dbc488a9e5117e058df"
+ ],
+ "hasil/Contoh_Kabel_Atlantik/preview/chapter-1/screen-time.json": [
+  218,
+  "994d54bc4d99baf4d1582157a4f5e9fbd51ee6267b3cafc07610b578bd6e5fed"
+ ],
+ "hasil/Contoh_Kabel_Atlantik/preview/chapter-1/sources.md": [
+  0,
+  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+ ],
+ "hasil/Contoh_Kabel_Atlantik/preview/chapter-1/subtitles_en.srt": [
+  249,
+  "0febf4b960f7a86e8f7ea8c9aac3212d29e2ec595fdaa5682ae540673bb8d3ac"
+ ],
+ "hasil/Contoh_Kabel_Atlantik/preview/chapter-1/timeline.json": [
+  17790,
+  "ca424d96dfd2ea11a58cd33747c6457848e02ecce5556337c72b8b9069348b92"
+ ],
+ "hasil/Contoh_Kabel_Atlantik/preview/chapter-1/titles.md": [
+  158,
+  "6300771cf5bc531b813845f5604b0cc4dace97f872aa880566a99275a7655be6"
+ ],
+ "hasil/Contoh_Kabel_Atlantik/preview/chapter-1/voice.wav": [
+  4224088,
+  "f2f3d6469aee3c5a6be73dcd4955a94fdb08c64cebd383530855c39091c93c9a"
+ ],
+ "hasil/Contoh_Kabel_Atlantik/preview/chapter-1/shorts/camera.json": [
+  2,
+  "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+ ],
+ "geo-story/GeoStory-Pack/CLAUDE.md": [
+  256,
+  "bada3babcdaf486ec090af4672b061d6ce9b37f115c6a02250f04037aa72e8c7"
+ ],
+ "geo-story/GeoStory-Pack/MASTER-PROMPT.md": [
+  14069,
+  "7a7acb46e3d4392d2bad399cb24cb99fd5dc1dcb20c0474289cd8a7d1f1dd950"
+ ],
+ "geo-story/GeoStory-Pack/START-HERE.md": [
+  2487,
+  "4c00d0dfa14e38093e94a7f5efc776279d5544df0936bca32212ee1a77127d53"
+ ],
+ "geo-story/GeoStory-Pack/docs/CHARACTERS.md": [
+  3317,
+  "8333742fb50ee8332df7e56770c6075e829e81f8bcdae4c4183d6a9b8a48f485"
+ ],
+ "geo-story/GeoStory-Pack/docs/DIRECTION.md": [
+  5581,
+  "ba58757f5dc7f63b6b9695955f47952e14d688aca01cf354ff235382f757ff2e"
+ ],
+ "geo-story/GeoStory-Pack/docs/ENVIRONMENTS.md": [
+  4201,
+  "d2d78ac3ef450c258dde40cd7420c1df773ccc33296dd0b4751b928378e7d415"
+ ],
+ "geo-story/GeoStory-Pack/docs/MAPS.md": [
+  5000,
+  "28e4eb99438601b4d3328d9d9b2aa0befdcf4ebe6cb2fc6152949a7cd311fab8"
+ ],
+ "geo-story/GeoStory-Pack/docs/QUALITY-CHECKLIST.md": [
+  1621,
+  "3ed6c6d36a8d14b331dd15d87644738a10a55422e9e2a63a6fa5cf21de02b391"
+ ],
+ "geo-story/GeoStory-Pack/docs/SCRIPT-RULES.md": [
+  3540,
+  "3d40c77958573871945faa0c867155155494e8882a2582b234c97cf98cddb86d"
+ ],
+ "geo-story/GeoStory-Pack/docs/SEO-RULES.md": [
+  1990,
+  "0d5906ec3b296568fc89e2c2ee73875fe20ee78291d4f8d082d484d3187fecb7"
+ ],
+ "geo-story/GeoStory-Pack/docs/SPEC.md": [
+  10136,
+  "fd2cb5bfede884319f3270785a2d6ca345e2dc4ec77810cb5367f7963e9e4d28"
+ ],
+ "geo-story/GeoStory-Pack/docs/STYLE-BIBLE.md": [
+  5811,
+  "bd57c2e1c9213446cd9b49951571b23735d489d5e7bb9344c894e836e6daf433"
+ ],
+ "geo-story/GeoStory-Pack/docs/TOPIC-RULES.md": [
+  1503,
+  "cb50bbb742f4b07c46966416617abc45bd116e3d06e953b21de825d87c866b72"
+ ],
+ "geo-story/GeoStory-Pack/setup/package-lock.json": [
+  3132,
+  "f5d2276c795db7a9bcdb184538758104e96108d21985fb20c8080b1b2a2a7bb9"
+ ],
+ "geo-story/GeoStory-Pack/setup/package.json": [
+  163,
+  "9f927f4f950198646bb1a1399f37298db13d670fbef3f295c46842725f44237a"
+ ],
+ "geo-story/GeoStory-Pack/setup/requirements.txt": [
+  99,
+  "75aaa4a32824a2d792ecc6bd3bf518c4da4aec21b03c38127eb481da2eccd711"
+ ],
+ "geo-story/GeoStory-Pack/setup/setup.py": [
+  6571,
+  "c900ff99b97762f83bd7ae0417e168448491d4766c1a662a0c43adb21b280f10"
+ ],
+ "geo-story/GeoStory-Pack/setup/setup.sh": [
+  210,
+  "3749d4d185b80bca2e48ef3b73dc4866a98fc9ffcfe97d89ff5c76a83cd125d8"
+ ],
+ "geo-story/GeoStory-Pack/templates/characters.example.json": [
+  1313,
+  "df340185ba84b059e91969e05c283b0ce357c594a5dadce6c03b2864989e89b9"
+ ],
+ "geo-story/GeoStory-Pack/templates/env.room.example.169.json": [
+  1048,
+  "2cacbc9d3d381dab4739671d2ffee45ffa2a8b5c225c610dd3c206690ca016d6"
+ ],
+ "geo-story/GeoStory-Pack/templates/env.room.example.916.json": [
+  1048,
+  "a11a61cb72016a679fec9206c102d850413c6585493b2025310043b1b204c255"
+ ],
+ "geo-story/GeoStory-Pack/templates/README.md": [
+  545,
+  "02f72c8a39ef8509e565e2d8dbe4ebde070342774023ec0f29ae6ff50c4e4e59"
+ ],
+ "geo-story/GeoStory-Pack/templates/env_outdoor_example/spec.json": [
+  1854,
+  "4cc84bfabc6fa114960203d773f3fcff07a24e58a3342edb9530f216832272a9"
+ ],
+ "geo-story/GeoStory-Pack/examples/falklands-war/brief.md": [
+  9441,
+  "c6e2c49e6024840af3b783e79daa27da6a35f341dd41f13b3308f6fc68029ed4"
+ ],
+ "geo-story/GeoStory-Pack/examples/falklands-war/characters.json": [
+  4282,
+  "6891050c797d934ea16dbb389bd3139acb5c21d64710427575b51a109d3ea078"
+ ],
+ "geo-story/GeoStory-Pack/examples/falklands-war/island_icon.png": [
+  13217,
+  "01d403c3534f30e6f0a503e392a642c74f836c7d4fa3994364005a1e2df3ee54"
+ ],
+ "geo-story/GeoStory-Pack/examples/falklands-war/make_scenes.py": [
+  24068,
+  "550f5aa2216171c1e9b0fc952b390a73a1eafd5a460d5d3674de0ab00f650534"
+ ],
+ "geo-story/GeoStory-Pack/examples/falklands-war/README.md": [
+  1971,
+  "a54371ffc54b8410f7a881acea7b7ae523f3de852d61162ea2b090e8b8934542"
+ ],
+ "geo-story/GeoStory-Pack/examples/falklands-war/script.txt": [
+  974,
+  "382ef9bcb09f42b7555519ba04885d6915cbb7d49f334a223dca115fe8b2082b"
+ ],
+ "geo-story/GeoStory-Pack/examples/falklands-war/spoken.json": [
+  322,
+  "78550310a794ef65939cd7b511202cf306cf305430118b4d1b53af00f9b16756"
+ ],
+ "geo-story/GeoStory-Pack/examples/falklands-war/thumb_example.json": [
+  715,
+  "b87ad0964d0847014068ecac61fc2eb647f021681ea27757aeee3274724a2d6d"
+ ],
+ "geo-story/GeoStory-Pack/examples/falklands-war/words.json": [
+  9334,
+  "7a3e1baaf57708234ca93c349a807b0f1a234f9e1610b8a61dce637415c89a8a"
+ ],
+ "geo-story/GeoStory-Pack/examples/poland/characters.json": [
+  5001,
+  "fe45b3a45586a5334ec805f8ee217047db74d5a03e48f0695db75011f1503dad"
+ ],
+ "geo-story/GeoStory-Pack/examples/poland/geo_hist.py": [
+  3454,
+  "af180811728ca6fc2e2b88e53745a5c7b15544156cbc3d15a22c6879aea58bb4"
+ ],
+ "geo-story/GeoStory-Pack/examples/poland/make_scenes.py": [
+  26402,
+  "c13b4412f54d6a92a696de214d43607d353eb1c496a1002d977aafa972f50518"
+ ],
+ "geo-story/GeoStory-Pack/examples/poland/script.txt": [
+  899,
+  "e83057492d539642294ff9ae3e1033b7bcd0fc3eb9b73ae98ed2907ce5b6d64d"
+ ],
+ "geo-story/GeoStory-Pack/examples/poland/spoken.json": [
+  347,
+  "1069f0037df0fc34ecf1d5523741afc3918b73ecb0d51575b0cb0cdc957d3d3e"
+ ],
+ "geo-story/GeoStory-Pack/examples/poland/thumb1.json": [
+  2111,
+  "0408a54b15ee2fa4d5cc2885901ebfbfd1a97f4f9ecd18dc06f39896b5c80170"
+ ],
+ "geo-story/GeoStory-Pack/examples/poland/thumb2.json": [
+  10475,
+  "8c7d3263b54689b57dd3d8b3ea691f839c23a4567d74ec112b1b9cdf51f541fe"
+ ],
+ "geo-story/GeoStory-Pack/examples/poland/thumb3.json": [
+  984,
+  "01f842fd503b0127e79a737e76aeaab7a0b938bd7a2c9c0c13606872057a80a1"
+ ],
+ "geo-story/GeoStory-Pack/examples/rockall/brief.md": [
+  4807,
+  "6d78df6a6bfbbc3ff0b7e4fa091d53974143c1a866ccb9e94bb540a2a774a37c"
+ ],
+ "geo-story/GeoStory-Pack/examples/rockall/characters.json": [
+  3317,
+  "0e652716e66efa40f64609f6e6289764171590d16095d4b15ae992059f961743"
+ ],
+ "geo-story/GeoStory-Pack/examples/rockall/make_rockc.py": [
+  5161,
+  "f6cd78d1b92b2a6b303910c882d0b6e0e64e722f5fd8e8bcf8b267167675bc7b"
+ ],
+ "geo-story/GeoStory-Pack/examples/rockall/make_scenes.py": [
+  27542,
+  "9397e95794cb1b88a5bb4b7e462234e344348a5ad7319760c2b71901f812ea9b"
+ ],
+ "geo-story/GeoStory-Pack/examples/rockall/script.txt": [
+  798,
+  "85bcdfac19407dd128e614ec02926922d93bd93864b4a008752b9d85571990ec"
+ ],
+ "geo-story/GeoStory-Pack/examples/rockall/spoken.json": [
+  259,
+  "ce39b153495b884e36c12be5782610c370b54a608ea07381ab082516a80f3970"
+ ],
+ "geo-story/GeoStory-Pack/examples/rockall/thumb1.json": [
+  1140,
+  "1cdb7c758706b7f0ba54b5f9a6aa02ca8639d2266c0b77459da30d19b193158e"
+ ],
+ "geo-story/GeoStory-Pack/examples/rockall/thumb2.json": [
+  1884,
+  "b38c0aaadd672ce93713fe4317643c47d9c0d17198fd1fc96c472e751a934056"
+ ],
+ "geo-story/GeoStory-Pack/examples/rockall/thumb3.json": [
+  1130,
+  "192e6a34c4240adde34fd378e94504231e8213e950782385a20dcf8a5d6afce3"
+ ],
+ "geo-story/GeoStory-Pack/examples/falklands-war/envs/junta/spec.json": [
+  2781,
+  "127a6d78b8b3919a7883ed2b92f409bdbc4e4b6610a4f6cd18d9967f3d452ee7"
+ ],
+ "geo-story/GeoStory-Pack/engine/characters/builder.js": [
+  24399,
+  "1d64d0ba0dbc81ac612ee9ae6f3389a0f216b5e08e687d71a397cee2ea25b6ee"
+ ],
+ "geo-story/GeoStory-Pack/engine/characters/filters.js": [
+  3581,
+  "6750edd8e9c76f52faf42fd656d0d997f39e8c532d0093f47a5374b1384ebe19"
+ ],
+ "geo-story/GeoStory-Pack/engine/characters/lib.js": [
+  10556,
+  "b8ce3bc6be15cabdd127dc8d1dbcfe7fc05cb6235a6405edb15404eb60776e5b"
+ ],
+ "geo-story/GeoStory-Pack/engine/characters/make_sprites.js": [
+  2243,
+  "74e1b77655c0477b1e0ec368347c920f1c7be86961e61827847100c58f30f626"
+ ],
+ "geo-story/GeoStory-Pack/engine/env3d/env.js": [
+  41349,
+  "389301ae049359e83e773c1c0d6143234427f429d9da5258694252d82c73e46b"
+ ],
+ "geo-story/GeoStory-Pack/engine/env3d/page.html": [
+  338,
+  "edabd05aedff76fc306636297ee9b7fa5f752394b10313c765e773e66aa1d2b4"
+ ],
+ "geo-story/GeoStory-Pack/engine/env3d/render_env.js": [
+  2612,
+  "cf1ff844baa97e83457f48633115b9596df44677423a332598b8370a28a7e17d"
+ ],
+ "geo-story/GeoStory-Pack/engine/geo/build_plate.py": [
+  15083,
+  "3c1e97d55611bdb78ede4cd787e2cf1f88a603c473cfe16f4bdadacdff2c5b3c"
+ ],
+ "geo-story/GeoStory-Pack/engine/geo/find_region.py": [
+  1827,
+  "a29c5ff8b223a9a80878632fa3fb641e2e0da6d1569420689a6d69322621e963"
+ ],
+ "geo-story/GeoStory-Pack/engine/geo/make_closeup_plate.py": [
+  5161,
+  "f6cd78d1b92b2a6b303910c882d0b6e0e64e722f5fd8e8bcf8b267167675bc7b"
+ ],
+ "geo-story/GeoStory-Pack/engine/geo/make_geojson.js": [
+  947,
+  "1d3c0781578804ad9e7749fbc2c652d54e4b29c62adf896d0b989e51b147946b"
+ ],
+ "geo-story/GeoStory-Pack/engine/geo/postproc_plate.py": [
+  3009,
+  "002d9ce862525d533dcd6b0a4912dd5576c189757ca26fb5b0ffa929632b85d5"
+ ],
+ "geo-story/GeoStory-Pack/engine/geo/proj.py": [
+  1200,
+  "a226acc56217568ab02d26d572f666394ec7fae791f185906a2d4e527e5e61a6"
+ ],
+ "geo-story/GeoStory-Pack/engine/geostory/audio.py": [
+  14142,
+  "6652ad0478e05d890ac0975d4ec74b993b36a538247c6fe23551bef611cd5146"
+ ],
+ "geo-story/GeoStory-Pack/engine/geostory/build.py": [
+  3917,
+  "17ee33892c255049519bd74e65b1b212d01aed41798f836cced4aaea851cae48"
+ ],
+ "geo-story/GeoStory-Pack/engine/geostory/clouds.py": [
+  3194,
+  "9ddfac7f7de1ab9af5a8ad4b73dcd213c8132433318c547e66cd3304c4513c95"
+ ],
+ "geo-story/GeoStory-Pack/engine/geostory/core.py": [
+  17826,
+  "de58ab5c2c71016e6dd5da8735bccc8667ff51d428e6b2e03b3ff536cc73bf3d"
+ ],
+ "geo-story/GeoStory-Pack/engine/geostory/helpers.py": [
+  5116,
+  "f223cc68a6c7a98a4ddd0005f45167b58c3de5c990f48495333df3e378525720"
+ ],
+ "geo-story/GeoStory-Pack/engine/geostory/mapfx.py": [
+  34700,
+  "d2c556a41d2258cc88fea8f5df5a33a48d425651434d625bfab449bfbff5a7df"
+ ],
+ "geo-story/GeoStory-Pack/engine/geostory/scene.py": [
+  54506,
+  "cb9585e8f233712f94043490b9a84f1169a516a4530f55b85643825d4509d279"
+ ],
+ "geo-story/GeoStory-Pack/engine/geostory/__init__.py": [
+  101,
+  "67f3497bff5663569173f087d7cea97aee6491ec14aedfc3e17dccef1d747b12"
+ ],
+ "geo-story/GeoStory-Pack/engine/tools/align_words.py": [
+  3526,
+  "8fb75860fdbc27331b90c0603848ac6a8c9fd2d63cb0df1345428f830767d0a1"
+ ],
+ "geo-story/GeoStory-Pack/engine/tools/check_frames.py": [
+  1460,
+  "17b765ec43661a343eee747ddfe7d8038f66832a6c6ed22770fd20ee4695482d"
+ ],
+ "geo-story/GeoStory-Pack/engine/tools/env_grid.py": [
+  1812,
+  "590ed9c329cc6f58037794e4fda4119c7965f5fc4628aecc725195402a2ed1f7"
+ ],
+ "geo-story/GeoStory-Pack/engine/tools/qa.py": [
+  1921,
+  "8dec6cd5d9565cb79400e1f2c78c1e05c4feb0271a2721e9a1c4ee9a27b0c2f7"
+ ],
+ "geo-story/GeoStory-Pack/engine/tools/quick_frames.py": [
+  898,
+  "5a9e8c13c5854925142d37174c90f818702d0b9f74eab6cc46d7b3a62311e180"
+ ],
+ "geo-story/GeoStory-Pack/engine/tools/selftest.py": [
+  5401,
+  "0a9b3451e85aadfdfb256d2f8a197c289dcdcc842c9be890c7cd3f8266c1f247"
+ ],
+ "geo-story/GeoStory-Pack/engine/tools/thumbnail.py": [
+  4570,
+  "47ddffdfd3b2d63078aba6adde691b1c078726bbb0dd3c279b0e8f257bf48cc8"
+ ],
+ "geo-story/GeoStory-Pack/engine/tools/time_frame.py": [
+  792,
+  "d773e823e8db04ef28f8430b0172c7d5ca21e9c6feb7139abe7774015b2b4c0e"
+ ],
+ "geo-story/GeoStory-Pack/engine/geostory/assets/ballot.png": [
+  1335,
+  "8b6ea8bad00576a0dd4bc9027b36de302a99d9a1852ff666fb49099debf4b4ca"
+ ],
+ "geo-story/GeoStory-Pack/engine/geostory/assets/ballotbox.png": [
+  29176,
+  "818e1344b691a0248afa2b1ac64ca1a2611e8771f3d191b2b2762e6dc97c9ec9"
+ ],
+ "geo-story/GeoStory-Pack/engine/geostory/assets/boat.png": [
+  9197,
+  "8cab30b6dfd4e4d1a35b9ad6ffdbed60080c3408af87f929edfa52834f9e6d43"
+ ],
+ "geo-story/GeoStory-Pack/engine/geostory/assets/cargo.png": [
+  37974,
+  "fc14502944aeaffd653739f4627da86de3643b186bd72684e00b0b28a11cc788"
+ ],
+ "geo-story/GeoStory-Pack/engine/geostory/assets/carrier.png": [
+  33509,
+  "a89f7cee166102cdf54ec88580cc5e658b63d1037d04e7f1a688c5fbdad7c759"
+ ],
+ "geo-story/GeoStory-Pack/engine/geostory/assets/crate.png": [
+  17284,
+  "2f8ef5fca20b775c09398db73cf7679095b4c8a9952830bab9fb0e197bcd6f84"
+ ],
+ "geo-story/GeoStory-Pack/engine/geostory/assets/heli.png": [
+  28809,
+  "379d4894c3293e5ac8578e0881865e8fe957c424b3d55cf5a68f926851dfd5db"
+ ],
+ "geo-story/GeoStory-Pack/engine/geostory/assets/jet.png": [
+  30725,
+  "7f020203d92a78f961bada8d329818b1f3ac7e6878c64a506a6333336db1366a"
+ ],
+ "geo-story/GeoStory-Pack/engine/geostory/assets/make_assets.js": [
+  9081,
+  "00889fd73a0fd0a4d796fd7fce20c92b11eef8dac2b7d8965122f8dead1ed2d9"
+ ],
+ "geo-story/GeoStory-Pack/engine/geostory/assets/make_assets_extra.js": [
+  6059,
+  "1166d03691861e9df70a9775cd5798f9863d9e8ff1fd868ded81e8bf218075d0"
+ ],
+ "geo-story/GeoStory-Pack/engine/geostory/assets/missile.png": [
+  4753,
+  "4f221041dc569123cb4703f4491af7f1881c6f3ab50096fb017f29f28a0c8fa8"
+ ],
+ "geo-story/GeoStory-Pack/engine/geostory/assets/plane.png": [
+  39180,
+  "dde9e861f76a4a8912b0c5a57d9a80a4fbe347060740ff89e6ee357f554a69be"
+ ],
+ "geo-story/GeoStory-Pack/engine/geostory/assets/plaque.png": [
+  9462,
+  "176feb96ee6ee198408866b026dad3eaa0c58fa0068741d79bc6df7cee80f8aa"
+ ],
+ "geo-story/GeoStory-Pack/engine/geostory/assets/pod.png": [
+  21792,
+  "f6d25302066e434d1f870272c911223e02a06a8a86bd4d2932c03da08b6b9d40"
+ ],
+ "geo-story/GeoStory-Pack/engine/geostory/assets/sheep.svg": [
+  1343,
+  "ed9f791c27b37e91112a1906c8623adcfb91495b115959593e64d48beeed624a"
+ ],
+ "geo-story/GeoStory-Pack/engine/geostory/assets/sheep_walk.png": [
+  91585,
+  "8d72fe28774aab5d59ab5123370cf3642ad33ec33557570fb5333cd17f2225b2"
+ ],
+ "geo-story/GeoStory-Pack/engine/geostory/assets/ship.png": [
+  37974,
+  "fc14502944aeaffd653739f4627da86de3643b186bd72684e00b0b28a11cc788"
+ ],
+ "geo-story/GeoStory-Pack/engine/geostory/assets/sub.png": [
+  30495,
+  "6fadb7d9820f34cfd5b4ad4bf5f8cb2751e6dee1648bd4b717893308b1a0666a"
+ ],
+ "geo-story/GeoStory-Pack/engine/geostory/assets/trawler.png": [
+  31505,
+  "1236507164bd8cc170de9c8e13556071bf628a9f358e452326242fdc7b0a535b"
+ ],
+ "geo-story/GeoStory-Pack/engine/geostory/assets/warship.png": [
+  51741,
+  "d829db5f25a0cba39d9db89e8bf9a30abda75b94b805366b5ac07376b6fd6f65"
+ ],
+ "geo-story/GeoStory-Pack/engine/geostory/fonts/cormorant-garamond-latin-500-normal.woff": [
+  31372,
+  "314ee3edd5ddcdef5cf2374c1126b8be9f7f1ebd6c5c66a23c237f3b836a3ec1"
+ ],
+ "geo-story/GeoStory-Pack/engine/geostory/fonts/cormorant-garamond-latin-600-normal.woff": [
+  31304,
+  "6d837ba78b1d06e83248201bfc5de93b6e1c67aed36820021cff3db9602542c8"
+ ],
+ "geo-story/GeoStory-Pack/engine/geostory/fonts/Inter-Bold.otf": [
+  626056,
+  "00fd6f4691ee8884a33b46bf45851b341927c37c30064f558e1befb242971c49"
+ ],
+ "geo-story/GeoStory-Pack/engine/geostory/fonts/Inter-ExtraBold.otf": [
+  627736,
+  "2012ceaf1470372c415f95c00495a1ad1ebdcd1cd6a6225808f011d459a9b12a"
+ ],
+ "geo-story/GeoStory-Pack/engine/geostory/fonts/Inter-Medium.otf": [
+  622088,
+  "1e65171fccd6f445b7742728454620ec2867356c849af78e71bf2c4f0e3d97ba"
+ ],
+ "geo-story/GeoStory-Pack/engine/geostory/fonts/Inter-SemiBold.otf": [
+  624244,
+  "bd68706b7bf8b3c580ae57685a2116bb1704b3a9998309ccfec7cd486f8a593e"
+ ],
+ "geo-story/GeoStory-Pack/engine/geostory/fonts/LICENSE-Cormorant.txt": [
+  4504,
+  "732f37009943e7f4378cf37113c9bcc4716af002a8583511aa91ed5d37683e73"
+ ],
+ "geo-story/GeoStory-Pack/engine/geostory/fonts/LICENSE-Inter.txt": [
+  212,
+  "d0712060b3ae833dd8f7074dabce3686ea8223a49ee1d18cbaafa8c0999cf421"
+ ],
+ "geo-story/GeoStory-Pack/engine/geostory/fonts/LICENSE-Quicksand.txt": [
+  4443,
+  "f44e4e5dd4655efc07bc9a843a3d2448e45d2e389960b5c44be83d079bb28ae7"
+ ],
+ "geo-story/GeoStory-Pack/engine/geostory/fonts/quicksand-latin-300-normal.woff": [
+  19368,
+  "c01676c3ef7bd8545656e52c735607943aced99c7b25548b3fcdf04f20a7533d"
+ ],
+ "geo-story/GeoStory-Pack/engine/geostory/fonts/quicksand-latin-500-normal.woff": [
+  20048,
+  "5ddcec20fe9ee5ccf7b67d18d40cd59947194d759188dcbba33d530698590f01"
+ ],
+ "geo-story/GeoStory-Pack/engine/geostory/fonts/quicksand-latin-600-normal.woff": [
+  19896,
+  "6c41388c101f0e28c5cc5c0c39d6a945b0cc9682df118033ca57b5d5c71caf76"
+ ],
+ "geo-story/GeoStory-Pack/engine/geostory/__pycache__/clouds.cpython-313.pyc": [
+  8689,
+  "594aea78f08c50401a2a22feeaacb94a3d7e4c32f13579185e2e81d7be520b4a"
+ ],
+ "geo-story/GeoStory-Pack/engine/geostory/__pycache__/core.cpython-313.pyc": [
+  45130,
+  "c6cf79d4afcee8ac9abf2b873e9b64e97f9f05e71610e565ae1bb56279c42f83"
+ ],
+ "geo-story/GeoStory-Pack/engine/geostory/__pycache__/mapfx.cpython-313.pyc": [
+  88342,
+  "ee70071fbefb06580f936c3abe220e91d283613a1216cd656ae5fc6777b8313d"
+ ],
+ "geo-story/GeoStory-Pack/engine/geostory/__pycache__/scene.cpython-313.pyc": [
+  149682,
+  "40e96854ca40d1c5d424099a5a4b3338ce20f729606edb7833128c46746298ed"
+ ],
+ "geo-story/GeoStory-Pack/engine/geostory/__pycache__/__init__.cpython-313.pyc": [
+  309,
+  "928ebcdd16f77c42d6d1d9446ef165a70a76b649da78c1c360c41a5eda1f2504"
+ ],
+ "geo-story/GeoStory-Pack/engine/geo/data/borders.geojson": [
+  2669141,
+  "265a942a5a10c6a54b2b1b20516b66a982ee59eb3a8e3a68b4b4c3ce7266dc62"
+ ],
+ "geo-story/GeoStory-Pack/engine/geo/data/countries.geojson": [
+  21461703,
+  "052285cf3ef01562c063046bef17ff44b8514523f9330508de72751aadc383e0"
+ ],
+ "geo-story/GeoStory-Pack/engine/geo/data/land.geojson": [
+  16109913,
+  "f47a1121a194a56ea485ee0e2fe23f6431e44f9f66b702441da406d8084515b1"
+ ],
+ "geo-story/GeoStory-Pack/engine/geo/__pycache__/proj.cpython-313.pyc": [
+  3907,
+  "93b6b05927ada05092a15b11d452313083e474f43e0375d9638ac24decedd04a"
+ ]
+}

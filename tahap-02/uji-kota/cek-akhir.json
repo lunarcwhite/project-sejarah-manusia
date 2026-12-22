@@ -1,0 +1,11 @@
+{
+  "status": [
+    "Video\tFrame cocok\tWaktu\tRAM puncak\n15 menit\t27.000\t41 m 24 dtk\t1,32 GiB\n30 menit\t54.000\t90 m 2 dtk\t1,34 GiB",
+    10,
+    1920,
+    "Terverifikasi hingga putaran 150 dari 150. Waktu jeda 225 m 25 dtk."
+  ],
+  "width": 390,
+  "progress": "150 / 150 putaran",
+  "err": []
+}

@@ -1,0 +1,702 @@
+{
+ "Sejarah-Manusia-Demo.mp4": [
+  {
+   "codec_name": "h264",
+   "width": 1920,
+   "height": 1080,
+   "r_frame_rate": "30/1",
+   "duration": "18.000000",
+   "nb_frames": "540"
+  }
+ ],
+ "terekam-sejarah-studio/templates/dossier-cable/voice/line1.wav": [
+  {
+   "codec_name": "pcm_s16le",
+   "sample_rate": "22050",
+   "r_frame_rate": "0/0",
+   "duration": "5.408707"
+  }
+ ],
+ "terekam-sejarah-studio/templates/dossier-cable/voice/line2.wav": [
+  {
+   "codec_name": "pcm_s16le",
+   "sample_rate": "22050",
+   "r_frame_rate": "0/0",
+   "duration": "4.818594"
+  }
+ ],
+ "sejarah-manusia/hasil-prototipe/opening-homo.mp4": [
+  {
+   "codec_name": "h264",
+   "width": 960,
+   "height": 540,
+   "r_frame_rate": "24/1",
+   "duration": "14.000000",
+   "nb_frames": "336"
+  }
+ ],
+ "sejarah-manusia/hasil-prototipe/situs-afrika.mp4": [
+  {
+   "codec_name": "h264",
+   "width": 960,
+   "height": 540,
+   "r_frame_rate": "24/1",
+   "duration": "12.000000",
+   "nb_frames": "288"
+  }
+ ],
+ "hasil/ep6/bgm_original_lyria.mp3": [
+  {
+   "codec_name": "mp3",
+   "sample_rate": "48000",
+   "r_frame_rate": "0/0",
+   "duration": "162.214604"
+  }
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/cache/scene-042e2ddbca5eedb14a1c.mp4": [
+  {
+   "codec_name": "h264",
+   "width": 1920,
+   "height": 1080,
+   "r_frame_rate": "60/1",
+   "duration": "4.400000",
+   "nb_frames": "264"
+  }
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/cache/scene-30135c32e152f7935b1d.mp4": [
+  {
+   "codec_name": "h264",
+   "width": 1920,
+   "height": 1080,
+   "r_frame_rate": "60/1",
+   "duration": "2.100000",
+   "nb_frames": "126"
+  }
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/cache/scene-75be491e71a8b9398b74-0-300.mp4": [
+  {
+   "codec_name": "h264",
+   "width": 1920,
+   "height": 1080,
+   "r_frame_rate": "60/1",
+   "duration": "5.000000",
+   "nb_frames": "300"
+  }
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/cache/scene-75be491e71a8b9398b74-300-336.mp4": [
+  {
+   "codec_name": "h264",
+   "width": 1920,
+   "height": 1080,
+   "r_frame_rate": "60/1",
+   "duration": "0.600000",
+   "nb_frames": "36"
+  }
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/cache/scene-75be491e71a8b9398b74.mp4": [
+  {
+   "codec_name": "h264",
+   "width": 1920,
+   "height": 1080,
+   "r_frame_rate": "60/1",
+   "duration": "5.600000",
+   "nb_frames": "336"
+  }
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/cache/scene-a4afee06abd0235ab759.mp4": [
+  {
+   "codec_name": "h264",
+   "width": 1920,
+   "height": 1080,
+   "r_frame_rate": "60/1",
+   "duration": "2.700000",
+   "nb_frames": "162"
+  }
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/cache/scene-beacbf25d96c94b0d81a-0-300.mp4": [
+  {
+   "codec_name": "h264",
+   "width": 1920,
+   "height": 1080,
+   "r_frame_rate": "60/1",
+   "duration": "5.000000",
+   "nb_frames": "300"
+  }
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/cache/scene-beacbf25d96c94b0d81a-300-324.mp4": [
+  {
+   "codec_name": "h264",
+   "width": 1920,
+   "height": 1080,
+   "r_frame_rate": "60/1",
+   "duration": "0.400000",
+   "nb_frames": "24"
+  }
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/cache/scene-beacbf25d96c94b0d81a.mp4": [
+  {
+   "codec_name": "h264",
+   "width": 1920,
+   "height": 1080,
+   "r_frame_rate": "60/1",
+   "duration": "5.400000",
+   "nb_frames": "324"
+  }
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/cache/scene-f725c5fc71e1e14306fd.mp4": [
+  {
+   "codec_name": "h264",
+   "width": 1920,
+   "height": 1080,
+   "r_frame_rate": "60/1",
+   "duration": "2.150000",
+   "nb_frames": "129"
+  }
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/cache/scene-f748cf7a0fb59df8a53f.mp4": [
+  {
+   "codec_name": "h264",
+   "width": 1920,
+   "height": 1080,
+   "r_frame_rate": "60/1",
+   "duration": "2.050000",
+   "nb_frames": "123"
+  }
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/media/paper.wav": [
+  {
+   "codec_name": "pcm_s16le",
+   "sample_rate": "48000",
+   "r_frame_rate": "0/0",
+   "duration": "0.380000"
+  }
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/media/stamp.wav": [
+  {
+   "codec_name": "pcm_s16le",
+   "sample_rate": "48000",
+   "r_frame_rate": "0/0",
+   "duration": "0.180000"
+  }
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/media/string.wav": [
+  {
+   "codec_name": "pcm_s16le",
+   "sample_rate": "48000",
+   "r_frame_rate": "0/0",
+   "duration": "0.380000"
+  }
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/media/telegraph-reconstruction.wav": [
+  {
+   "codec_name": "pcm_s16le",
+   "sample_rate": "22050",
+   "r_frame_rate": "0/0",
+   "duration": "3.439138"
+  }
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/preview/bgm.wav": [
+  {
+   "codec_name": "pcm_f32le",
+   "sample_rate": "48000",
+   "r_frame_rate": "0/0",
+   "duration": "24.400000"
+  }
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/preview/documentary_clean.mp4": [
+  {
+   "codec_name": "h264",
+   "width": 1920,
+   "height": 1080,
+   "r_frame_rate": "60/1",
+   "duration": "24.400000",
+   "nb_frames": "1464"
+  },
+  {
+   "codec_name": "aac",
+   "sample_rate": "48000",
+   "r_frame_rate": "0/0",
+   "duration": "24.400000",
+   "nb_frames": "1145"
+  }
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/preview/mix.wav": [
+  {
+   "codec_name": "pcm_f32le",
+   "sample_rate": "48000",
+   "r_frame_rate": "0/0",
+   "duration": "24.400000"
+  }
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/preview/voice.wav": [
+  {
+   "codec_name": "pcm_f32le",
+   "sample_rate": "48000",
+   "r_frame_rate": "0/0",
+   "duration": "24.400000"
+  }
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/voice/line1.wav": [
+  {
+   "codec_name": "pcm_s16le",
+   "sample_rate": "22050",
+   "r_frame_rate": "0/0",
+   "duration": "5.408707"
+  }
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/voice/line2.wav": [
+  {
+   "codec_name": "pcm_s16le",
+   "sample_rate": "22050",
+   "r_frame_rate": "0/0",
+   "duration": "4.818594"
+  }
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-23c56cc28a86b8f4a8c0.mp4": [
+  {
+   "codec_name": "h264",
+   "width": 1920,
+   "height": 1080,
+   "r_frame_rate": "60/1",
+   "duration": "2.050000",
+   "nb_frames": "123"
+  }
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-2bcd05c7cc7301c8546d.mp4": [
+  {
+   "codec_name": "h264",
+   "width": 640,
+   "height": 360,
+   "r_frame_rate": "60/1",
+   "duration": "2.700000",
+   "nb_frames": "162"
+  }
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-3bd2d2925782aa901a44.mp4": [
+  {
+   "codec_name": "h264",
+   "width": 640,
+   "height": 360,
+   "r_frame_rate": "60/1",
+   "duration": "2.100000",
+   "nb_frames": "126"
+  }
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-545420a6cf24374ac802-0-300.mp4": [
+  {
+   "codec_name": "h264",
+   "width": 1920,
+   "height": 1080,
+   "r_frame_rate": "60/1",
+   "duration": "5.000000",
+   "nb_frames": "300"
+  }
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-545420a6cf24374ac802-300-336.mp4": [
+  {
+   "codec_name": "h264",
+   "width": 1920,
+   "height": 1080,
+   "r_frame_rate": "60/1",
+   "duration": "0.600000",
+   "nb_frames": "36"
+  }
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-545420a6cf24374ac802.mp4": [
+  {
+   "codec_name": "h264",
+   "width": 1920,
+   "height": 1080,
+   "r_frame_rate": "60/1",
+   "duration": "5.600000",
+   "nb_frames": "336"
+  }
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-6dc9178bce278f851de5.mp4": [
+  {
+   "codec_name": "h264",
+   "width": 1920,
+   "height": 1080,
+   "r_frame_rate": "60/1",
+   "duration": "2.700000",
+   "nb_frames": "162"
+  }
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-76be620d642e7ecbfd56-0-300.mp4": [
+  {
+   "codec_name": "h264",
+   "width": 640,
+   "height": 360,
+   "r_frame_rate": "60/1",
+   "duration": "5.000000",
+   "nb_frames": "300"
+  }
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-76be620d642e7ecbfd56-300-336.mp4": [
+  {
+   "codec_name": "h264",
+   "width": 640,
+   "height": 360,
+   "r_frame_rate": "60/1",
+   "duration": "0.600000",
+   "nb_frames": "36"
+  }
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-76be620d642e7ecbfd56.mp4": [
+  {
+   "codec_name": "h264",
+   "width": 640,
+   "height": 360,
+   "r_frame_rate": "60/1",
+   "duration": "5.600000",
+   "nb_frames": "336"
+  }
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-8e1b3de9779c02d82762.mp4": [
+  {
+   "codec_name": "h264",
+   "width": 640,
+   "height": 360,
+   "r_frame_rate": "60/1",
+   "duration": "2.150000",
+   "nb_frames": "129"
+  }
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-99e9dfecf781f25e57a1.mp4": [
+  {
+   "codec_name": "h264",
+   "width": 1920,
+   "height": 1080,
+   "r_frame_rate": "60/1",
+   "duration": "2.100000",
+   "nb_frames": "126"
+  }
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-ae2f063d7424e4acbc31-0-300.mp4": [
+  {
+   "codec_name": "h264",
+   "width": 1920,
+   "height": 1080,
+   "r_frame_rate": "60/1",
+   "duration": "5.000000",
+   "nb_frames": "300"
+  }
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-ae2f063d7424e4acbc31-300-324.mp4": [
+  {
+   "codec_name": "h264",
+   "width": 1920,
+   "height": 1080,
+   "r_frame_rate": "60/1",
+   "duration": "0.400000",
+   "nb_frames": "24"
+  }
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-ae2f063d7424e4acbc31.mp4": [
+  {
+   "codec_name": "h264",
+   "width": 1920,
+   "height": 1080,
+   "r_frame_rate": "60/1",
+   "duration": "5.400000",
+   "nb_frames": "324"
+  }
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-c477c531937d91252fa7.mp4": [
+  {
+   "codec_name": "h264",
+   "width": 640,
+   "height": 360,
+   "r_frame_rate": "60/1",
+   "duration": "2.050000",
+   "nb_frames": "123"
+  }
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-dc934620fa073f595987-0-300.mp4": [
+  {
+   "codec_name": "h264",
+   "width": 640,
+   "height": 360,
+   "r_frame_rate": "60/1",
+   "duration": "5.000000",
+   "nb_frames": "300"
+  }
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-dc934620fa073f595987-300-324.mp4": [
+  {
+   "codec_name": "h264",
+   "width": 640,
+   "height": 360,
+   "r_frame_rate": "60/1",
+   "duration": "0.400000",
+   "nb_frames": "24"
+  }
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-dc934620fa073f595987.mp4": [
+  {
+   "codec_name": "h264",
+   "width": 640,
+   "height": 360,
+   "r_frame_rate": "60/1",
+   "duration": "5.400000",
+   "nb_frames": "324"
+  }
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-eb357c2f045147d891fd.mp4": [
+  {
+   "codec_name": "h264",
+   "width": 1920,
+   "height": 1080,
+   "r_frame_rate": "60/1",
+   "duration": "2.150000",
+   "nb_frames": "129"
+  }
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/draft/bgm.wav": [
+  {
+   "codec_name": "pcm_f32le",
+   "sample_rate": "48000",
+   "r_frame_rate": "0/0",
+   "duration": "20.000000"
+  }
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/draft/documentary_clean.mp4": [
+  {
+   "codec_name": "h264",
+   "width": 640,
+   "height": 360,
+   "r_frame_rate": "60/1",
+   "duration": "20.000000",
+   "nb_frames": "1200"
+  },
+  {
+   "codec_name": "aac",
+   "sample_rate": "48000",
+   "r_frame_rate": "0/0",
+   "duration": "20.000000",
+   "nb_frames": "939"
+  }
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/draft/mix.wav": [
+  {
+   "codec_name": "pcm_f32le",
+   "sample_rate": "48000",
+   "r_frame_rate": "0/0",
+   "duration": "20.000000"
+  }
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/draft/voice.wav": [
+  {
+   "codec_name": "pcm_f32le",
+   "sample_rate": "48000",
+   "r_frame_rate": "0/0",
+   "duration": "20.000000"
+  }
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/media/paper.wav": [
+  {
+   "codec_name": "pcm_s16le",
+   "sample_rate": "48000",
+   "r_frame_rate": "0/0",
+   "duration": "0.380000"
+  }
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/media/stamp.wav": [
+  {
+   "codec_name": "pcm_s16le",
+   "sample_rate": "48000",
+   "r_frame_rate": "0/0",
+   "duration": "0.180000"
+  }
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/media/string.wav": [
+  {
+   "codec_name": "pcm_s16le",
+   "sample_rate": "48000",
+   "r_frame_rate": "0/0",
+   "duration": "0.380000"
+  }
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/media/telegraph-reconstruction.wav": [
+  {
+   "codec_name": "pcm_s16le",
+   "sample_rate": "22050",
+   "r_frame_rate": "0/0",
+   "duration": "3.439138"
+  }
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/preview/bgm.wav": [
+  {
+   "codec_name": "pcm_f32le",
+   "sample_rate": "48000",
+   "r_frame_rate": "0/0",
+   "duration": "20.000000"
+  }
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/preview/documentary_clean.mp4": [
+  {
+   "codec_name": "h264",
+   "width": 1920,
+   "height": 1080,
+   "r_frame_rate": "60/1",
+   "duration": "20.000000",
+   "nb_frames": "1200"
+  },
+  {
+   "codec_name": "aac",
+   "sample_rate": "48000",
+   "r_frame_rate": "0/0",
+   "duration": "20.000000",
+   "nb_frames": "939"
+  }
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/preview/mix.wav": [
+  {
+   "codec_name": "pcm_f32le",
+   "sample_rate": "48000",
+   "r_frame_rate": "0/0",
+   "duration": "20.000000"
+  }
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/preview/voice.wav": [
+  {
+   "codec_name": "pcm_f32le",
+   "sample_rate": "48000",
+   "r_frame_rate": "0/0",
+   "duration": "20.000000"
+  }
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/voice/line1.wav": [
+  {
+   "codec_name": "pcm_s16le",
+   "sample_rate": "22050",
+   "r_frame_rate": "0/0",
+   "duration": "5.408707"
+  }
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/voice/line2.wav": [
+  {
+   "codec_name": "pcm_s16le",
+   "sample_rate": "22050",
+   "r_frame_rate": "0/0",
+   "duration": "4.818594"
+  }
+ ],
+ "hasil/Contoh_Kabel_Atlantik/cache/scene-89f92e45efb2dc0da531-0-300.mp4": [
+  {
+   "codec_name": "h264",
+   "width": 1920,
+   "height": 1080,
+   "r_frame_rate": "60/1",
+   "duration": "5.000000",
+   "nb_frames": "300"
+  }
+ ],
+ "hasil/Contoh_Kabel_Atlantik/cache/scene-89f92e45efb2dc0da531-300-324.mp4": [
+  {
+   "codec_name": "h264",
+   "width": 1920,
+   "height": 1080,
+   "r_frame_rate": "60/1",
+   "duration": "0.400000",
+   "nb_frames": "24"
+  }
+ ],
+ "hasil/Contoh_Kabel_Atlantik/cache/scene-89f92e45efb2dc0da531.mp4": [
+  {
+   "codec_name": "h264",
+   "width": 1920,
+   "height": 1080,
+   "r_frame_rate": "60/1",
+   "duration": "5.400000",
+   "nb_frames": "324"
+  }
+ ],
+ "hasil/Contoh_Kabel_Atlantik/cache/scene-d111c5b069f039b38fbd-0-300.mp4": [
+  {
+   "codec_name": "h264",
+   "width": 1920,
+   "height": 1080,
+   "r_frame_rate": "60/1",
+   "duration": "5.000000",
+   "nb_frames": "300"
+  }
+ ],
+ "hasil/Contoh_Kabel_Atlantik/cache/scene-d111c5b069f039b38fbd-300-336.mp4": [
+  {
+   "codec_name": "h264",
+   "width": 1920,
+   "height": 1080,
+   "r_frame_rate": "60/1",
+   "duration": "0.600000",
+   "nb_frames": "36"
+  }
+ ],
+ "hasil/Contoh_Kabel_Atlantik/cache/scene-d111c5b069f039b38fbd.mp4": [
+  {
+   "codec_name": "h264",
+   "width": 1920,
+   "height": 1080,
+   "r_frame_rate": "60/1",
+   "duration": "5.600000",
+   "nb_frames": "336"
+  }
+ ],
+ "hasil/Contoh_Kabel_Atlantik/voice/line1.wav": [
+  {
+   "codec_name": "pcm_s16le",
+   "sample_rate": "22050",
+   "r_frame_rate": "0/0",
+   "duration": "5.408707"
+  }
+ ],
+ "hasil/Contoh_Kabel_Atlantik/voice/line2.wav": [
+  {
+   "codec_name": "pcm_s16le",
+   "sample_rate": "22050",
+   "r_frame_rate": "0/0",
+   "duration": "4.818594"
+  }
+ ],
+ "hasil/Contoh_Kabel_Atlantik/preview/chapter-1/bgm.wav": [
+  {
+   "codec_name": "pcm_f32le",
+   "sample_rate": "48000",
+   "r_frame_rate": "0/0",
+   "duration": "11.000000"
+  }
+ ],
+ "hasil/Contoh_Kabel_Atlantik/preview/chapter-1/documentary_clean.mp4": [
+  {
+   "codec_name": "h264",
+   "width": 1920,
+   "height": 1080,
+   "r_frame_rate": "60/1",
+   "duration": "11.000000",
+   "nb_frames": "660"
+  },
+  {
+   "codec_name": "aac",
+   "sample_rate": "48000",
+   "r_frame_rate": "0/0",
+   "duration": "11.000000",
+   "nb_frames": "517"
+  }
+ ],
+ "hasil/Contoh_Kabel_Atlantik/preview/chapter-1/mix.wav": [
+  {
+   "codec_name": "pcm_f32le",
+   "sample_rate": "48000",
+   "r_frame_rate": "0/0",
+   "duration": "11.000000"
+  }
+ ],
+ "hasil/Contoh_Kabel_Atlantik/preview/chapter-1/voice.wav": [
+  {
+   "codec_name": "pcm_f32le",
+   "sample_rate": "48000",
+   "r_frame_rate": "0/0",
+   "duration": "11.000000"
+  }
+ ]
+}

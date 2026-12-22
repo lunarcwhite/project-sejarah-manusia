@@ -1,0 +1,37 @@
+{
+  "name": "Kota di Tepi Sungai V5",
+  "file": "../../audit-tahap-01-5/demo-v5.html",
+  "offset": 0,
+  "frames": 360,
+  "mode": "city",
+  "poster": 141,
+  "id": "S07",
+  "count": 360,
+  "start": 1800,
+  "key": "8ec8c5c5bbb1ce020c43d9a5296eaaf3dd42efe059409d6eabb67c2c482d9dba",
+  "fallback": 0,
+  "before": {
+    "rss": 131739648,
+    "heap": 118620860
+  },
+  "sameSeek": true,
+  "refs": {
+    "0": "12a2b11ee4c385674b2d9ff5e9df8f9eceadec0e68baa757051fd225f6ec90d0",
+    "141": "300fbcfc0c9219b6ec98d2dfa7e914436a2394de0f75e0313f2a39999b4d93f7",
+    "359": "ecd8d8380f6e495a32b7f8f252c52535c6f717737db0e12f49c96611cd5859bd"
+  },
+  "captureMs": 44732.43360000002,
+  "after": {
+    "rss": 117166080,
+    "heap": 5730600
+  },
+  "unique": 360,
+  "release": {
+    "rss": 96899072,
+    "heap": 768956
+  },
+  "encodeMs": 12286.557199999981,
+  "video": "613019c3ab2ec9da65ef11d2dba8448f7d5c4a7f1e34f983e50ac77138cd4310",
+  "pass": true,
+  "totalMs": 64954.2414
+}

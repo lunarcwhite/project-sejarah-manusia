@@ -1,0 +1,45 @@
+<!doctype html><html lang="id"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Delapan adegan · Jejak Pertama</title>
+<style>
+*{box-sizing:border-box}body{background:#091118;color:#ede6d7;font:15px/1.55 system-ui;margin:0 auto;max-width:1400px;padding:26px 4% 72px}a,small,.gold{color:#e6bd7e}small{font:600 11px system-ui;letter-spacing:.16em}header,nav,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}header{padding-bottom:22px;border-bottom:1px solid #29373e}h1,h2,h3{font:normal clamp(36px,5vw,58px)/1.1 Georgia;margin:26px 0 12px}h2{font-size:31px}h3{font-size:24px}p{color:#b4c5cc;max-width:78ch}main{display:grid;grid-template-columns:minmax(0,2.2fr) minmax(272px,1fr);gap:24px;margin-top:26px}video{width:100%;display:block;aspect-ratio:16/9;background:black;border-radius:7px}button{font:inherit;cursor:pointer;color:inherit;background:#13212b;border:1px solid #31414a;border-radius:6px;padding:8px 12px}button:hover,button:focus-visible,button.active{border-color:#e6bd7e;background:#263039}nav{margin:12px 0;justify-content:flex-start;gap:8px}output{font-variant-numeric:tabular-nums;margin-left:auto}aside{background:#111f28;padding:22px;border-radius:9px}aside p{margin:12px 0}.row{padding:10px 0;border-bottom:1px solid #2b3a41;color:#bac9d0}.row b{color:#ede6d7}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.grid button{text-align:left;padding:0;overflow:hidden}.grid img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}.grid div{padding:12px}.grid b{display:block;margin-top:5px;font-size:15px}.grid span{color:#b4c5cc;font-size:13px}.strip{display:flex;gap:3px;margin-top:10px}.strip button{padding:4px 0;font-size:12px;border-radius:3px;color:#ebc790}footer{justify-content:flex-start;margin-top:25px}details{margin-top:20px;border-top:1px solid #33434c;padding-top:15px}summary{cursor:pointer;color:#e6bd7e}.stats{display:flex;gap:8px 26px;flex-wrap:wrap;color:#b6cbd2}.stats b{color:#b9dabb}#cuts{display:flex;gap:8px;flex-wrap:wrap}a{text-underline-offset:4px} @media(max-width:920px){main{grid-template-columns:1fr}.grid{grid-template-columns:repeat(2,1fr)}aside{padding:16px}}@media(max-width:560px){body{font-size:14px}.grid{gap:8px}.grid div{padding:8px}.grid b{font-size:13px}output{margin-left:0}button{font-size:13px}h2{font-size:26px}}
+</style>
+<header><small>JEJAK PERTAMA　 /　 TAHAP 02</small><a href="progres.html">Status render ↗</a></header>
+<h1>Delapan adegan, satu video</h1>
+<p>Uji integrasi visual berdurasi 86 detik. Pilih adegan untuk melihat catatan evaluasi atau putar dua detik di sekitar setiap potongan. Urutan ini untuk pengujian teknis dan belum menjadi naskah dokumenter.</p>
+<div id=stats class=stats></div>
+<main><div><video controls playsinline muted preload=metadata poster="S01.jpg" src="delapan-adegan.mp4" id=film></video>
+<div id=strip class=strip></div>
+<nav><button id=prev>−1 frame</button><button id=next>+1 frame</button><button id=lihat>Ke titik tinjau</button><output id=clock></output></nav>
+</div><aside id=detail></aside></main>
+<h2>Daftar adegan</h2><div class=grid id=grid></div>
+<h2>Periksa perpindahan</h2><p>Setiap tombol memutar satu detik sebelum dan sesudah batas. Semua sambungan memakai potongan langsung. Tekan tombol putar pada video untuk melanjutkan.</p><div id=cuts></div>
+<h2>Catatan ritme</h2><p>Pada 00:43 dua judul bertumpuk ketika pohon berganti menjadi linimasa. Pada 01:14–01:15 kamera peta Akkad berhenti. Ada 30 pengulangan JPEG pada sumber, sesuai jeda gerak di mapScene. Setelah kompresi H.264, piksel hasil dekode tidak identik antarsesama frame diam. Kedua temuan berasal dari prototipe dan perlu ditinjau pada uji transisi.</p><div id=ritme></div><details open><summary>Bagaimana hasil diuji?</summary><div id=notes></div></details>
+<footer><a href="batas.jpg">Tujuh batas adegan</a><a href="delapan-adegan.mp4">MP4 lengkap</a><a href="laporan.md">Laporan</a><a href="qc.json">Hasil QC</a><a href="run.json">Log per adegan</a><a href="adegan.json">Rentang sumber</a></footer>
+<script>
+const $=s=>document.getElementById(s),v=$('film'),pad=n=>String(n).padStart(2,'0'),time=f=>pad(Math.floor(f/1800))+':'+pad(Math.floor(f/30)%60),num=n=>n.toLocaleString('id-ID')
+function show({shots,qc}){
+const tips=["Perhatikan tepi globe, cahaya matahari, dan judul saat kamera bergerak mendekat.","Judul mulai memudar saat kamera turun. Kontras huruf dengan tanah yang terang perlu ditinjau.","Periksa urutan lima lingkaran, garis, dan nomor pada foto. Lokasi fosil dan lokasi lanskap sebelumnya perlu dibedakan dalam narasi.","Perhatikan garis putus-putus menuju Dmanisi. Keterangan kemungkinan rute penting agar jalur tetap terbaca sebagai hipotesis.","Perhatikan perubahan dari pohon hubungan menjadi rentang waktu. Beberapa label kecil perlu ditinjau pada layar sempit.","Amati perubahan garis pantai Paparan Sunda ketika muka laut naik. Potongan ini mendahulukan perubahan geografis.","Periksa riak sungai dan siluet daun selama kamera bergerak. Versi 5 dipertahankan tanpa perubahan visual.","Perhatikan perubahan dari wilayah Akkad ke jalur niaga dan arah gerak komoditas. Label dan peta berbagi ruang yang padat."]
+$('stats').innerHTML='<b>'+num(qc.compared)+' frame terverifikasi</b><span>7 potongan</span><span>1920 × 1080 · 30 fps</span><span>Tanpa suara</span>'
+let current=-1,end=null,frame=()=>Math.min(2579,Math.floor(v.currentTime*30+.0001))
+function seek(f,play=false){v.pause();end=null;v.currentTime=(Math.max(0,Math.min(2579,f))+.05)/30;sync();if(play)v.play().catch(()=>{})}
+function sync(){
+ let f=frame(),idx=shots.findLastIndex(o=>o.start<=f),o=shots[idx]
+ $('clock').value=time(f)+':'+pad(f%30)+'　·　'+o.id+' / '+(f-o.start)
+ if(current===idx)return
+ current=idx
+ document.querySelectorAll('[data-i]').forEach(b=>b.classList.toggle('active',+b.dataset.i===idx))
+ $('detail').innerHTML='<small>0'+(idx+1)+'　 /　 '+time(o.start)+' – '+time(o.start+o.frames)+'</small><h3>'+o.name+'</h3><p>'+tips[idx]+'</p>'+[['Metode',({page:'Halaman lengkap',city:'Three.js',canvas:'Canvas 2D'})[o.mode]],['Frame',o.frames],['Posisi di sumber',o.offset+'–'+(o.offset+o.frames/30)+' dtk'],['Waktu uji',(o.totalMs/1000).toFixed(1)+' dtk']].map(a=>'<div class=row>'+a[0]+'<b>'+a[1]+'</b></div>').join('')+'<p><a href="'+o.file+(o.mode==='city'?'#kota':'')+'">Sumber</a>　<a href="'+o.id+'.mp4">Klip MP4</a></p>'
+}
+function button(area,html,fn){let b=document.createElement('button');b.innerHTML=html;b.onclick=fn;$(area).appendChild(b);return b}
+shots.forEach((o,i)=>{
+ let jump=()=>{seek(o.start);v.scrollIntoView({block:'nearest'})}
+ let b=button('strip',pad(i+1),jump);b.style.flex=o.frames;b.dataset.i=i;b.title=o.name
+ button('grid','<img alt="" src="'+o.id+'.jpg"><div><small>'+pad(i+1)+'　/　'+time(o.start)+'</small><b>'+o.name+'</b><span>'+o.frames/30+' detik · '+o.frames+' frame</span></div>',jump).dataset.i=i
+ if(i)button('cuts',pad(i)+' → '+pad(i+1)+' · '+time(o.start),()=>{seek(o.start-30,true);end=o.start+30;v.scrollIntoView({block:'center'})})
+})
+$('prev').onclick=()=>seek(frame()-1);$('next').onclick=()=>seek(frame()+1);$('lihat').onclick=()=>seek(shots[current].start+shots[current].poster)
+function tick(){if(end!==null&&frame()>=end){v.pause();end=null}sync();if(!v.paused)requestAnimationFrame(tick)}
+for(let [sec,label] of [[43,'00:43 · Judul'],[74,'01:14 · Akkad']])button('ritme',label,()=>{seek(sec*30);v.scrollIntoView({block:'center'})});v.onplay=tick;v.ontimeupdate=sync;v.onseeked=sync;sync()
+$('notes').innerHTML=`<p>Setiap klip diuji pada awal, titik tinjau, dan akhir. Untuk pembuka Turkana, gambar acuan menggantikan hasil aliran halaman setelah ditemukan perbedaan kecil pada piksel. Setelah digabung tanpa encoding ulang, seluruh frame dibandingkan dengan hasil dekode klip masing-masing.</p><p>Frame berurutan identik: ${qc.repeats.length}. Frame yang melewati ambang hitam: ${qc.dark? 'lihat laporan':'0'}. Catatan evaluasi membahas integrasi gambar. Verifikasi ilmiah dan izin publikasi masih terpisah.</p>`
+}
+</script><script src="data.js"></script></html>
+

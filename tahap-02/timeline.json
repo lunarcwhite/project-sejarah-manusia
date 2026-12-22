@@ -1,0 +1,4 @@
+{"fps":30,"shots":[
+{"id":"S010","file":"Orbit-Afrika.html","start":0,"stop":240000,"offset":48000,"limit":34,"testFrame":60,"cues":[73109,191870]},
+{"id":"S020","file":"Ledi-Geraru.html","start":240000,"stop":480000,"offset":1224000,"limit":46,"testFrame":120,"cues":[298811,400320]}
+]}

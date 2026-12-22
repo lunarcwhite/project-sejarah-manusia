@@ -1,0 +1,2903 @@
+{
+ "timeline-opening.jpg": [
+  "JPEG",
+  [
+   600,
+   338
+  ],
+  "RGB"
+ ],
+ "VintageDossier-Pack/02-videos/_example-ww2/timeline.json": [
+  "dict",
+  6,
+  [
+   "fps",
+   "duration",
+   "voice",
+   "scenes",
+   "ev",
+   "sfx"
+  ]
+ ],
+ "VintageDossier-Pack/02-videos/_example-ww2/words.json": [
+  "list",
+  32,
+  []
+ ],
+ "VintageDossier-Pack/00-setup/engine/package.json": [
+  "dict",
+  6,
+  [
+   "name",
+   "private",
+   "version",
+   "scripts",
+   "dependencies",
+   "devDependencies"
+  ]
+ ],
+ "VintageDossier-Pack/00-setup/engine/tsconfig.json": [
+  "dict",
+  2,
+  [
+   "compilerOptions",
+   "include"
+  ]
+ ],
+ "terekam-sejarah-studio/config/channel.json": [
+  "dict",
+  16,
+  [
+   "brand",
+   "ivory",
+   "ink",
+   "accent",
+   "sea",
+   "profiles",
+   "pitch",
+   "min_font",
+   "end_seconds",
+   "camera",
+   "audio",
+   "shorts",
+   "techniques",
+   "map_style"
+  ]
+ ],
+ "terekam-sejarah-studio/templates/arsip-sinematik.json": [
+  "dict",
+  4,
+  [
+   "topic",
+   "demo",
+   "scenes",
+   "assets"
+  ]
+ ],
+ "terekam-sejarah-studio/templates/editorial.json": [
+  "dict",
+  4,
+  [
+   "topic",
+   "demo",
+   "visual_profile",
+   "scenes"
+  ]
+ ],
+ "terekam-sejarah-studio/templates/flight-v6.json": [
+  "dict",
+  3,
+  [
+   "topic",
+   "demo",
+   "scenes"
+  ]
+ ],
+ "terekam-sejarah-studio/templates/laut-jawa-hq.json": [
+  "dict",
+  3,
+  [
+   "topic",
+   "demo",
+   "scenes"
+  ]
+ ],
+ "terekam-sejarah-studio/templates/pacific.json": [
+  "dict",
+  3,
+  [
+   "topic",
+   "demo",
+   "scenes"
+  ]
+ ],
+ "terekam-sejarah-studio/templates/dossier-cable/atlantic.geojson": [
+  "dict",
+  2,
+  [
+   "type",
+   "features"
+  ],
+  "FeatureCollection",
+  6
+ ],
+ "terekam-sejarah-studio/templates/dossier-cable/cable.png": [
+  "PNG",
+  [
+   660,
+   410
+  ],
+  "RGB"
+ ],
+ "terekam-sejarah-studio/templates/dossier-cable/document.png": [
+  "PNG",
+  [
+   560,
+   680
+  ],
+  "RGB"
+ ],
+ "terekam-sejarah-studio/templates/dossier-cable/mix-timeline.json": [
+  "dict",
+  4,
+  [
+   "duration",
+   "fade",
+   "ev",
+   "sfx"
+  ]
+ ],
+ "terekam-sejarah-studio/templates/dossier-cable/project.json": [
+  "dict",
+  8,
+  [
+   "topic",
+   "language",
+   "demo",
+   "visual_profile",
+   "shorts",
+   "assets",
+   "chapter_boards",
+   "scenes"
+  ]
+ ],
+ "terekam-sejarah-studio/templates/overlay/japan.jpg": [
+  "JPEG",
+  [
+   620,
+   370
+  ],
+  "RGB"
+ ],
+ "terekam-sejarah-studio/templates/overlay/project.json": [
+  "dict",
+  4,
+  [
+   "topic",
+   "demo",
+   "scenes",
+   "assets"
+  ]
+ ],
+ "terekam-sejarah-studio/templates/dossier-cable/voice/line1.json": [
+  "list",
+  10,
+  []
+ ],
+ "terekam-sejarah-studio/templates/dossier-cable/voice/line2.json": [
+  "list",
+  11,
+  []
+ ],
+ "terekam-sejarah-studio/templates/dossier-cable/voice/spoken.json": [
+  "dict",
+  0,
+  []
+ ],
+ "terekam-sejarah-studio/engine/geostory/assets/ballot.png": [
+  "PNG",
+  [
+   120,
+   160
+  ],
+  "RGBA"
+ ],
+ "terekam-sejarah-studio/engine/geostory/assets/ballotbox.png": [
+  "PNG",
+  [
+   320,
+   400
+  ],
+  "RGBA"
+ ],
+ "terekam-sejarah-studio/engine/geostory/assets/boat.png": [
+  "PNG",
+  [
+   160,
+   400
+  ],
+  "RGBA"
+ ],
+ "terekam-sejarah-studio/engine/geostory/assets/cargo.png": [
+  "PNG",
+  [
+   188,
+   666
+  ],
+  "RGBA"
+ ],
+ "terekam-sejarah-studio/engine/geostory/assets/carrier.png": [
+  "PNG",
+  [
+   285,
+   840
+  ],
+  "RGBA"
+ ],
+ "terekam-sejarah-studio/engine/geostory/assets/crate.png": [
+  "PNG",
+  [
+   200,
+   200
+  ],
+  "RGBA"
+ ],
+ "terekam-sejarah-studio/engine/geostory/assets/heli.png": [
+  "PNG",
+  [
+   240,
+   600
+  ],
+  "RGBA"
+ ],
+ "terekam-sejarah-studio/engine/geostory/assets/jet.png": [
+  "PNG",
+  [
+   300,
+   330
+  ],
+  "RGBA"
+ ],
+ "terekam-sejarah-studio/engine/geostory/assets/missile.png": [
+  "PNG",
+  [
+   80,
+   320
+  ],
+  "RGBA"
+ ],
+ "terekam-sejarah-studio/engine/geostory/assets/plane.png": [
+  "PNG",
+  [
+   444,
+   460
+  ],
+  "RGBA"
+ ],
+ "terekam-sejarah-studio/engine/geostory/assets/plaque.png": [
+  "PNG",
+  [
+   200,
+   200
+  ],
+  "RGBA"
+ ],
+ "terekam-sejarah-studio/engine/geostory/assets/pod.png": [
+  "PNG",
+  [
+   340,
+   300
+  ],
+  "RGBA"
+ ],
+ "terekam-sejarah-studio/engine/geostory/assets/sheep_walk.png": [
+  "PNG",
+  [
+   600,
+   480
+  ],
+  "RGBA"
+ ],
+ "terekam-sejarah-studio/engine/geostory/assets/ship.png": [
+  "PNG",
+  [
+   188,
+   666
+  ],
+  "RGBA"
+ ],
+ "terekam-sejarah-studio/engine/geostory/assets/sub.png": [
+  "PNG",
+  [
+   160,
+   760
+  ],
+  "RGBA"
+ ],
+ "terekam-sejarah-studio/engine/geostory/assets/trawler.png": [
+  "PNG",
+  [
+   200,
+   660
+  ],
+  "RGBA"
+ ],
+ "terekam-sejarah-studio/engine/geostory/assets/warship.png": [
+  "PNG",
+  [
+   240,
+   920
+  ],
+  "RGBA"
+ ],
+ "terekam-sejarah-studio/assets/world/bmng.jpg": [
+  "JPEG",
+  [
+   5400,
+   2700
+  ],
+  "RGB"
+ ],
+ "terekam-sejarah-studio/assets/world/countries.json": [
+  "dict",
+  2,
+  [
+   "type",
+   "features"
+  ]
+ ],
+ "terekam-sejarah-studio/assets/world/geoworld.json": [
+  "dict",
+  10,
+  [
+   "name",
+   "bbox",
+   "width",
+   "height",
+   "proj",
+   "tier",
+   "km_px",
+   "deep",
+   "biome",
+   "water"
+  ]
+ ],
+ "terekam-sejarah-studio/assets/world/geoworld.png": [
+  "PNG",
+  [
+   3072,
+   3072
+  ],
+  "RGB"
+ ],
+ "terekam-sejarah-studio/assets/world/geoworld_land.png": [
+  "PNG",
+  [
+   3072,
+   3072
+  ],
+  "L"
+ ],
+ "sejarah-manusia/hasil-prototipe/qa-opening-akhir.jpg": [
+  "JPEG",
+  [
+   960,
+   540
+  ],
+  "RGB"
+ ],
+ "sejarah-manusia/hasil-prototipe/qa-opening-awal.jpg": [
+  "JPEG",
+  [
+   960,
+   540
+  ],
+  "RGB"
+ ],
+ "sejarah-manusia/hasil-prototipe/qa-situs-akhir.jpg": [
+  "JPEG",
+  [
+   960,
+   540
+  ],
+  "RGB"
+ ],
+ "sejarah-manusia/hasil-prototipe/qa-situs-tengah.jpg": [
+  "JPEG",
+  [
+   960,
+   540
+  ],
+  "RGB"
+ ],
+ "sejarah-manusia/references/contoh-homo.json": [
+  "dict",
+  9,
+  [
+   "title",
+   "unit",
+   "credit",
+   "views",
+   "focus",
+   "note",
+   "hud",
+   "hud_keys",
+   "rows"
+  ]
+ ],
+ "sejarah-manusia/references/contoh-situs-afrika.json": [
+  "dict",
+  8,
+  [
+   "title",
+   "credit",
+   "note",
+   "views",
+   "hud",
+   "hud_keys",
+   "sites",
+   "routes"
+  ]
+ ],
+ "sejarah-manusia/references/contoh.json": [
+  "dict",
+  7,
+  [
+   "title",
+   "unit",
+   "credit",
+   "views",
+   "focus",
+   "note",
+   "rows"
+  ]
+ ],
+ "nalarka-documentary-style/examples/rengasdengklok-1945/silent_film.json": [
+  "dict",
+  4,
+  [
+   "format",
+   "seed",
+   "shakes",
+   "scenes"
+  ]
+ ],
+ "historical-map-animation/assets/scene_config_example.json": [
+  "dict",
+  2,
+  [
+   "video_settings",
+   "example_scenes"
+  ]
+ ],
+ "hasil/Contoh_Kabel_Atlantik/atlantic.geojson": [
+  "dict",
+  2,
+  [
+   "type",
+   "features"
+  ],
+  "FeatureCollection",
+  6
+ ],
+ "hasil/Contoh_Kabel_Atlantik/cable.png": [
+  "PNG",
+  [
+   660,
+   410
+  ],
+  "RGB"
+ ],
+ "hasil/Contoh_Kabel_Atlantik/document.png": [
+  "PNG",
+  [
+   560,
+   680
+  ],
+  "RGB"
+ ],
+ "hasil/Contoh_Kabel_Atlantik/mix-timeline.json": [
+  "dict",
+  4,
+  [
+   "duration",
+   "fade",
+   "ev",
+   "sfx"
+  ]
+ ],
+ "hasil/Contoh_Kabel_Atlantik/project.json": [
+  "dict",
+  8,
+  [
+   "topic",
+   "language",
+   "demo",
+   "visual_profile",
+   "shorts",
+   "assets",
+   "chapter_boards",
+   "scenes"
+  ]
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/atlantic.geojson": [
+  "dict",
+  2,
+  [
+   "type",
+   "features"
+  ],
+  "FeatureCollection",
+  6
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cable.png": [
+  "PNG",
+  [
+   660,
+   410
+  ],
+  "RGB"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/document.png": [
+  "PNG",
+  [
+   560,
+   680
+  ],
+  "RGB"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/mix-timeline.json": [
+  "dict",
+  4,
+  [
+   "duration",
+   "fade",
+   "ev",
+   "sfx"
+  ]
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/project.json": [
+  "dict",
+  9,
+  [
+   "topic",
+   "language",
+   "demo",
+   "visual_profile",
+   "shorts",
+   "assets",
+   "chapter_boards",
+   "scenes",
+   "finish"
+  ]
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/atlantic.geojson": [
+  "dict",
+  2,
+  [
+   "type",
+   "features"
+  ],
+  "FeatureCollection",
+  6
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/cable.png": [
+  "PNG",
+  [
+   660,
+   410
+  ],
+  "RGB"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/document.png": [
+  "PNG",
+  [
+   560,
+   680
+  ],
+  "RGB"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/project.json": [
+  "dict",
+  9,
+  [
+   "topic",
+   "language",
+   "demo",
+   "visual_profile",
+   "shorts",
+   "assets",
+   "chapter_boards",
+   "scenes",
+   "finish"
+  ]
+ ],
+ "hasil/EP10_Sawit_QA_Per_Bab_dan_Project/chapter_1_qa.jpg": [
+  "JPEG",
+  [
+   1920,
+   1080
+  ],
+  "RGB"
+ ],
+ "hasil/EP10_Sawit_QA_Per_Bab_dan_Project/chapter_1_qa.json": [
+  "dict",
+  14,
+  [
+   "status",
+   "errors",
+   "meta",
+   "bitstream_errors",
+   "bitstream_samples",
+   "visual",
+   "audio",
+   "contact_sheet",
+   "warnings",
+   "map_motion",
+   "short_motion",
+   "frame_clock",
+   "editorial",
+   "levels"
+  ]
+ ],
+ "hasil/EP10_Sawit_QA_Per_Bab_dan_Project/chapter_2_qa.jpg": [
+  "JPEG",
+  [
+   1920,
+   1080
+  ],
+  "RGB"
+ ],
+ "hasil/EP10_Sawit_QA_Per_Bab_dan_Project/chapter_2_qa.json": [
+  "dict",
+  14,
+  [
+   "status",
+   "errors",
+   "meta",
+   "bitstream_errors",
+   "bitstream_samples",
+   "visual",
+   "audio",
+   "contact_sheet",
+   "warnings",
+   "map_motion",
+   "short_motion",
+   "frame_clock",
+   "editorial",
+   "levels"
+  ]
+ ],
+ "hasil/EP10_Sawit_QA_Per_Bab_dan_Project/chapter_3_qa.jpg": [
+  "JPEG",
+  [
+   1920,
+   1080
+  ],
+  "RGB"
+ ],
+ "hasil/EP10_Sawit_QA_Per_Bab_dan_Project/chapter_3_qa.json": [
+  "dict",
+  14,
+  [
+   "status",
+   "errors",
+   "meta",
+   "bitstream_errors",
+   "bitstream_samples",
+   "visual",
+   "audio",
+   "contact_sheet",
+   "warnings",
+   "map_motion",
+   "short_motion",
+   "frame_clock",
+   "editorial",
+   "levels"
+  ]
+ ],
+ "hasil/EP10_Sawit_QA_Per_Bab_dan_Project/chapter_4_qa.jpg": [
+  "JPEG",
+  [
+   1920,
+   1080
+  ],
+  "RGB"
+ ],
+ "hasil/EP10_Sawit_QA_Per_Bab_dan_Project/chapter_4_qa.json": [
+  "dict",
+  14,
+  [
+   "status",
+   "errors",
+   "meta",
+   "bitstream_errors",
+   "bitstream_samples",
+   "visual",
+   "audio",
+   "contact_sheet",
+   "warnings",
+   "map_motion",
+   "short_motion",
+   "frame_clock",
+   "editorial",
+   "levels"
+  ]
+ ],
+ "hasil/EP10_Sawit_QA_Per_Bab_dan_Project/chapter_5_qa.jpg": [
+  "JPEG",
+  [
+   1920,
+   1080
+  ],
+  "RGB"
+ ],
+ "hasil/EP10_Sawit_QA_Per_Bab_dan_Project/chapter_5_qa.json": [
+  "dict",
+  14,
+  [
+   "status",
+   "errors",
+   "meta",
+   "bitstream_errors",
+   "bitstream_samples",
+   "visual",
+   "audio",
+   "contact_sheet",
+   "warnings",
+   "map_motion",
+   "short_motion",
+   "frame_clock",
+   "editorial",
+   "levels"
+  ]
+ ],
+ "hasil/EP10_Sawit_QA_Per_Bab_dan_Project/chapter_6_qa.jpg": [
+  "JPEG",
+  [
+   1920,
+   1080
+  ],
+  "RGB"
+ ],
+ "hasil/EP10_Sawit_QA_Per_Bab_dan_Project/chapter_6_qa.json": [
+  "dict",
+  14,
+  [
+   "status",
+   "errors",
+   "meta",
+   "bitstream_errors",
+   "bitstream_samples",
+   "visual",
+   "audio",
+   "contact_sheet",
+   "warnings",
+   "map_motion",
+   "short_motion",
+   "frame_clock",
+   "editorial",
+   "levels"
+  ]
+ ],
+ "hasil/EP10_Sawit_QA_Per_Bab_dan_Project/chapter_7_qa.jpg": [
+  "JPEG",
+  [
+   1920,
+   1080
+  ],
+  "RGB"
+ ],
+ "hasil/EP10_Sawit_QA_Per_Bab_dan_Project/chapter_7_qa.json": [
+  "dict",
+  14,
+  [
+   "status",
+   "errors",
+   "meta",
+   "bitstream_errors",
+   "bitstream_samples",
+   "visual",
+   "audio",
+   "contact_sheet",
+   "warnings",
+   "map_motion",
+   "short_motion",
+   "frame_clock",
+   "editorial",
+   "levels"
+  ]
+ ],
+ "hasil/EP10_Sawit_QA_Per_Bab_dan_Project/project.json": [
+  "dict",
+  17,
+  [
+   "topic",
+   "language",
+   "genre",
+   "visual_profile",
+   "require_master_vo",
+   "custom_thumbnail",
+   "titles",
+   "thumbnail_text",
+   "thumbnail_scenes",
+   "summary",
+   "hashtags",
+   "tags",
+   "related_video",
+   "pronunciation"
+  ]
+ ],
+ "hasil/EP10_Sawit_QA_Per_Bab_dan_Project/qa_final_master.jpg": [
+  "JPEG",
+  [
+   2560,
+   1080
+  ],
+  "RGB"
+ ],
+ "hasil/ep4/palette_comparison_terekamsejarah.png": [
+  "PNG",
+  [
+   1920,
+   1080
+  ],
+  "RGB"
+ ],
+ "hasil/ep4/qa_full_3x3.jpg": [
+  "JPEG",
+  [
+   1920,
+   1080
+  ],
+  "RGB"
+ ],
+ "hasil/ep5/atlas_base_5400.jpg": [
+  "JPEG",
+  [
+   5400,
+   2700
+  ],
+  "RGB"
+ ],
+ "hasil/ep5/qa_master_final.jpg": [
+  "JPEG",
+  [
+   2560,
+   1080
+  ],
+  "RGB"
+ ],
+ "hasil/ep6/atlas_base_5400x2700.jpg": [
+  "JPEG",
+  [
+   5400,
+   2700
+  ],
+  "RGB"
+ ],
+ "hasil/ep6/AUDIO_CREDITS.docx": [
+  274,
+  "Audio Credits (youtube-documentary-studio) ========================================== - BGM: 100% Original Generated / Procedural "
+ ],
+ "hasil/ep6/qa_final_master.jpg": [
+  "JPEG",
+  [
+   2560,
+   1080
+  ],
+  "RGB"
+ ],
+ "hasil/ep6/qa_shorts_3up.jpg": [
+  "JPEG",
+  [
+   1660,
+   980
+  ],
+  "RGB"
+ ],
+ "hasil/TerekamSejarah_Dunia_Lain_Di_Bawah_Kaki_Manusia_Kuno_Publikasi_dan_QA_v2/04_Aset/infografik_co2_hierapolis.jpg": [
+  "JPEG",
+  [
+   1920,
+   1080
+  ],
+  "RGB"
+ ],
+ "hasil/TerekamSejarah_Dunia_Lain_Di_Bawah_Kaki_Manusia_Kuno_Publikasi_dan_QA_v2/04_Aset/infografik_derinkuyu_85m.jpg": [
+  "JPEG",
+  [
+   1920,
+   1080
+  ],
+  "RGB"
+ ],
+ "hasil/TerekamSejarah_Dunia_Lain_Di_Bawah_Kaki_Manusia_Kuno_Publikasi_dan_QA_v2/04_Aset/wikimedia_credits.json": [
+  "dict",
+  6,
+  [
+   "burney_relief_mesopotamia.jpg",
+   "kv34_thutmose_amduat.jpg",
+   "plutonium_hierapolis.jpg",
+   "cenote_ik_kil_yucatan.jpg",
+   "derinkuyu_underground_city.jpg",
+   "goa_jomblang_gunungsewu.jpg"
+  ]
+ ],
+ "hasil/TerekamSejarah_Dunia_Lain_Di_Bawah_Kaki_Manusia_Kuno_Publikasi_dan_QA_v2/04_QA/chapters_audit.json": [
+  "dict",
+  8,
+  [
+   "ch01",
+   "ch02",
+   "ch03",
+   "ch04",
+   "ch05",
+   "ch06",
+   "ch07",
+   "ch08"
+  ]
+ ],
+ "hasil/TerekamSejarah_Dunia_Lain_Di_Bawah_Kaki_Manusia_Kuno_Publikasi_dan_QA_v2/04_QA/qa_ch01_3x3.jpg": [
+  "JPEG",
+  [
+   1920,
+   1080
+  ],
+  "RGB"
+ ],
+ "hasil/TerekamSejarah_Dunia_Lain_Di_Bawah_Kaki_Manusia_Kuno_Publikasi_dan_QA_v2/04_QA/qa_ch02_3x3.jpg": [
+  "JPEG",
+  [
+   1920,
+   1080
+  ],
+  "RGB"
+ ],
+ "hasil/TerekamSejarah_Dunia_Lain_Di_Bawah_Kaki_Manusia_Kuno_Publikasi_dan_QA_v2/04_QA/qa_ch03_3x3.jpg": [
+  "JPEG",
+  [
+   1920,
+   1080
+  ],
+  "RGB"
+ ],
+ "hasil/TerekamSejarah_Dunia_Lain_Di_Bawah_Kaki_Manusia_Kuno_Publikasi_dan_QA_v2/04_QA/qa_ch04_3x3.jpg": [
+  "JPEG",
+  [
+   1920,
+   1080
+  ],
+  "RGB"
+ ],
+ "hasil/TerekamSejarah_Dunia_Lain_Di_Bawah_Kaki_Manusia_Kuno_Publikasi_dan_QA_v2/04_QA/qa_ch05_3x3.jpg": [
+  "JPEG",
+  [
+   1920,
+   1080
+  ],
+  "RGB"
+ ],
+ "hasil/TerekamSejarah_Dunia_Lain_Di_Bawah_Kaki_Manusia_Kuno_Publikasi_dan_QA_v2/04_QA/qa_ch06_3x3.jpg": [
+  "JPEG",
+  [
+   1920,
+   1080
+  ],
+  "RGB"
+ ],
+ "hasil/TerekamSejarah_Dunia_Lain_Di_Bawah_Kaki_Manusia_Kuno_Publikasi_dan_QA_v2/04_QA/qa_ch07_3x3.jpg": [
+  "JPEG",
+  [
+   1920,
+   1080
+  ],
+  "RGB"
+ ],
+ "hasil/TerekamSejarah_Dunia_Lain_Di_Bawah_Kaki_Manusia_Kuno_Publikasi_dan_QA_v2/04_QA/qa_ch08_3x3.jpg": [
+  "JPEG",
+  [
+   1920,
+   1080
+  ],
+  "RGB"
+ ],
+ "hasil/TerekamSejarah_Dunia_Lain_Di_Bawah_Kaki_Manusia_Kuno_Publikasi_dan_QA_v2/04_QA/qa_final.jpg": [
+  "JPEG",
+  [
+   1920,
+   1080
+  ],
+  "RGB"
+ ],
+ "hasil/TerekamSejarah_Dunia_Lain_Di_Bawah_Kaki_Manusia_Kuno_Publikasi_dan_QA_v2/01_Master_16x9/thumbnails/Thumbnail_A_Dunia_Bawah_Manusia_Kuno_16x9.jpg": [
+  "JPEG",
+  [
+   1280,
+   720
+  ],
+  "RGB"
+ ],
+ "hasil/TerekamSejarah_Dunia_Lain_Di_Bawah_Kaki_Manusia_Kuno_Publikasi_dan_QA_v2/01_Master_16x9/thumbnails/Thumbnail_B_Gerbang_Dunia_Bawah_16x9.jpg": [
+  "JPEG",
+  [
+   1280,
+   720
+  ],
+  "RGB"
+ ],
+ "hasil/TerekamSejarah_Dunia_Lain_Di_Bawah_Kaki_Manusia_Kuno_Publikasi_dan_QA_v2/01_Master_16x9/thumbnails/Thumbnail_C_Bumi_Yang_Berongga_16x9.jpg": [
+  "JPEG",
+  [
+   1280,
+   720
+  ],
+  "RGB"
+ ],
+ "hasil/TerekamSejarah_Benda_Terbang_Misterius_V2_Publikasi_dan_QA/01_Master_16x9/qa_final.jpg": [
+  "JPEG",
+  [
+   1920,
+   1080
+  ],
+  "RGB"
+ ],
+ "hasil/TerekamSejarah_Benda_Terbang_Misterius_V2_Publikasi_dan_QA/01_Master_16x9/thumbnail_A.jpg": [
+  "JPEG",
+  [
+   1280,
+   720
+  ],
+  "RGB"
+ ],
+ "hasil/TerekamSejarah_Benda_Terbang_Misterius_V2_Publikasi_dan_QA/01_Master_16x9/thumbnail_B.jpg": [
+  "JPEG",
+  [
+   1280,
+   720
+  ],
+  "RGB"
+ ],
+ "hasil/TerekamSejarah_Benda_Terbang_Misterius_V2_Publikasi_dan_QA/01_Master_16x9/thumbnail_C.jpg": [
+  "JPEG",
+  [
+   1280,
+   720
+  ],
+  "RGB"
+ ],
+ "hasil/TerekamSejarah_Benda_Terbang_Misterius_V2_Publikasi_dan_QA/02_Shorts_9x16/short02_qa.jpg": [
+  "JPEG",
+  [
+   1920,
+   1080
+  ],
+  "RGB"
+ ],
+ "hasil/TerekamSejarah_Benda_Terbang_Misterius_V2_Publikasi_dan_QA/02_Shorts_9x16/short03_qa.jpg": [
+  "JPEG",
+  [
+   1920,
+   1080
+  ],
+  "RGB"
+ ],
+ "hasil/TerekamSejarah_Benda_Terbang_Misterius_V2_Publikasi_dan_QA/02_Shorts_9x16/short_qa.jpg": [
+  "JPEG",
+  [
+   1920,
+   1080
+  ],
+  "RGB"
+ ],
+ "hasil/ep7/03_Audio_Peta_dan_QA/qa_final.jpg": [
+  "JPEG",
+  [
+   1920,
+   1080
+  ],
+  "RGB"
+ ],
+ "hasil/ep7/03_Audio_Peta_dan_QA/quality_report.json": [
+  "dict",
+  14,
+  [
+   "status",
+   "errors",
+   "meta",
+   "bitstream_errors",
+   "bitstream_samples",
+   "visual",
+   "audio",
+   "contact_sheet",
+   "warnings",
+   "map_motion",
+   "short_motion",
+   "frame_clock",
+   "editorial",
+   "levels"
+  ]
+ ],
+ "hasil/EP11_Publikasi_dan_QA_TerekamSejarah/03_Publikasi/thumbnail_A.jpg": [
+  "JPEG",
+  [
+   1280,
+   720
+  ],
+  "RGB"
+ ],
+ "hasil/EP11_Publikasi_dan_QA_TerekamSejarah/03_Publikasi/thumbnail_B.jpg": [
+  "JPEG",
+  [
+   1280,
+   720
+  ],
+  "RGB"
+ ],
+ "hasil/EP11_Publikasi_dan_QA_TerekamSejarah/03_Publikasi/thumbnail_C.jpg": [
+  "JPEG",
+  [
+   1280,
+   720
+  ],
+  "RGB"
+ ],
+ "hasil/EP11_Publikasi_dan_QA_TerekamSejarah/04_Aset_dan_Peta/levels.json": [
+  "list",
+  29,
+  []
+ ],
+ "hasil/EP11_Publikasi_dan_QA_TerekamSejarah/04_Aset_dan_Peta/qa_final.jpg": [
+  "JPEG",
+  [
+   1950,
+   1110
+  ],
+  "RGB"
+ ],
+ "hasil/EP11_Publikasi_dan_QA_TerekamSejarah/04_Aset_dan_Peta/qa_shorts.jpg": [
+  "JPEG",
+  [
+   1112,
+   656
+  ],
+  "RGB"
+ ],
+ "hasil/EP11_Publikasi_dan_QA_TerekamSejarah/04_Aset_dan_Peta/quality_report.json": [
+  "dict",
+  9,
+  [
+   "episode",
+   "probes",
+   "audio_receipt",
+   "directing_warnings",
+   "review_issues",
+   "screen_time",
+   "qa_passed",
+   "loudness_audit",
+   "delivery_probes"
+  ]
+ ],
+ "hasil/EP11_Publikasi_dan_QA_TerekamSejarah/04_Aset_dan_Peta/screen-time.json": [
+  "dict",
+  3,
+  [
+   "frames",
+   "pending",
+   "percent"
+  ]
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/cache/scene-042e2ddbca5eedb14a1c-0-264.json": [
+  "dict",
+  3,
+  [
+   "bytes",
+   "count",
+   "samples"
+  ]
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/cache/scene-042e2ddbca5eedb14a1c-0-264.png": [
+  "PNG",
+  [
+   1920,
+   1080
+  ],
+  "RGB"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/cache/scene-042e2ddbca5eedb14a1c.png": [
+  "PNG",
+  [
+   1920,
+   1080
+  ],
+  "RGB"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/cache/scene-30135c32e152f7935b1d-0-126.json": [
+  "dict",
+  3,
+  [
+   "bytes",
+   "count",
+   "samples"
+  ]
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/cache/scene-30135c32e152f7935b1d-0-126.png": [
+  "PNG",
+  [
+   1920,
+   1080
+  ],
+  "RGB"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/cache/scene-30135c32e152f7935b1d.png": [
+  "PNG",
+  [
+   1920,
+   1080
+  ],
+  "RGB"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/cache/scene-75be491e71a8b9398b74-0-300.json": [
+  "dict",
+  3,
+  [
+   "bytes",
+   "count",
+   "samples"
+  ]
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/cache/scene-75be491e71a8b9398b74-0-300.png": [
+  "PNG",
+  [
+   1920,
+   1080
+  ],
+  "RGB"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/cache/scene-75be491e71a8b9398b74-300-336.json": [
+  "dict",
+  3,
+  [
+   "bytes",
+   "count",
+   "samples"
+  ]
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/cache/scene-75be491e71a8b9398b74-300-336.png": [
+  "PNG",
+  [
+   1920,
+   1080
+  ],
+  "RGB"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/cache/scene-75be491e71a8b9398b74.png": [
+  "PNG",
+  [
+   1920,
+   1080
+  ],
+  "RGB"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/cache/scene-a4afee06abd0235ab759-0-162.json": [
+  "dict",
+  3,
+  [
+   "bytes",
+   "count",
+   "samples"
+  ]
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/cache/scene-a4afee06abd0235ab759-0-162.png": [
+  "PNG",
+  [
+   1920,
+   1080
+  ],
+  "RGB"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/cache/scene-a4afee06abd0235ab759.motion.json": [
+  "list",
+  162,
+  []
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/cache/scene-a4afee06abd0235ab759.png": [
+  "PNG",
+  [
+   1920,
+   1080
+  ],
+  "RGB"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/cache/scene-beacbf25d96c94b0d81a-0-300.json": [
+  "dict",
+  3,
+  [
+   "bytes",
+   "count",
+   "samples"
+  ]
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/cache/scene-beacbf25d96c94b0d81a-0-300.png": [
+  "PNG",
+  [
+   1920,
+   1080
+  ],
+  "RGB"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/cache/scene-beacbf25d96c94b0d81a-300-324.json": [
+  "dict",
+  3,
+  [
+   "bytes",
+   "count",
+   "samples"
+  ]
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/cache/scene-beacbf25d96c94b0d81a-300-324.png": [
+  "PNG",
+  [
+   1920,
+   1080
+  ],
+  "RGB"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/cache/scene-beacbf25d96c94b0d81a.png": [
+  "PNG",
+  [
+   1920,
+   1080
+  ],
+  "RGB"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/cache/scene-f725c5fc71e1e14306fd-0-129.json": [
+  "dict",
+  3,
+  [
+   "bytes",
+   "count",
+   "samples"
+  ]
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/cache/scene-f725c5fc71e1e14306fd-0-129.png": [
+  "PNG",
+  [
+   1920,
+   1080
+  ],
+  "RGB"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/cache/scene-f725c5fc71e1e14306fd.png": [
+  "PNG",
+  [
+   1920,
+   1080
+  ],
+  "RGB"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/cache/scene-f748cf7a0fb59df8a53f-0-123.json": [
+  "dict",
+  3,
+  [
+   "bytes",
+   "count",
+   "samples"
+  ]
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/cache/scene-f748cf7a0fb59df8a53f-0-123.png": [
+  "PNG",
+  [
+   1920,
+   1080
+  ],
+  "RGB"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/cache/scene-f748cf7a0fb59df8a53f.png": [
+  "PNG",
+  [
+   1920,
+   1080
+  ],
+  "RGB"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/media/atlantic-land.png": [
+  "PNG",
+  [
+   1440,
+   830
+  ],
+  "L"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/media/cable-plate.png": [
+  "PNG",
+  [
+   1440,
+   810
+  ],
+  "RGB"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/media/cable-subject.png": [
+  "PNG",
+  [
+   1440,
+   810
+  ],
+  "RGBA"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/media/valentia-coast.geojson": [
+  "dict",
+  2,
+  [
+   "type",
+   "features"
+  ],
+  "FeatureCollection",
+  1
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/media/valentia-osm-source.geojson": [
+  "dict",
+  2,
+  [
+   "type",
+   "features"
+  ],
+  "FeatureCollection",
+  50
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/preview/assembly.receipt.json": [
+  "dict",
+  2,
+  [
+   "key",
+   "files"
+  ]
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/preview/audio.receipt.json": [
+  "dict",
+  2,
+  [
+   "key",
+   "files"
+  ]
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/preview/checkpoint.json": [
+  "dict",
+  2,
+  [
+   "done",
+   "eta_seconds"
+  ]
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/preview/directing_warnings.json": [
+  "list",
+  0,
+  []
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/preview/evidence.json": [
+  "list",
+  0,
+  []
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/preview/levels.json": [
+  "list",
+  7,
+  []
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/preview/package.receipt.json": [
+  "dict",
+  2,
+  [
+   "key",
+   "files"
+  ]
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/preview/qa_final.jpg": [
+  "JPEG",
+  [
+   1920,
+   1080
+  ],
+  "RGB"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/preview/quality_report.json": [
+  "dict",
+  15,
+  [
+   "status",
+   "errors",
+   "meta",
+   "bitstream_errors",
+   "bitstream_samples",
+   "visual",
+   "audio",
+   "contact_sheet",
+   "warnings",
+   "map_motion",
+   "short_motion",
+   "frame_clock",
+   "editorial",
+   "levels"
+  ]
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/preview/render.json": [
+  "dict",
+  8,
+  [
+   "project",
+   "names",
+   "files",
+   "width",
+   "height",
+   "fps",
+   "shorts",
+   "thumbnails"
+  ]
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/preview/review.json": [
+  "list",
+  13,
+  []
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/preview/screen-time.json": [
+  "dict",
+  3,
+  [
+   "frames",
+   "pending",
+   "percent"
+  ]
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/preview/timeline.json": [
+  "list",
+  7,
+  []
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/preview/TITLE.motion.json": [
+  "list",
+  162,
+  []
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/voice/line1.json": [
+  "list",
+  10,
+  []
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/voice/line2.json": [
+  "list",
+  11,
+  []
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/voice/spoken.json": [
+  "dict",
+  0,
+  []
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/preview/shorts/camera.json": [
+  "list",
+  0,
+  []
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/media/valentia-detail/board-map-detail.json": [
+  "dict",
+  5,
+  [
+   "provider",
+   "year",
+   "bbox",
+   "map",
+   "assets"
+  ]
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V3/media/valentia-detail/detail.geojson": [
+  "dict",
+  8,
+  [
+   "type",
+   "bbox",
+   "provider",
+   "snapshot_year",
+   "source",
+   "license",
+   "credit",
+   "features"
+  ],
+  "FeatureCollection",
+  50
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-23c56cc28a86b8f4a8c0-0-123.json": [
+  "dict",
+  3,
+  [
+   "bytes",
+   "count",
+   "samples"
+  ]
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-23c56cc28a86b8f4a8c0-0-123.png": [
+  "PNG",
+  [
+   1920,
+   1080
+  ],
+  "RGB"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-23c56cc28a86b8f4a8c0.png": [
+  "PNG",
+  [
+   1920,
+   1080
+  ],
+  "RGB"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-2bcd05c7cc7301c8546d-0-162.json": [
+  "dict",
+  3,
+  [
+   "bytes",
+   "count",
+   "samples"
+  ]
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-2bcd05c7cc7301c8546d-0-162.png": [
+  "PNG",
+  [
+   640,
+   360
+  ],
+  "RGB"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-2bcd05c7cc7301c8546d.motion.json": [
+  "list",
+  162,
+  []
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-2bcd05c7cc7301c8546d.png": [
+  "PNG",
+  [
+   640,
+   360
+  ],
+  "RGB"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-3bd2d2925782aa901a44-0-126.json": [
+  "dict",
+  3,
+  [
+   "bytes",
+   "count",
+   "samples"
+  ]
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-3bd2d2925782aa901a44-0-126.png": [
+  "PNG",
+  [
+   640,
+   360
+  ],
+  "RGB"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-3bd2d2925782aa901a44.png": [
+  "PNG",
+  [
+   640,
+   360
+  ],
+  "RGB"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-545420a6cf24374ac802-0-300.json": [
+  "dict",
+  3,
+  [
+   "bytes",
+   "count",
+   "samples"
+  ]
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-545420a6cf24374ac802-0-300.png": [
+  "PNG",
+  [
+   1920,
+   1080
+  ],
+  "RGB"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-545420a6cf24374ac802-300-336.json": [
+  "dict",
+  3,
+  [
+   "bytes",
+   "count",
+   "samples"
+  ]
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-545420a6cf24374ac802-300-336.png": [
+  "PNG",
+  [
+   1920,
+   1080
+  ],
+  "RGB"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-545420a6cf24374ac802.png": [
+  "PNG",
+  [
+   1920,
+   1080
+  ],
+  "RGB"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-6dc9178bce278f851de5-0-162.json": [
+  "dict",
+  3,
+  [
+   "bytes",
+   "count",
+   "samples"
+  ]
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-6dc9178bce278f851de5-0-162.png": [
+  "PNG",
+  [
+   1920,
+   1080
+  ],
+  "RGB"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-6dc9178bce278f851de5.motion.json": [
+  "list",
+  162,
+  []
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-6dc9178bce278f851de5.png": [
+  "PNG",
+  [
+   1920,
+   1080
+  ],
+  "RGB"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-76be620d642e7ecbfd56-0-300.json": [
+  "dict",
+  3,
+  [
+   "bytes",
+   "count",
+   "samples"
+  ]
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-76be620d642e7ecbfd56-0-300.png": [
+  "PNG",
+  [
+   640,
+   360
+  ],
+  "RGB"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-76be620d642e7ecbfd56-300-336.json": [
+  "dict",
+  3,
+  [
+   "bytes",
+   "count",
+   "samples"
+  ]
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-76be620d642e7ecbfd56-300-336.png": [
+  "PNG",
+  [
+   640,
+   360
+  ],
+  "RGB"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-76be620d642e7ecbfd56.png": [
+  "PNG",
+  [
+   640,
+   360
+  ],
+  "RGB"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-8e1b3de9779c02d82762-0-129.json": [
+  "dict",
+  3,
+  [
+   "bytes",
+   "count",
+   "samples"
+  ]
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-8e1b3de9779c02d82762-0-129.png": [
+  "PNG",
+  [
+   640,
+   360
+  ],
+  "RGB"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-8e1b3de9779c02d82762.png": [
+  "PNG",
+  [
+   640,
+   360
+  ],
+  "RGB"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-99e9dfecf781f25e57a1-0-126.json": [
+  "dict",
+  3,
+  [
+   "bytes",
+   "count",
+   "samples"
+  ]
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-99e9dfecf781f25e57a1-0-126.png": [
+  "PNG",
+  [
+   1920,
+   1080
+  ],
+  "RGB"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-99e9dfecf781f25e57a1.png": [
+  "PNG",
+  [
+   1920,
+   1080
+  ],
+  "RGB"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-ae2f063d7424e4acbc31-0-300.json": [
+  "dict",
+  3,
+  [
+   "bytes",
+   "count",
+   "samples"
+  ]
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-ae2f063d7424e4acbc31-0-300.png": [
+  "PNG",
+  [
+   1920,
+   1080
+  ],
+  "RGB"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-ae2f063d7424e4acbc31-300-324.json": [
+  "dict",
+  3,
+  [
+   "bytes",
+   "count",
+   "samples"
+  ]
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-ae2f063d7424e4acbc31-300-324.png": [
+  "PNG",
+  [
+   1920,
+   1080
+  ],
+  "RGB"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-ae2f063d7424e4acbc31.png": [
+  "PNG",
+  [
+   1920,
+   1080
+  ],
+  "RGB"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-c477c531937d91252fa7-0-123.json": [
+  "dict",
+  3,
+  [
+   "bytes",
+   "count",
+   "samples"
+  ]
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-c477c531937d91252fa7-0-123.png": [
+  "PNG",
+  [
+   640,
+   360
+  ],
+  "RGB"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-c477c531937d91252fa7.png": [
+  "PNG",
+  [
+   640,
+   360
+  ],
+  "RGB"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-dc934620fa073f595987-0-300.json": [
+  "dict",
+  3,
+  [
+   "bytes",
+   "count",
+   "samples"
+  ]
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-dc934620fa073f595987-0-300.png": [
+  "PNG",
+  [
+   640,
+   360
+  ],
+  "RGB"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-dc934620fa073f595987-300-324.json": [
+  "dict",
+  3,
+  [
+   "bytes",
+   "count",
+   "samples"
+  ]
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-dc934620fa073f595987-300-324.png": [
+  "PNG",
+  [
+   640,
+   360
+  ],
+  "RGB"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-dc934620fa073f595987.png": [
+  "PNG",
+  [
+   640,
+   360
+  ],
+  "RGB"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-eb357c2f045147d891fd-0-129.json": [
+  "dict",
+  3,
+  [
+   "bytes",
+   "count",
+   "samples"
+  ]
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-eb357c2f045147d891fd-0-129.png": [
+  "PNG",
+  [
+   1920,
+   1080
+  ],
+  "RGB"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/cache/scene-eb357c2f045147d891fd.png": [
+  "PNG",
+  [
+   1920,
+   1080
+  ],
+  "RGB"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/draft/assembly.receipt.json": [
+  "dict",
+  2,
+  [
+   "key",
+   "files"
+  ]
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/draft/audio.receipt.json": [
+  "dict",
+  2,
+  [
+   "key",
+   "files"
+  ]
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/draft/checkpoint.json": [
+  "dict",
+  2,
+  [
+   "done",
+   "eta_seconds"
+  ]
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/draft/directing_warnings.json": [
+  "list",
+  0,
+  []
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/draft/evidence.json": [
+  "list",
+  0,
+  []
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/draft/levels.json": [
+  "list",
+  6,
+  []
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/draft/package.receipt.json": [
+  "dict",
+  2,
+  [
+   "key",
+   "files"
+  ]
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/draft/qa_final.jpg": [
+  "JPEG",
+  [
+   1920,
+   1080
+  ],
+  "RGB"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/draft/quality_report.json": [
+  "dict",
+  15,
+  [
+   "status",
+   "errors",
+   "meta",
+   "bitstream_errors",
+   "bitstream_samples",
+   "visual",
+   "audio",
+   "contact_sheet",
+   "warnings",
+   "map_motion",
+   "short_motion",
+   "frame_clock",
+   "editorial",
+   "levels"
+  ]
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/draft/render.json": [
+  "dict",
+  8,
+  [
+   "project",
+   "names",
+   "files",
+   "width",
+   "height",
+   "fps",
+   "shorts",
+   "thumbnails"
+  ]
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/draft/review.json": [
+  "list",
+  11,
+  []
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/draft/screen-time.json": [
+  "dict",
+  3,
+  [
+   "frames",
+   "pending",
+   "percent"
+  ]
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/draft/timeline.json": [
+  "list",
+  6,
+  []
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/draft/TITLE.motion.json": [
+  "list",
+  162,
+  []
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/media/atlantic-land.png": [
+  "PNG",
+  [
+   1440,
+   830
+  ],
+  "L"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/media/cable-plate.png": [
+  "PNG",
+  [
+   1440,
+   810
+  ],
+  "RGB"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/media/cable-subject.png": [
+  "PNG",
+  [
+   1440,
+   810
+  ],
+  "RGBA"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/preview/assembly.receipt.json": [
+  "dict",
+  2,
+  [
+   "key",
+   "files"
+  ]
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/preview/audio.receipt.json": [
+  "dict",
+  2,
+  [
+   "key",
+   "files"
+  ]
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/preview/checkpoint.json": [
+  "dict",
+  2,
+  [
+   "done",
+   "eta_seconds"
+  ]
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/preview/directing_warnings.json": [
+  "list",
+  0,
+  []
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/preview/evidence.json": [
+  "list",
+  0,
+  []
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/preview/levels.json": [
+  "list",
+  6,
+  []
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/preview/package.receipt.json": [
+  "dict",
+  2,
+  [
+   "key",
+   "files"
+  ]
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/preview/qa_final.jpg": [
+  "JPEG",
+  [
+   1920,
+   1080
+  ],
+  "RGB"
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/preview/quality_report.json": [
+  "dict",
+  15,
+  [
+   "status",
+   "errors",
+   "meta",
+   "bitstream_errors",
+   "bitstream_samples",
+   "visual",
+   "audio",
+   "contact_sheet",
+   "warnings",
+   "map_motion",
+   "short_motion",
+   "frame_clock",
+   "editorial",
+   "levels"
+  ]
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/preview/render.json": [
+  "dict",
+  8,
+  [
+   "project",
+   "names",
+   "files",
+   "width",
+   "height",
+   "fps",
+   "shorts",
+   "thumbnails"
+  ]
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/preview/review.json": [
+  "list",
+  11,
+  []
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/preview/screen-time.json": [
+  "dict",
+  3,
+  [
+   "frames",
+   "pending",
+   "percent"
+  ]
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/preview/timeline.json": [
+  "list",
+  6,
+  []
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/preview/TITLE.motion.json": [
+  "list",
+  162,
+  []
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/voice/line1.json": [
+  "list",
+  10,
+  []
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/voice/line2.json": [
+  "list",
+  11,
+  []
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/voice/spoken.json": [
+  "dict",
+  0,
+  []
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/preview/shorts/camera.json": [
+  "list",
+  0,
+  []
+ ],
+ "hasil/Contoh_Kabel_Atlantik_V2/draft/shorts/camera.json": [
+  "list",
+  0,
+  []
+ ],
+ "hasil/Contoh_Kabel_Atlantik/cache/scene-89f92e45efb2dc0da531-0-300.json": [
+  "dict",
+  3,
+  [
+   "bytes",
+   "count",
+   "samples"
+  ]
+ ],
+ "hasil/Contoh_Kabel_Atlantik/cache/scene-89f92e45efb2dc0da531-0-300.png": [
+  "PNG",
+  [
+   1920,
+   1080
+  ],
+  "RGB"
+ ],
+ "hasil/Contoh_Kabel_Atlantik/cache/scene-89f92e45efb2dc0da531-300-324.json": [
+  "dict",
+  3,
+  [
+   "bytes",
+   "count",
+   "samples"
+  ]
+ ],
+ "hasil/Contoh_Kabel_Atlantik/cache/scene-89f92e45efb2dc0da531-300-324.png": [
+  "PNG",
+  [
+   1920,
+   1080
+  ],
+  "RGB"
+ ],
+ "hasil/Contoh_Kabel_Atlantik/cache/scene-89f92e45efb2dc0da531.png": [
+  "PNG",
+  [
+   1920,
+   1080
+  ],
+  "RGB"
+ ],
+ "hasil/Contoh_Kabel_Atlantik/cache/scene-d111c5b069f039b38fbd-0-300.json": [
+  "dict",
+  3,
+  [
+   "bytes",
+   "count",
+   "samples"
+  ]
+ ],
+ "hasil/Contoh_Kabel_Atlantik/cache/scene-d111c5b069f039b38fbd-0-300.png": [
+  "PNG",
+  [
+   1920,
+   1080
+  ],
+  "RGB"
+ ],
+ "hasil/Contoh_Kabel_Atlantik/cache/scene-d111c5b069f039b38fbd-300-336.json": [
+  "dict",
+  3,
+  [
+   "bytes",
+   "count",
+   "samples"
+  ]
+ ],
+ "hasil/Contoh_Kabel_Atlantik/cache/scene-d111c5b069f039b38fbd-300-336.png": [
+  "PNG",
+  [
+   1920,
+   1080
+  ],
+  "RGB"
+ ],
+ "hasil/Contoh_Kabel_Atlantik/cache/scene-d111c5b069f039b38fbd.png": [
+  "PNG",
+  [
+   1920,
+   1080
+  ],
+  "RGB"
+ ],
+ "hasil/Contoh_Kabel_Atlantik/voice/line1.json": [
+  "list",
+  10,
+  []
+ ],
+ "hasil/Contoh_Kabel_Atlantik/voice/line2.json": [
+  "list",
+  11,
+  []
+ ],
+ "hasil/Contoh_Kabel_Atlantik/voice/spoken.json": [
+  "dict",
+  0,
+  []
+ ],
+ "hasil/Contoh_Kabel_Atlantik/preview/chapter-1/assembly.receipt.json": [
+  "dict",
+  2,
+  [
+   "key",
+   "files"
+  ]
+ ],
+ "hasil/Contoh_Kabel_Atlantik/preview/chapter-1/audio.receipt.json": [
+  "dict",
+  2,
+  [
+   "key",
+   "files"
+  ]
+ ],
+ "hasil/Contoh_Kabel_Atlantik/preview/chapter-1/checkpoint.json": [
+  "dict",
+  2,
+  [
+   "done",
+   "eta_seconds"
+  ]
+ ],
+ "hasil/Contoh_Kabel_Atlantik/preview/chapter-1/directing_warnings.json": [
+  "list",
+  0,
+  []
+ ],
+ "hasil/Contoh_Kabel_Atlantik/preview/chapter-1/evidence.json": [
+  "list",
+  0,
+  []
+ ],
+ "hasil/Contoh_Kabel_Atlantik/preview/chapter-1/levels.json": [
+  "list",
+  2,
+  []
+ ],
+ "hasil/Contoh_Kabel_Atlantik/preview/chapter-1/package.receipt.json": [
+  "dict",
+  2,
+  [
+   "key",
+   "files"
+  ]
+ ],
+ "hasil/Contoh_Kabel_Atlantik/preview/chapter-1/qa_final.jpg": [
+  "JPEG",
+  [
+   1920,
+   1080
+  ],
+  "RGB"
+ ],
+ "hasil/Contoh_Kabel_Atlantik/preview/chapter-1/quality_report.json": [
+  "dict",
+  15,
+  [
+   "status",
+   "errors",
+   "meta",
+   "bitstream_errors",
+   "bitstream_samples",
+   "visual",
+   "audio",
+   "contact_sheet",
+   "warnings",
+   "map_motion",
+   "short_motion",
+   "frame_clock",
+   "editorial",
+   "levels"
+  ]
+ ],
+ "hasil/Contoh_Kabel_Atlantik/preview/chapter-1/render.json": [
+  "dict",
+  8,
+  [
+   "project",
+   "names",
+   "files",
+   "width",
+   "height",
+   "fps",
+   "shorts",
+   "thumbnails"
+  ]
+ ],
+ "hasil/Contoh_Kabel_Atlantik/preview/chapter-1/review.json": [
+  "list",
+  3,
+  []
+ ],
+ "hasil/Contoh_Kabel_Atlantik/preview/chapter-1/screen-time.json": [
+  "dict",
+  3,
+  [
+   "frames",
+   "pending",
+   "percent"
+  ]
+ ],
+ "hasil/Contoh_Kabel_Atlantik/preview/chapter-1/timeline.json": [
+  "list",
+  2,
+  []
+ ],
+ "hasil/Contoh_Kabel_Atlantik/preview/chapter-1/shorts/camera.json": [
+  "list",
+  0,
+  []
+ ],
+ "geo-story/GeoStory-Pack/setup/package-lock.json": [
+  "dict",
+  5,
+  [
+   "name",
+   "version",
+   "lockfileVersion",
+   "requires",
+   "packages"
+  ]
+ ],
+ "geo-story/GeoStory-Pack/setup/package.json": [
+  "dict",
+  4,
+  [
+   "name",
+   "private",
+   "version",
+   "dependencies"
+  ]
+ ],
+ "geo-story/GeoStory-Pack/templates/characters.example.json": [
+  "dict",
+  1,
+  [
+   "characters"
+  ]
+ ],
+ "geo-story/GeoStory-Pack/templates/env.room.example.169.json": [
+  "dict",
+  9,
+  [
+   "kind",
+   "seed",
+   "exposure",
+   "room",
+   "windows",
+   "props",
+   "views",
+   "walkable",
+   "blocked"
+  ]
+ ],
+ "geo-story/GeoStory-Pack/templates/env.room.example.916.json": [
+  "dict",
+  9,
+  [
+   "kind",
+   "seed",
+   "exposure",
+   "room",
+   "windows",
+   "props",
+   "views",
+   "walkable",
+   "blocked"
+  ]
+ ],
+ "geo-story/GeoStory-Pack/templates/env_outdoor_example/spec.json": [
+  "dict",
+  10,
+  [
+   "kind",
+   "sky",
+   "seed",
+   "sunPos",
+   "terrain",
+   "water",
+   "fg_z",
+   "props",
+   "views",
+   "walkable"
+  ]
+ ],
+ "geo-story/GeoStory-Pack/examples/falklands-war/characters.json": [
+  "dict",
+  1,
+  [
+   "characters"
+  ]
+ ],
+ "geo-story/GeoStory-Pack/examples/falklands-war/island_icon.png": [
+  "PNG",
+  [
+   400,
+   559
+  ],
+  "RGBA"
+ ],
+ "geo-story/GeoStory-Pack/examples/falklands-war/spoken.json": [
+  "dict",
+  13,
+  [
+   "480",
+   "12",
+   "000",
+   "150",
+   "1982",
+   "74",
+   "649",
+   "255",
+   "2013",
+   "99.8",
+   "HMS",
+   "kilometres",
+   "Belgrano"
+  ]
+ ],
+ "geo-story/GeoStory-Pack/examples/falklands-war/thumb_example.json": [
+  "dict",
+  6,
+  [
+   "workspace",
+   "format",
+   "t",
+   "shot",
+   "characters",
+   "text"
+  ]
+ ],
+ "geo-story/GeoStory-Pack/examples/falklands-war/words.json": [
+  "list",
+  160,
+  []
+ ],
+ "geo-story/GeoStory-Pack/examples/poland/characters.json": [
+  "dict",
+  1,
+  [
+   "characters"
+  ]
+ ],
+ "geo-story/GeoStory-Pack/examples/poland/spoken.json": [
+  "dict",
+  13,
+  [
+   "1795",
+   "1791",
+   "1772",
+   "1793",
+   "1794",
+   "1797",
+   "1898",
+   "1918",
+   "123",
+   "Ko",
+   "ciuszko",
+   "Tadeusz",
+   "11"
+  ]
+ ],
+ "geo-story/GeoStory-Pack/examples/poland/thumb1.json": [
+  "dict",
+  6,
+  [
+   "workspace",
+   "format",
+   "t",
+   "shot",
+   "characters",
+   "text"
+  ]
+ ],
+ "geo-story/GeoStory-Pack/examples/poland/thumb2.json": [
+  "dict",
+  6,
+  [
+   "workspace",
+   "format",
+   "t",
+   "shot",
+   "characters",
+   "text"
+  ]
+ ],
+ "geo-story/GeoStory-Pack/examples/poland/thumb3.json": [
+  "dict",
+  6,
+  [
+   "workspace",
+   "format",
+   "t",
+   "shot",
+   "characters",
+   "text"
+  ]
+ ],
+ "geo-story/GeoStory-Pack/examples/rockall/characters.json": [
+  "dict",
+  1,
+  [
+   "characters"
+  ]
+ ],
+ "geo-story/GeoStory-Pack/examples/rockall/spoken.json": [
+  "dict",
+  11,
+  [
+   "1955",
+   "1972",
+   "1985",
+   "2019",
+   "300",
+   "kilometres",
+   "Rockall",
+   "Kilda",
+   "St",
+   "Queen's",
+   "Britain's"
+  ]
+ ],
+ "geo-story/GeoStory-Pack/examples/rockall/thumb1.json": [
+  "dict",
+  6,
+  [
+   "workspace",
+   "format",
+   "t",
+   "shot",
+   "characters",
+   "text"
+  ]
+ ],
+ "geo-story/GeoStory-Pack/examples/rockall/thumb2.json": [
+  "dict",
+  6,
+  [
+   "workspace",
+   "format",
+   "t",
+   "shot",
+   "characters",
+   "text"
+  ]
+ ],
+ "geo-story/GeoStory-Pack/examples/rockall/thumb3.json": [
+  "dict",
+  7,
+  [
+   "workspace",
+   "format",
+   "t",
+   "shot",
+   "characters",
+   "badge",
+   "text"
+  ]
+ ],
+ "geo-story/GeoStory-Pack/examples/falklands-war/envs/junta/spec.json": [
+  "dict",
+  10,
+  [
+   "kind",
+   "seed",
+   "exposure",
+   "fg_z",
+   "room",
+   "windows",
+   "props",
+   "views",
+   "walkable",
+   "blocked"
+  ]
+ ],
+ "geo-story/GeoStory-Pack/engine/geostory/assets/ballot.png": [
+  "PNG",
+  [
+   120,
+   160
+  ],
+  "RGBA"
+ ],
+ "geo-story/GeoStory-Pack/engine/geostory/assets/ballotbox.png": [
+  "PNG",
+  [
+   320,
+   400
+  ],
+  "RGBA"
+ ],
+ "geo-story/GeoStory-Pack/engine/geostory/assets/boat.png": [
+  "PNG",
+  [
+   160,
+   400
+  ],
+  "RGBA"
+ ],
+ "geo-story/GeoStory-Pack/engine/geostory/assets/cargo.png": [
+  "PNG",
+  [
+   188,
+   666
+  ],
+  "RGBA"
+ ],
+ "geo-story/GeoStory-Pack/engine/geostory/assets/carrier.png": [
+  "PNG",
+  [
+   285,
+   840
+  ],
+  "RGBA"
+ ],
+ "geo-story/GeoStory-Pack/engine/geostory/assets/crate.png": [
+  "PNG",
+  [
+   200,
+   200
+  ],
+  "RGBA"
+ ],
+ "geo-story/GeoStory-Pack/engine/geostory/assets/heli.png": [
+  "PNG",
+  [
+   240,
+   600
+  ],
+  "RGBA"
+ ],
+ "geo-story/GeoStory-Pack/engine/geostory/assets/jet.png": [
+  "PNG",
+  [
+   300,
+   330
+  ],
+  "RGBA"
+ ],
+ "geo-story/GeoStory-Pack/engine/geostory/assets/missile.png": [
+  "PNG",
+  [
+   80,
+   320
+  ],
+  "RGBA"
+ ],
+ "geo-story/GeoStory-Pack/engine/geostory/assets/plane.png": [
+  "PNG",
+  [
+   444,
+   460
+  ],
+  "RGBA"
+ ],
+ "geo-story/GeoStory-Pack/engine/geostory/assets/plaque.png": [
+  "PNG",
+  [
+   200,
+   200
+  ],
+  "RGBA"
+ ],
+ "geo-story/GeoStory-Pack/engine/geostory/assets/pod.png": [
+  "PNG",
+  [
+   340,
+   300
+  ],
+  "RGBA"
+ ],
+ "geo-story/GeoStory-Pack/engine/geostory/assets/sheep_walk.png": [
+  "PNG",
+  [
+   600,
+   480
+  ],
+  "RGBA"
+ ],
+ "geo-story/GeoStory-Pack/engine/geostory/assets/ship.png": [
+  "PNG",
+  [
+   188,
+   666
+  ],
+  "RGBA"
+ ],
+ "geo-story/GeoStory-Pack/engine/geostory/assets/sub.png": [
+  "PNG",
+  [
+   160,
+   760
+  ],
+  "RGBA"
+ ],
+ "geo-story/GeoStory-Pack/engine/geostory/assets/trawler.png": [
+  "PNG",
+  [
+   200,
+   660
+  ],
+  "RGBA"
+ ],
+ "geo-story/GeoStory-Pack/engine/geostory/assets/warship.png": [
+  "PNG",
+  [
+   240,
+   920
+  ],
+  "RGBA"
+ ],
+ "geo-story/GeoStory-Pack/engine/geo/data/borders.geojson": [
+  "dict",
+  2,
+  [
+   "type",
+   "coordinates"
+  ],
+  "MultiLineString",
+  0
+ ],
+ "geo-story/GeoStory-Pack/engine/geo/data/countries.geojson": [
+  "dict",
+  2,
+  [
+   "type",
+   "features"
+  ],
+  "FeatureCollection",
+  255
+ ],
+ "geo-story/GeoStory-Pack/engine/geo/data/land.geojson": [
+  "dict",
+  2,
+  [
+   "type",
+   "features"
+  ],
+  "FeatureCollection",
+  1
+ ]
+}
