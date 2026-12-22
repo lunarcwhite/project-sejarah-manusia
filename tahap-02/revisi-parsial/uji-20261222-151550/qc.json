@@ -1,0 +1,152 @@
+{
+  "q": {
+    "pusat": "00:24.500",
+    "sumber": "tanda-v2",
+    "masuk": 30,
+    "keluar": 54,
+    "gaya": "redup"
+  },
+  "src": [
+    "b15e3edeea065c3a033ac1e7adbd8277ea61d4672c5ae256b14bc516759f33d9",
+    "481d2ee19e55651d1625f64802fe1bded76ad3ed75e5db9740cc20b38c54662b"
+  ],
+  "keys": [
+    0,
+    250,
+    481,
+    731,
+    981,
+    1231,
+    1481,
+    1731,
+    1981,
+    2231,
+    2481,
+    2580
+  ],
+  "parts": [
+    [
+      585,
+      615,
+      "masuk"
+    ],
+    [
+      615,
+      831,
+      "fokus"
+    ],
+    [
+      831,
+      885,
+      "keluar"
+    ]
+  ],
+  "groups": [
+    [
+      481,
+      731
+    ],
+    [
+      731,
+      981
+    ]
+  ],
+  "render": [
+    {
+      "name": "masuk",
+      "seconds": 0,
+      "sha": "daa692103611652ea9379df0a91ce4aa5d108f4b0fb514289f9ca0df71ac59ed",
+      "key": "[\"9c2414e7f92e8740d638270fc9a73288d2c6f88f234f8603a5ae1d49db815e49\", [\"b15e3edeea065c3a033ac1e7adbd8277ea61d4672c5ae256b14bc516759f33d9\", \"481d2ee19e55651d1625f64802fe1bded76ad3ed75e5db9740cc20b38c54662b\"], 585, 615, \"masuk\", 585, \"redup\"]",
+      "path": "uji-20261222-151403/masuk.yuv",
+      "reuse": true
+    },
+    {
+      "name": "fokus",
+      "seconds": 0,
+      "sha": "900b0348ebff58028f6d5699823cdd090adbf5c8376f0e3260a1e89942989abe",
+      "key": "[\"9c2414e7f92e8740d638270fc9a73288d2c6f88f234f8603a5ae1d49db815e49\", [\"b15e3edeea065c3a033ac1e7adbd8277ea61d4672c5ae256b14bc516759f33d9\", \"481d2ee19e55651d1625f64802fe1bded76ad3ed75e5db9740cc20b38c54662b\"], 615, 831, \"fokus\", 585, null]",
+      "path": "uji-20261222-151403/fokus.yuv",
+      "reuse": true
+    },
+    {
+      "name": "keluar",
+      "seconds": 24.723794399993494,
+      "sha": "d2d89d913708c8b665a721dcd95e0869db84f4de5d0f3bd87553d34469790a94",
+      "key": "[\"9c2414e7f92e8740d638270fc9a73288d2c6f88f234f8603a5ae1d49db815e49\", [\"b15e3edeea065c3a033ac1e7adbd8277ea61d4672c5ae256b14bc516759f33d9\", \"481d2ee19e55651d1625f64802fe1bded76ad3ed75e5db9740cc20b38c54662b\"], 831, 885, \"keluar\", 585, null]",
+      "path": "uji-20261222-151550/keluar.yuv",
+      "reuse": false
+    }
+  ],
+  "encode": [
+    {
+      "start": 0,
+      "end": 481,
+      "dirty": false,
+      "seconds": 0,
+      "sha": "10681620e33f8d0d6e630bf70c01afc3dada32b7874457349b6030e892590047",
+      "path": "uji-20261222-151403/blok0.mp4",
+      "key": "[\"9c2414e7f92e8740d638270fc9a73288d2c6f88f234f8603a5ae1d49db815e49\", \"b15e3edeea065c3a033ac1e7adbd8277ea61d4672c5ae256b14bc516759f33d9\", 0, 481, \"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\"]",
+      "reuse": true
+    },
+    {
+      "start": 481,
+      "end": 731,
+      "dirty": true,
+      "seconds": 0,
+      "sha": "56f48eacf460ad2c6a788249a78eedac11a93688a6c289e04b047ca61cc5a433",
+      "path": "uji-20261222-151403/blok1.mp4",
+      "key": "[\"9c2414e7f92e8740d638270fc9a73288d2c6f88f234f8603a5ae1d49db815e49\", \"b15e3edeea065c3a033ac1e7adbd8277ea61d4672c5ae256b14bc516759f33d9\", 481, 731, \"67a516df68e2e87513817d14952666955a5b2393518b636a83b65a7adbb23258\"]",
+      "reuse": true
+    },
+    {
+      "start": 731,
+      "end": 981,
+      "dirty": true,
+      "seconds": 10.790441199962515,
+      "sha": "0716f31b8794d1c7e074a2ee94c5d5dfd91403719f7998bb04c97162a12f49b3",
+      "path": "uji-20261222-151550/blok2.mp4",
+      "key": "[\"9c2414e7f92e8740d638270fc9a73288d2c6f88f234f8603a5ae1d49db815e49\", \"b15e3edeea065c3a033ac1e7adbd8277ea61d4672c5ae256b14bc516759f33d9\", 731, 981, \"fceeb1458c29f9786a2b4f960f6f7b811dc65a0c85c7a99b89b2bd4135b31193\"]",
+      "reuse": false
+    },
+    {
+      "start": 981,
+      "end": 2580,
+      "dirty": false,
+      "seconds": 0,
+      "sha": "ab526e0789c3808d56560397ae9d24fdc5001dffa42df5bb7658915fbb24c2a0",
+      "path": "uji-20261222-151403/blok3.mp4",
+      "key": "[\"9c2414e7f92e8740d638270fc9a73288d2c6f88f234f8603a5ae1d49db815e49\", \"b15e3edeea065c3a033ac1e7adbd8277ea61d4672c5ae256b14bc516759f33d9\", 981, 2580, \"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\"]",
+      "reuse": true
+    }
+  ],
+  "join": 0.9404766999650747,
+  "sha": "102c84ea1a4a7ed8a863f5bb246b470db307ace5127a68f94309b7d104f45f24",
+  "paket": 2080,
+  "piksel": 2080,
+  "windows": [
+    [
+      582,
+      618
+    ],
+    [
+      688,
+      783
+    ],
+    [
+      828,
+      888
+    ]
+  ],
+  "awal": [
+    0.411,
+    4.645,
+    1.91
+  ],
+  "awalDiam": 0,
+  "akhir": [
+    2.532,
+    2.954,
+    4.399
+  ],
+  "akhirDiam": 0
+}

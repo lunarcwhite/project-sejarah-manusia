@@ -1,0 +1,88 @@
+{
+  "ids": [
+    "102c84ea1a4a7ed8a863f5bb246b470db307ace5127a68f94309b7d104f45f24",
+    "a0a6a982e13e56af38d1c309c1f74c125294738054974d7eff3cff97aeda4f16",
+    "2f239ebd76984a4f87897357f7878541a0c4894bd8dec4a4625bedbe32761865"
+  ],
+  "keys": [
+    0,
+    250,
+    481,
+    599,
+    731,
+    856,
+    981,
+    1231,
+    1481,
+    1731,
+    1981,
+    2231,
+    2481,
+    2580
+  ],
+  "parts": [
+    [
+      0,
+      510,
+      "orbit"
+    ],
+    [
+      1668,
+      1968,
+      "kabut"
+    ]
+  ],
+  "blocks": [
+    [
+      0,
+      599,
+      "orbit"
+    ],
+    [
+      599,
+      1481,
+      "salin"
+    ],
+    [
+      1481,
+      1981,
+      "kabut"
+    ],
+    [
+      1981,
+      2580,
+      "salin"
+    ]
+  ],
+  "webgl": 17.9609545,
+  "render": {
+    "orbit": 5.9032,
+    "kabut": 3.624
+  },
+  "encode": [
+    {
+      "name": "orbit",
+      "seconds": 19.473,
+      "sha": "e2ef4185e41fe86cdfd9a3f0e59f7e383671050f4ec85404f147b1462991007e"
+    },
+    {
+      "name": "salin",
+      "seconds": 0.2316,
+      "sha": "4ef79db75ef8aad644c9bb49abe90411a911286d4bbb6c17d5263ec369325788"
+    },
+    {
+      "name": "kabut",
+      "seconds": 13.9529,
+      "sha": "a2d3710d82e53c76dacd607596d0b2bbe98d82d8535b3664f8ef7f585b7fd59e"
+    },
+    {
+      "name": "salin",
+      "seconds": 0.1842,
+      "sha": "7fe8b01bd9e8b195b9c98dea98a25d97e940eaf4907341e1b62fb140324c5e68"
+    }
+  ],
+  "join": 0.6964,
+  "sha": "d3f949e176bfb62856485139125fae8ba27f07877137e2072ed9dcae31751e92",
+  "paket": 1481,
+  "piksel": 1481
+}

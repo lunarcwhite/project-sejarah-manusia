@@ -1,0 +1,102 @@
+{
+  "q": {
+    "pusat": "00:24.500",
+    "sumber": "tanda-v2",
+    "masuk": 30,
+    "keluar": 36
+  },
+  "src": [
+    "b15e3edeea065c3a033ac1e7adbd8277ea61d4672c5ae256b14bc516759f33d9",
+    "481d2ee19e55651d1625f64802fe1bded76ad3ed75e5db9740cc20b38c54662b"
+  ],
+  "keys": [
+    0,
+    250,
+    481,
+    731,
+    981,
+    1231,
+    1481,
+    1731,
+    1981,
+    2231,
+    2481,
+    2580
+  ],
+  "parts": [
+    [
+      585,
+      615,
+      "masuk"
+    ],
+    [
+      615,
+      849,
+      "fokus"
+    ],
+    [
+      849,
+      885,
+      "keluar"
+    ]
+  ],
+  "groups": [
+    [
+      481,
+      731
+    ],
+    [
+      731,
+      981
+    ]
+  ],
+  "render": [
+    {
+      "name": "masuk",
+      "seconds": 8.20351560000563,
+      "sha": "38ce5e35b127a40e0ed1e06aea64cad93810623531c8afdaa46f65c2ffd93ea4"
+    },
+    {
+      "name": "fokus",
+      "seconds": 2.1616042000241578,
+      "sha": "900b0348ebff58028f6d5699823cdd090adbf5c8376f0e3260a1e89942989abe"
+    },
+    {
+      "name": "keluar",
+      "seconds": 16.810784099972807,
+      "sha": "8d08856b59838ca66073604f95c30624d139f80616888092cf5074c4b2a59128"
+    }
+  ],
+  "encode": [
+    {
+      "start": 0,
+      "end": 481,
+      "dirty": false,
+      "seconds": 0.2146737999864854,
+      "sha": "10681620e33f8d0d6e630bf70c01afc3dada32b7874457349b6030e892590047"
+    },
+    {
+      "start": 481,
+      "end": 731,
+      "dirty": true,
+      "seconds": 10.652437299955636,
+      "sha": "5cd990ce2bd26486160c3b92ec3091ebd4fdb0b9cecdb312d3195a80cedd4863"
+    },
+    {
+      "start": 731,
+      "end": 981,
+      "dirty": true,
+      "seconds": 11.051235500024632,
+      "sha": "228f1f99a8df0100d496d7084c8a60ecd81d7cd6c2101677e62b14bb8e7bb093"
+    },
+    {
+      "start": 981,
+      "end": 2580,
+      "dirty": false,
+      "seconds": 0.31155019998550415,
+      "sha": "ab526e0789c3808d56560397ae9d24fdc5001dffa42df5bb7658915fbb24c2a0"
+    }
+  ],
+  "join": 0.9773776999791153,
+  "sha": "51ef62bf8bf038cdea2ef4742c6bbcfa1488224346a9f63eec4b5dca2662381a"
+}

@@ -1,0 +1,80 @@
+[
+  [
+    "pair",
+    {
+      "a": {
+        "seek": 0,
+        "waiting": 1,
+        "drop": 3,
+        "from": 2.008333,
+        "to": 12.3675
+      },
+      "b": {
+        "seek": 0,
+        "waiting": 0,
+        "drop": 3,
+        "from": 2.008333,
+        "to": 12.3672
+      },
+      "demo": {
+        "seek": 0,
+        "waiting": 0,
+        "drop": 0,
+        "from": 0,
+        "to": 0
+      }
+    }
+  ],
+  [
+    "single",
+    {
+      "a": {
+        "seek": 0,
+        "waiting": 0,
+        "drop": 0,
+        "from": 2.008333,
+        "to": 2.008333
+      },
+      "b": {
+        "seek": 0,
+        "waiting": 0,
+        "drop": 0,
+        "from": 2.008333,
+        "to": 13.0147
+      },
+      "demo": {
+        "seek": 0,
+        "waiting": 0,
+        "drop": 0,
+        "from": 0,
+        "to": 0
+      }
+    }
+  ],
+  [
+    "demo",
+    {
+      "a": {
+        "seek": 1,
+        "waiting": 0,
+        "drop": 0,
+        "from": 2.008333,
+        "to": 2.008333
+      },
+      "b": {
+        "seek": 1,
+        "waiting": 0,
+        "drop": 0,
+        "from": 2.008333,
+        "to": 2.008333
+      },
+      "demo": {
+        "seek": 0,
+        "waiting": 0,
+        "drop": 0,
+        "from": 0,
+        "to": 10.9618
+      }
+    }
+  ]
+]

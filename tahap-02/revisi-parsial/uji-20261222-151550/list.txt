@@ -1,0 +1,8 @@
+file '../uji-20261222-151403/blok0.mp4'
+duration 16.033333333
+file '../uji-20261222-151403/blok1.mp4'
+duration 8.333333333
+file '../uji-20261222-151550/blok2.mp4'
+duration 8.333333333
+file '../uji-20261222-151403/blok3.mp4'
+duration 53.300000000

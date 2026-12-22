@@ -1,0 +1,25 @@
+<!doctype html><html lang=id><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1">
+<title>Kontinuitas gerak · 2.3</title>
+<style>body{margin:3vh auto;width:min(94%,1100px);background:#09141c;color:#f8edda;font:16px/1.5 system-ui}header,nav{display:flex;gap:10px;align-items:center;flex-wrap:wrap}header{justify-content:space-between}a,small,b{color:#efbf7a}h1{font:normal clamp(30px,4vw,46px) Georgia;margin:.5em 0}video{width:100%;background:black;margin:16px 0}button{padding:10px;border:1px solid #465960;background:#11242c;color:inherit;cursor:pointer;border-radius:6px;font:inherit}button:hover,button[aria-pressed=true]{background:#efbf7a;color:#09141c}section{background:#11242c;padding:15px;margin:20px 0}p{max-width:820px}small{letter-spacing:2px}</style>
+<header><small>SEJARAH MANUSIA　 /　 2.3</small><a href=progres.html>Pemantau ↗</a></header>
+<h1>Dari fosil ke peta</h1>
+<nav><button id=compare aria-pressed=true>Perbandingan · 18 dtk</button><button id=full>Film · 86 dtk</button><span id=note>Versi lama di kiri, revisi di kanan</span></nav>
+<video controls playsinline muted preload=auto src=banding.mp4></video>
+<nav id=marks></nav>
+<section><b>Yang berubah</b><p>Pada detik 20 dan 28,6, judul berganti sementara gambar tetap terlihat. Kamera menyusul posisi peta secara bertahap. Fokus berpindah selama 3,1 detik.</p>
+<p>Selisih piksel antargambar di detik 29,5 turun dari 2,63 ke 1,15 dan di detik 32,7 dari 3,88 ke 1,57. Pengukuran memakai gambar abu-abu 64 × 36.</p>
+<p>Encoding parsial mencakup 481 frame. Sebanyak 2.099 frame lainnya identik dengan film sebelumnya. Render dan pembacaan cache 20,20 detik, komposisi 8,63 detik, encoding 16,73 detik.</p></section>
+<nav><a href=film.mp4>Film 1080p</a><a href=banding.mp4>Demo sinkron</a><a href=qc.json>Verifikasi</a><a href=ukur.json>Pengukuran</a><a href=../index.html>Riwayat</a></nav>
+<script>
+const v=document.querySelector('video'),$=id=>document.getElementById(id)
+function mode(film){
+ v.pause();v.src=film?'film.mp4':'banding.mp4'
+ $('full').setAttribute('aria-pressed',film);$('compare').setAttribute('aria-pressed',!film)
+ $('note').textContent=film?'Film revisi · 1080p30':'Versi lama di kiri, revisi di kanan'
+ $('marks').replaceChildren()
+ for(const t of film?[0,8.5,20,24.5,28.6,29.5,32.7,60.6]:[20,24.5,28.6,29.5,32.7]){
+ let b=document.createElement('button');b.textContent=t.toLocaleString('id-ID')+' dtk';b.onclick=()=>{v.pause();v.currentTime=t-(film?0:17)+.006};$('marks').append(b)
+ }
+}
+$('full').onclick=()=>mode(true);$('compare').onclick=()=>mode(false);mode(false)
+</script></html>

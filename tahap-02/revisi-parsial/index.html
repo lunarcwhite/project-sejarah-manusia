@@ -1,0 +1,62 @@
+<!doctype html><html lang=id><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1">
+<title>Detail gigi â€¢ Evaluasi 2.3</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;padding:3vw;max-width:1380px;background:#09141c;color:#f8edda;font:16px/1.55 system-ui}header,nav,.line{display:flex;align-items:center;flex-wrap:wrap;gap:10px}header{justify-content:space-between;border-bottom:1px solid #354049;padding-bottom:18px}small,a,output,b{color:#efbf7a}small{letter-spacing:2px}h1,h2{font:normal clamp(28px,4vw,54px) Georgia;margin:24px 0 8px}h2{font-size:26px}p{color:#c1c7c8;max-width:850px}main,.metrics{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:18px 0}video{width:100%;display:block;background:black;aspect-ratio:16/9;margin-top:6px}button,select{background:#152832;color:inherit;padding:9px 13px;border:1px solid #40515a;border-radius:5px;cursor:pointer;font:inherit}button:hover,#play{background:#efbf7a;color:#101820}input{flex:1;accent-color:#efbf7a;min-width:100px}section{padding:18px;background:#10212b;border-radius:6px}strong{display:block;font:30px Georgia;color:#efbf7a}.metrics{grid-template-columns:repeat(4,1fr)}table{width:100%;text-align:left;border-collapse:collapse}td,th{border-bottom:1px solid #354049;padding:10px 4px}a{overflow-wrap:anywhere}#timeline{height:12px;border-radius:8px;margin-top:22px}details{margin:16px 0}summary{cursor:pointer}@media(max-width:720px){main{grid-template-columns:1fr}.metrics{grid-template-columns:1fr 1fr}body{font-size:14px}strong{font-size:24px}section{padding:10px}}
+</style>
+<header><small>SEJARAH MANUSIAã€€ /ã€€ 2.3</small><a href=progres.html>Pemantau progres â†—</a></header>
+<h1>Dari fosil ke peta</h1>
+<p>Perhatikan cincin pada gigi ketiga, perpindahan fokus selama 3,1 detik dan kemunculan judul peta. Nilai juga jeda saat film kembali ke rute semula.</p>
+<nav><button data-f=555>Masuk</button><button data-f=675>Fokus</button><button data-f=810>Keluar</button><button data-f=0>Film lengkap</button><select id=speed aria-label=Kecepatan><option value=1>1Ã—</option><option value=0.5>0,5Ã—</option><option value=0.25>0,25Ã—</option></select></nav>
+<main><div><small>SEBELUMã€€ /ã€€ 2.2</small><video id=a muted playsinline preload=auto src="../transisi/sinematik.mp4"></video></div><div><small>SESUDAHã€€ /ã€€ 2.3</small><video id=b muted playsinline preload=auto></video></div></main>
+<section><div class=line><button id=play>Putar</button><button id=prev>âˆ’1</button><button id=next>+1</button><input type=range min=0 max=2579 id=pos aria-label=Frame><output id=stamp></output></div>
+<div id=timeline></div><p id=range></p><a id=full>Putar hasil 1080p â†—</a>ã€€<a href="../fondasi-transisi/tanda-v2.mp4">Demo 02 yang disetujui â†—</a></section>
+<details open><summary>Demo sinkron Â· 18â€“31 detik</summary><p>Kedua gambar berada dalam satu video. Gunakan ini untuk menilai tempo jika dua pemutar di atas bergeser.</p><video style="aspect-ratio:1920/612" controls muted playsinline preload=metadata src=banding.mp4></video></details>
+<h2>Bukti render parsial</h2><div class=metrics id=stats></div><p id=proof></p>
+<table><thead><tr><th>Puncak perubahan piksel</th><th>Sebelum</th><th>Sesudah</th></tr></thead><tbody id=rows></tbody></table>
+<p>Selisih absolut rata-rata dua frame berturutan pada skala abu-abu 160 Ã— 90. Angka lebih besar berarti perubahan lebih kuat. Peredupan tambahan juga memengaruhi angka.</p>
+<h2>Riwayat uji pada 00:24,500</h2>
+<table><thead><tr><th>Versi</th><th>Komposisi</th><th>Encoding</th><th>Salinan identik</th></tr></thead>
+<tr><td><a href="uji-20261222-151403/sesudah.mp4">Redup 36</a></td><td>300 f Â· 33,65 dtk</td><td>500 f Â· 20,60 dtk</td><td>2.080 f</td></tr>
+<tr><td><a href="uji-20261222-151550/sesudah.mp4">Redup 54</a></td><td>54 f Â· 24,72 dtk</td><td>250 f Â· 10,79 dtk</td><td>2.330 f</td></tr></table>
+<p>Setiap baris dibandingkan dengan pendahulunya. Puncak perubahan saat kembali ke peta turun dari 6,079 menjadi 4,399. Peredupan tetap lebih kentara daripada gerak peta asli. Film 2.2 tetap menjadi acuan untuk angka di atas tabel ini.</p>
+<nav id=links><a href=laporan.md>Laporan</a><a href="../../Jejak-Pertama.html">Acuan visual</a></nav>
+<script src=data.js></script>
+<script>
+const $=id=>document.getElementById(id), d=data, A=$('a'), B=$('b'),pos=$('pos')
+B.src=$('full').href=d.folder+'/sesudah.mp4'
+let stop=930,playing=false
+function show(f){pos.value=f;$('stamp').textContent=(f/30).toFixed(2)+' dtk Â· f '+f}
+function seek(f){playing=false;A.pause();B.pause();$('play').textContent='Putar';f=Math.max(0,Math.min(2579,f));A.currentTime=B.currentTime=(f+.25)/30;show(f)}
+function tick(){
+ if(!playing)return
+ if(A.ended||A.currentTime>=stop/30){seek(stop-1);return}
+ if(!B.seeking&&Math.abs(A.currentTime-B.currentTime)>.09){
+ const goal=Math.min(A.currentTime,B.currentTime)
+ A.pause();B.pause();A.currentTime=B.currentTime=goal
+ playing=false;$('play').click();return
+ }
+ show(Math.floor(A.currentTime*30));requestAnimationFrame(tick)
+}
+$('play').onclick=async()=>{
+ if(playing)return seek(+pos.value)
+ if(+pos.value>=stop-1)stop=2580
+ playing=true;$('play').textContent='Jeda'
+ for(let i=0;i<200&&[A,B].some(v=>v.seeking||v.readyState<3);i++)await new Promise(resolve=>setTimeout(resolve,20))
+ if(!playing)return
+ try{await Promise.all([A.play(),B.play()]);tick()}catch(e){seek(+pos.value)}
+}
+$('speed').onchange=e=>A.playbackRate=B.playbackRate=+e.target.value
+document.querySelectorAll('[data-f]').forEach(el=>el.onclick=()=>{let f=+el.dataset.f;stop=f?930:2580;seek(f)})
+pos.oninput=()=>{stop=2580;seek(+pos.value)}
+$('prev').onclick=()=>seek(+pos.value-1)
+$('next').onclick=()=>seek(+pos.value+1)
+seek(675)
+let x=d.groups[0][0],y=d.groups.at(-1)[1],l=d.parts[0][0],r=d.parts.at(-1)[1],pct=f=>f/25.8+'%'
+$('timeline').style.background='linear-gradient(90deg,#508989 0 '+pct(x)+',#846846 '+pct(x)+' '+pct(l)+',#efbf7a '+pct(l)+' '+pct(r)+',#846846 '+pct(r)+' '+pct(y)+',#508989 '+pct(y)+')'
+$('range').textContent='Emas Â· komposisi '+l+'â€“'+(r-1)+'  /  Cokelat Â· tambahan encoding dalam rentang '+x+'â€“'+(y-1)+'  /  Hijau Â· salinan'
+let sum=a=>a.reduce((v,e)=>v+e.seconds,0).toFixed(2).replace('.',',')+' dtk'
+for(let [v,k] of [[sum(d.render),'Komposisi'],[sum(d.encode.filter(e=>e.dirty)),'Encoding H.264'],[d.piksel+' / 2580','Piksel identik di luar blok'],[d.paket,'Paket asli identik']])$('stats').innerHTML+='<section><strong>'+v+'</strong>'+k+'</section>'
+$('proof').textContent='Render baru '+d.parts.reduce((v,[a,b],i)=>v+(d.render[i].reuse?0:b-a),0)+' frame Â· encoding baru '+d.encode.reduce((v,e)=>v+(e.dirty&&!e.reuse?e.end-e.start:0),0)+' frame Â· 86 detik Â· 30 fps Â· tanpa audio. Jeda untuk menyamakan posisi kedua video.'
+;['Masuk','Fokus','Keluar'].forEach((k,i)=>$('rows').innerHTML+='<tr><td>'+k+'</td><td>'+d.awal[i]+'</td><td>'+d.akhir[i]+'</td></tr>')
+for(let k of ['qc.json','piksel.csv','paket.csv'])$('links').innerHTML+=' <a href="'+d.folder+'/'+k+'">'+k+'</a>'
+</script></html>

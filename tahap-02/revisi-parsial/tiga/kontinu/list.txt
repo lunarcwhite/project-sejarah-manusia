@@ -1,0 +1,6 @@
+file 'awal.mp4'
+duration 16.666666667
+file 'tengah.mp4'
+duration 16.033333333
+file 'akhir.mp4'
+duration 53.300000000

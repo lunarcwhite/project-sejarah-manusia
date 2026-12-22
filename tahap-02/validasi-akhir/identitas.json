@@ -1,0 +1,31 @@
+{
+  "stream": {
+    "codec_name": "h264",
+    "width": 1920,
+    "height": 1080,
+    "pix_fmt": "yuv420p",
+    "color_space": "bt709",
+    "avg_frame_rate": "30/1",
+    "time_base": "1/15360",
+    "duration": "86.000000"
+  },
+  "keys": [
+    0,
+    250,
+    500,
+    749,
+    981,
+    1231,
+    1481,
+    1731,
+    1824,
+    1981,
+    2231,
+    2481
+  ],
+  "source": "27c434e63a6b289a11259d245216664c0114c9f30dc50450d1a9e5303457b21c",
+  "rebuilt": "27c434e63a6b289a11259d245216664c0114c9f30dc50450d1a9e5303457b21c",
+  "packets": 2580,
+  "pixels": 2580,
+  "duplicates": []
+}

@@ -1,0 +1,14 @@
+<!doctype html><html lang=id><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1">
+<title>Pemantau • Revisi 2.4</title>
+<style>body{background:#09141c;color:#f8edda;font:17px system-ui;margin:14vh auto;width:min(90%,680px)}a,small,strong{color:#efbf7a}progress{width:100%;accent-color:#efbf7a;height:22px}p{line-height:1.7}</style>
+<small>SEJARAH MANUSIA　 /　 PRODUKSI 2.4</small>
+<h1 id=msg>Memuat status…</h1><progress max=100 id=bar></progress><p id=info></p><p>Persentase mengikuti tahap kerja. Pemeriksaan SHA-256 membaca seluruh film dan dapat berlangsung beberapa menit.</p><a href=index.html>Buka evaluasi terakhir →</a>
+<script>
+function tampil(x){
+ document.querySelector('#msg').textContent=x.pesan
+ bar.value=x.persen
+ info.textContent=x.persen+'% · '+x.folder+' · '+new Date(x.waktu*1000).toLocaleString('id-ID')
+}
+function baca(){let s=document.createElement('script');s.src='live.js?'+Date.now();s.onload=s.onerror=()=>s.remove();document.head.append(s)}
+baca();setInterval(baca,2000)
+</script></html>

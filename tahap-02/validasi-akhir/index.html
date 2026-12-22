@@ -1,0 +1,37 @@
+<!doctype html><html lang=id><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1">
+<title>Sejarah Manusia · Validasi 2.4</title>
+<style>
+body{background:#09141c;color:#f8edda;font:16px/1.55 system-ui;width:min(94%,1140px);margin:24px auto}header,nav{display:flex;flex-wrap:wrap;align-items:center;gap:12px}header{justify-content:space-between}h1,h2{font:normal clamp(27px,4vw,46px) Georgia;margin:18px 0}h2{font-size:26px}small,a,b{color:#efbf7a}video{width:100%;aspect-ratio:16/9;background:black;max-height:62vh}button{color:inherit;background:#142c38;border:1px solid #415960;padding:9px 13px;font:inherit;border-radius:5px;cursor:pointer}button:hover,button:focus{background:#efbf7a;color:#09141c}section{margin:16px 0;padding:16px;background:#10222d}nav{margin:10px 0}p{max-width:850px}input{width:100%;accent-color:#efbf7a}output{font-variant-numeric:tabular-nums}
+</style>
+<header><small>SEJARAH MANUSIA　 /　 2.4</small><a href=progres.html>Pemantau ↗</a></header>
+<h1>Validasi film delapan adegan</h1>
+<div id=screen style="background:black url(awal.jpg) center/contain no-repeat;line-height:0"><video style="opacity:0" controls muted playsinline preload=auto src="../revisi-parsial/tiga/kontinu/film.mp4"></video></div><p id=siap>Menyiapkan pemutar 1080p…</p>
+<nav><button id=prev>−1 frame</button><button id=next>+1 frame</button><output></output></nav>
+<nav id=titik></nav>
+<section id=hasil>Pengujian berlangsung.</section>
+<nav><a href="../revisi-parsial/tiga/kontinu/film.mp4">Film asli 86 detik</a><a href="../revisi-parsial/tiga/kontinu/banding.mp4">Perbaikan 2.3</a><a href=laporan.md>Laporan</a></nav>
+<script>
+const v=document.querySelector('video'),current=()=>Math.min(2579,Math.floor(v.currentTime*30+.00001))
+function go(i){if(!ready)return;v.pause();v.currentTime=(Math.max(0,Math.min(i,2579))+.2)/30}
+function show(){document.querySelector('output').textContent='Frame '+current()+' / 2579  ·  '+v.currentTime.toFixed(3)+' dtk'}
+let ready=false
+async function prepare(){
+ const tip=document.querySelector('#siap')
+ try{
+  await Promise.race([v.play(),new Promise((_,fail)=>setTimeout(fail,4000))])
+  await new Promise(r=>setTimeout(r,1500))
+ }catch{}
+ v.pause()
+ await new Promise(r=>{v.addEventListener('seeked',r,{once:true});v.currentTime=0;setTimeout(r,1800)})
+ await new Promise(r=>setTimeout(r,350))
+ v.style.opacity=1;ready=true;show()
+ tip.textContent='Pemutar siap. Pilih waktu untuk memeriksa satu frame.'
+}
+v.ontimeupdate=()=>{if(ready)show()}
+v.onseeked=v.ontimeupdate
+prepare()
+document.querySelector('#prev').onclick=()=>go(current()-1)
+document.querySelector('#next').onclick=()=>go(current()+1)
+for(let t of [0,8.5,16.5,20,24.5,28.6,29.5,32.7,35.5,43,49.5,60.6,71.5,77,85.9]){
+let b=document.createElement('button');b.textContent=t.toLocaleString('id-ID')+' dtk';b.onclick=()=>go(Math.round(t*30));document.querySelector('#titik').append(b)}
+</script><script src="hasil.js"></script></html>

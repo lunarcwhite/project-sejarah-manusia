@@ -1,0 +1,64 @@
+<!doctype html><html lang=id><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1">
+<title>Tiga transisi • Evaluasi 2.3</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;padding:3vw;max-width:1380px;background:#09141c;color:#f8edda;font:16px/1.55 system-ui}header,nav,.line{display:flex;align-items:center;flex-wrap:wrap;gap:10px}header{justify-content:space-between;border-bottom:1px solid #354049;padding-bottom:18px}small,a,output,b{color:#efbf7a}small{letter-spacing:2px}h1,h2{font:normal clamp(28px,4vw,54px) Georgia;margin:24px 0 8px}h2{font-size:26px}p{color:#c1c7c8;max-width:850px}main,.metrics{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:18px 0}video{width:100%;display:block;background:black;aspect-ratio:16/9;margin-top:6px}button,select{background:#152832;color:inherit;padding:9px 13px;border:1px solid #40515a;border-radius:5px;cursor:pointer;font:inherit}button:hover,#play{background:#efbf7a;color:#101820}input{flex:1;accent-color:#efbf7a;min-width:100px}section{padding:18px;background:#10212b;border-radius:6px}strong{display:block;font:30px Georgia;color:#efbf7a}.metrics{grid-template-columns:repeat(4,1fr)}table{width:100%;text-align:left;border-collapse:collapse}td,th{border-bottom:1px solid #354049;padding:10px 4px}a{overflow-wrap:anywhere}#timeline{height:12px;border-radius:8px;margin-top:22px}details{margin:16px 0}summary{cursor:pointer}@media(max-width:720px){main{grid-template-columns:1fr}.metrics{grid-template-columns:1fr 1fr}body{font-size:14px}strong{font-size:24px}section{padding:10px}}
+</style>
+<header><small>SEJARAH MANUSIA　 /　 2.3</small><a href=progres.html>Pemantau progres ↗</a></header>
+<h1>Orbit, fokus dan kabut</h1>
+<p>Bandingkan film 2.2 dengan salinan yang memuat tiga transisi. Pilih adegan lalu tekan Putar. Gunakan langkah satu frame untuk memeriksa sambungan.</p>
+<nav><button data-f=60 data-stop=540>01　Orbit</button><button data-f=555 data-stop=930>02　Fokus</button><button data-f=1620 data-stop=2040>03　Kabut</button><button data-f=0 data-stop=2580>Film lengkap</button><select id=speed aria-label=Kecepatan><option value=1>1×</option><option value=0.5>0,5×</option><option value=0.25>0,25×</option></select></nav>
+<main><div><small>SEBELUM　 /　 2.2</small><video id=a muted playsinline preload=auto src="../../transisi/sinematik.mp4"></video></div><div><small>SESUDAH　 /　 2.3</small><video id=b muted playsinline preload=auto></video></div></main>
+<section><div class=line><button id=play>Putar</button><button id=prev>−1</button><button id=next>+1</button><input type=range min=0 max=2579 id=pos aria-label=Frame><output id=stamp></output></div>
+<div id=timeline></div><p id=range>Emas · orbit dan kabut　 /　 Biru · fokus 3,1 detik</p>
+<a id=full>Film lengkap 1080p ↗</a>　<a href="../uji-20261222-151550/film.mp4">Versi sebelumnya dengan fokus saja ↗</a></section>
+<h2>Demo sinkron · 45 detik</h2>
+<p>Cuplikan 00–31 dan 54–68 detik dari kedua film. Peredupan pada detik 31 hanya untuk menyambung cuplikan.</p>
+<video style="aspect-ratio:1920/612" id=demo controls muted playsinline preload=metadata></video>
+<h2>Gerak di tengah transisi</h2>
+<table><thead><tr><th>Puncak perubahan piksel</th><th>Sebelum</th><th>Sesudah</th></tr></thead><tbody id=rows></tbody></table>
+<p>Selisih absolut rata-rata dua frame berturutan pada skala abu-abu 160 × 90. Angka lebih besar berarti perubahan lebih kuat. Peredupan tambahan juga memengaruhi angka.</p>
+<p>Orbit mendekati permukaan lebih cepat. Pada kabut, perhatikan perubahan cahaya dan memudarnya judul kota setelah kamera melewati sungai.</p>
+<h2>Render parsial · penambahan 01 dan 03</h2>
+<p>Perhitungan pemakaian ulang membandingkan hasil dengan versi yang sudah memuat fokus. Pemeriksaan meliputi SHA-256 paket video dan piksel hasil dekode.</p>
+<div class=metrics id=stats></div>
+<nav id=links><a href=laporan.md>Laporan</a><a href="../index.html">Riwayat 02</a><a href="../../../Jejak-Pertama.html">Acuan</a></nav>
+<script src=data.js></script>
+<script>
+const $=id=>document.getElementById(id), d=data, A=$('a'), B=$('b'),pos=$('pos')
+B.src=$('full').href=d.folder+'/film.mp4'
+let stop=540,playing=false
+function show(f){pos.value=f;$('stamp').textContent=(f/30).toFixed(2)+' dtk · f '+f}
+function seek(f){playing=false;A.pause();B.pause();$('play').textContent='Putar';f=Math.max(0,Math.min(2579,f));A.currentTime=B.currentTime=(f+.25)/30;show(f)}
+function tick(){
+ if(!playing)return
+ if(A.ended||A.currentTime>=stop/30){seek(stop-1);return}
+ if(!B.seeking&&Math.abs(A.currentTime-B.currentTime)>.09){
+ const goal=Math.min(A.currentTime,B.currentTime)
+ A.pause();B.pause();A.currentTime=B.currentTime=goal
+ playing=false;$('play').click();return
+ }
+ show(Math.floor(A.currentTime*30));requestAnimationFrame(tick)
+}
+$('play').onclick=async()=>{
+ if(playing)return seek(+pos.value)
+ if(+pos.value>=stop-1)stop=2580
+ playing=true;$('play').textContent='Jeda'
+ for(let i=0;i<200&&[A,B].some(v=>v.seeking||v.readyState<3);i++)await new Promise(resolve=>setTimeout(resolve,20))
+ if(!playing)return
+ try{await Promise.all([A.play(),B.play()]);tick()}catch(e){seek(+pos.value)}
+}
+$('speed').onchange=e=>A.playbackRate=B.playbackRate=+e.target.value
+document.querySelectorAll('[data-f]').forEach(el=>el.onclick=()=>{let f=+el.dataset.f;stop=+el.dataset.stop;seek(f)})
+pos.oninput=()=>{stop=2580;seek(+pos.value)}
+$('prev').onclick=()=>seek(+pos.value-1)
+$('next').onclick=()=>seek(+pos.value+1)
+
+seek(60)
+$('demo').src=d.folder+'/tiga-transisi.mp4'
+$('demo').onplay=()=>seek(+pos.value)
+$('timeline').style.background='linear-gradient(90deg,#efbf7a 0 19.77%,#364851 19.77% 22.67%,#79b3c7 22.67% 34.30%,#364851 34.30% 64.65%,#efbf7a 64.65% 76.28%,#364851 76.28%)'
+const sec=n=>n.toFixed(2).replace('.',',')+' dtk'
+for(const [v,k] of [[sec(d.webgl),'Kamera WebGL'],[sec(d.encode.reduce((a,b)=>a+(b.name==='salin'?0:b.seconds),0)),'Encoding'],[2580-d.piksel,'Frame dikodekan'],[d.piksel,'Frame identik']])$('stats').innerHTML+='<section><strong>'+v+'</strong>'+k+'</section>'
+;['01 · Orbit','02 · Fokus','03 · Kabut'].forEach((k,i)=>$('rows').innerHTML+='<tr><td>'+k+'</td><td>'+d.before.peaks[i]+'</td><td>'+d.after.peaks[i]+'</td></tr>')
+for(let k of ['evaluasi.json','piksel.csv','paket.csv'])$('links').innerHTML+=' <a href="'+d.folder+'/'+k+'">'+k+'</a>'
+</script></html>
